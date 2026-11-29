@@ -2010,28 +2010,6 @@
 "title": "Intern, Asset Securitisation (Global Capital Markets)",
 "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Singapore/Intern--Asset-Securitisation--Global-Capital-Markets-_REQ-10120203-1"
 },
-"05cadff570f90905": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "05cadff570f90905",
-"key": "210774239",
-"level": "B",
-"location": "Dubai, United Arab Emirates",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Moyen-Orient",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Private Bank - Advisor Summer Internship Program- Dubai",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774239"
-},
 "05d1e91d53842248": {
 "category": "Private Equity",
 "company": "Seven2",
@@ -2490,46 +2468,6 @@
 "title": "Paid Internship | FS Consulting (w. German language skills)",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Wrocaw---ul-Powstacw-lskich-9/Paid-Internship---FS-Consulting--w-German-language-skills-_751160WD"
 },
-"07612551b13dffe3": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2026,
-2027,
-2028
-],
-"languages": [
-"allemand"
-],
-"rolling": true,
-"team": "M&A / IBD"
-},
-"details_tried": true,
-"first_seen": "2026-10-29T18:19:52+00:00",
-"hq": "New York",
-"id": "07612551b13dffe3",
-"key": "210742450",
-"level": "A",
-"location": "Frankfurt a. Main, Germany",
-"missing": 3,
-"posted": "2026-04-30",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Corporate Banking - Mid-Cap - Off-Cycle Internship Program – Frankfurt",
-"upgraded": true,
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210742450"
-},
 "0773ed286574d7ba": {
 "category": "Private Equity",
 "company": "Ardian",
@@ -2831,51 +2769,6 @@
 "tier": "1",
 "title": "Stage H/F - Assistant Juridique en Asset Management – Juillet 2027",
 "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6347"
-},
-"08d4f0a41b9bc230": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"deadline": "2026-11-01",
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2027,
-2028
-],
-"languages": [
-"danois"
-],
-"rolling": true,
-"start": "2027-01",
-"team": "M&A / IBD",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "08d4f0a41b9bc230",
-"key": "210783071",
-"level": "A",
-"location": "STOCKHOLM, Sweden",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Corporate Banking Program - Mid Cap - Summer Internship - Stockholm",
-"upgraded": true,
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783071"
 },
 "08fb028bee839618": {
 "category": "Transaction Services",
@@ -3344,28 +3237,6 @@
 "upgraded": true,
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Zrich/Praktikum-in-der-Steuerberatung--6-Monate-_620660WD"
 },
-"0b18d2685a184d2a": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "0b18d2685a184d2a",
-"key": "210773470",
-"level": "B",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Private Bank - Advisor Summer Internship Program - London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773470"
-},
 "0b1995ce544a301d": {
 "category": "Banque BB",
 "company": "ING",
@@ -3472,6 +3343,7 @@
 "0b90bd1c73ef722d": {
 "category": "Private Equity",
 "close_checked": true,
+"closed": "2026-11-29T00:33:36+00:00",
 "company": "StepStone Group",
 "cycle": "Summer",
 "details": {
@@ -3489,7 +3361,7 @@
 "key": "stepstone-8097559",
 "level": "A",
 "location": "La Jolla",
-"missing": 2,
+"missing": 3,
 "posted": "2026-08-03",
 "region": "Autre / NC",
 "seed": true,
@@ -4059,47 +3931,6 @@
 "title": "2026 Discover Rothschild & Co Insight Day",
 "url": "https://rothschildandco.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1050-2026-Discover-Rothschild-Co-Insight-Day/en-GB"
 },
-"0e14e54fad7a2f95": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"team": "Valuation",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "0e14e54fad7a2f95",
-"key": "210765276",
-"level": "A",
-"location": "Columbus, OH, United States",
-"missing": 3,
-"posted": "2026-07-07",
-"region": "New York / US",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Finance & Business Management - Summer Analyst  (OH, IL, DE, TX)",
-"upgraded": true,
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210765276"
-},
 "0e287eb9dd065c44": {
 "category": "Banque BB",
 "close_checked": true,
@@ -4161,44 +3992,6 @@
 "tier": "1",
 "title": "Latam GEM Credit Flow Corporate Intern",
 "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Brazil-Sao-Paulo-Offsite/Latam-GEM-Credit-Flow-Corporate-Intern_R0452242-1"
-},
-"0e50336487da6bf3": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"tests": [
-"HireVue"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "0e50336487da6bf3",
-"key": "210765772",
-"level": "B",
-"location": "Newark, DE, United States",
-"missing": 3,
-"posted": "2026-07-08",
-"region": "New York / US",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Corporate Analyst Development Program - Summer Analyst (DE, TX, FL)",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210765772"
 },
 "0e50430de7a92ff2": {
 "category": "Transaction Services",
@@ -4408,39 +4201,6 @@
 "tier": "1",
 "title": "Stage Assistant(e) Banquier Privé - Bordeaux - Janvier 2026",
 "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/Rothschildandco_Lateral/job/Paris-Messine-29/Stage-Assistant-e--Banquier-Priv---Bordeaux---Janvier-2026_JR014182"
-},
-"0f151aa10325c9b2": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T19:15:45+00:00",
-"company": "Crédit Agricole CIB",
-"cycle": "Summer",
-"details": {
-"country": "États-Unis",
-"duration": "10 sem.",
-"grad_years": [
-2027,
-2028
-],
-"team": "Real Estate",
-"work_auth_mentioned": true
-},
-"details_tried": true,
-"first_seen": "2026-10-21T21:16:02+00:00",
-"hq": "Paris",
-"id": "0f151aa10325c9b2",
-"key": "https://jobs.ca-cib.com/offre-de-emploi/emploi-summer-analyst-energy-and-real-assets-real-estate_116767.aspx",
-"level": "A",
-"location": "",
-"missing": 3,
-"posted": null,
-"region": "Autre / NC",
-"seed": false,
-"skey": "Crédit Agricole CIB#html#/offre-de-emploi/emploi-[a-z0-9-]+_\\d+\\.aspx",
-"source": "html",
-"tier": "1",
-"title": "Summer Analyst - Energy and Real Assets - Real Estate",
-"url": "https://jobs.ca-cib.com/offre-de-emploi/emploi-summer-analyst-energy-and-real-assets-real-estate_116767.aspx"
 },
 "0f1cbae52a7515a7": {
 "category": "Transaction Services",
@@ -4781,6 +4541,7 @@
 },
 "103214f865360a80": {
 "category": "Banque BB",
+"closed": "2026-11-29T00:33:36+00:00",
 "company": "MUFG",
 "cycle": "Summer",
 "details": {
@@ -5875,28 +5636,6 @@
 "title": "Strategy Insights & Planning Associate - Intern (North America - University Students)",
 "url": "https://jobs.zs.com/jobs/63453?lang=en-us",
 "via": "YourFinanceJob · Spring weeks & insight days"
-},
-"14aa9318fdeffb16": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "14aa9318fdeffb16",
-"key": "210765547",
-"level": "B",
-"location": "Jersey City, NJ, United States",
-"missing": 3,
-"posted": "2026-07-08",
-"region": "New York / US",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Internal Audit Analyst Program - Summer Intern Opportunity",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210765547"
 },
 "14ab9d70296d904a": {
 "category": "Banque BB",
@@ -7660,28 +7399,6 @@
 "url": "https://jobs.temasek.com.sg/job/Programme-Intern%2C-Community-Stewardship-%28Jan-Jun-2027%29-238891/1369467557/",
 "via": "YourFinanceJob · Private equity"
 },
-"19d07c1526ffb8fa": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "19d07c1526ffb8fa",
-"key": "210784872",
-"level": "B",
-"location": "Dubai, United Arab Emirates",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Moyen-Orient",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 – Sales – Summer Internship - Dubai",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784872"
-},
 "19e95859eb46c35b": {
 "category": "Banque BB",
 "close_checked": true,
@@ -7856,28 +7573,6 @@
 "title": "2027 Software Engineering Summer Intern",
 "url": "https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8015792003",
 "via": "YourFinanceJob · Summer internships"
-},
-"1a8233851a293625": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "1a8233851a293625",
-"key": "210774216",
-"level": "B",
-"location": "Paris, Paris, France",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Paris / France",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Private Bank - Advisor Summer Internship Program - Paris",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774216"
 },
 "1aafa242f9fd2195": {
 "category": "M&A Mid-Market",
@@ -8432,28 +8127,6 @@
 "title": "Werkstudent Wirtschaftsprüfung ab Januar/Februar 2027 (all genders) ",
 "upgraded": true,
 "url": "https://karriere-de.forvismazars.com/stellensuche?gh_jid=5047788101"
-},
-"1c5a2fbec1fd05c2": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"first_seen": "2026-10-29T18:19:52+00:00",
-"hq": "New York",
-"id": "1c5a2fbec1fd05c2",
-"key": "210774661",
-"level": "B",
-"location": "Shanghai, China",
-"missing": 3,
-"posted": "2026-07-30",
-"region": "Corée / Asie",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 China Seasonal Internship Program - Asset Management - Business Analyst",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774661"
 },
 "1c72f273d8b2e06c": {
 "category": "Autre (agrégateur)",
@@ -9984,28 +9657,6 @@
 "url": "https://jobs.scotiabank.com/job/Bogota-Summer-Student-DC/607098617/",
 "via": "YourFinanceJob · Summer internships"
 },
-"219c27570b6d57cd": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "219c27570b6d57cd",
-"key": "210774716",
-"level": "B",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Software Engineer Program - Summer Internship - Glasgow, London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774716"
-},
 "219c68d85f70b134": {
 "category": "Transaction Services",
 "company": "PwC",
@@ -10756,27 +10407,6 @@
 "tier": "2",
 "title": "Werkstudent Global Employer Services",
 "url": "https://jobs.smartrecruiters.com/deloittenetherlands/743999887774214"
-},
-"2407cb31f74869b7": {
-"category": "Corporate Finance",
-"closed": "2026-10-29T19:15:45+00:00",
-"company": "Gunvor",
-"cycle": "Stage",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "Geneva",
-"id": "2407cb31f74869b7",
-"key": "/job/Singapore/Research-Intern_JR102797-1",
-"level": "B",
-"location": "Singapore",
-"missing": 3,
-"posted": "2026-09-05",
-"region": "Corée / Asie",
-"seed": true,
-"skey": "Gunvor#workday#gunvor.wd3/Gunvor_Careers",
-"source": "workday",
-"tier": "3",
-"title": "Research Intern",
-"url": "https://gunvor.wd3.myworkdayjobs.com/en-US/Gunvor_Careers/job/Singapore/Research-Intern_JR102797-1"
 },
 "2432ca02ffdc72f2": {
 "category": "Banque BB",
@@ -12052,28 +11682,6 @@
 "title": "Private Equity – 2027 Off Cycle Intern",
 "url": "https://www.kkr.com/careers/student-careers/student-career-opportunities/post?gh_jid=4777518004"
 },
-"2823da7686aed922": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "2823da7686aed922",
-"key": "210776172",
-"level": "B",
-"location": "Dublin, Ireland",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Software Engineer Program - Summer Internship - Dublin",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210776172"
-},
 "28279bc39476bf78": {
 "category": "Private Equity",
 "company": "Brookfield",
@@ -12788,28 +12396,6 @@
 "title": "Intern – Risk Management",
 "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/PERSIARAN-IRC-2-IOI-RESORT-CITY-IOI-CITY-TOWER-ONEPUTRAJAYA/Intern---Risk-Management_R-0000187837"
 },
-"2ac8f9a97064f190": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "2ac8f9a97064f190",
-"key": "210776860",
-"level": "B",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Quantitative Research - Risk - Off-Cycle - Analyst– London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210776860"
-},
 "2ac99aece8da6352": {
 "category": "Banque BB",
 "close_checked": true,
@@ -12918,28 +12504,6 @@
 "tier": "2",
 "title": "Technology M&A Analyst - Berlin - Q4 2026 (Internship)",
 "url": "https://apply.workable.com/j/7BAED8EDEB"
-},
-"2b7ce32bce327878": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "2b7ce32bce327878",
-"key": "210773834",
-"level": "B",
-"location": "Denmark",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Private Bank - Advisor Summer Internship Program - Copenhagen",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773834"
 },
 "2b8ac77e078b5531": {
 "category": "Corporate Finance",
@@ -13099,28 +12663,6 @@
 "tier": "1",
 "title": "2027 Investment Management Off-cycle Internship - Liquidity (London)",
 "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22345-2027-Investment-Management-Off-cycle-Internship-Liquidity-London/en-GB"
-},
-"2bdfb52be54d533d": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "2bdfb52be54d533d",
-"key": "210766280",
-"level": "B",
-"location": "New York, NY, United States",
-"missing": 3,
-"posted": "2026-07-06",
-"region": "New York / US",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Marketing Leadership Development Program - Summer Analyst Opportunity",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210766280"
 },
 "2c10e5ab64018f79": {
 "category": "Banque BB",
@@ -14174,45 +13716,6 @@
 "title": "2027 Summer Internship Graduate Leadership Program- Consumer Deposit and Payment Products",
 "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/New-York-New-York/XMLNAME-2027-Summer-Internship-Graduate-Leadership-Program--Consumer-Deposit-and-Payment-Products_R_1508783"
 },
-"2fa0e3d63435d6d9": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2028
-],
-"rolling": true,
-"team": "M&A / IBD",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "2fa0e3d63435d6d9",
-"key": "210775320",
-"level": "A",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Corporate Banking Analyst Program - International ABL - Summer Internship - London",
-"upgraded": true,
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775320"
-},
 "2fbd3dd3686e0a7e": {
 "category": "Banque BB",
 "company": "Wells Fargo",
@@ -14726,7 +14229,7 @@
 "key": "21477",
 "level": "B",
 "location": "",
-"missing": 0,
+"missing": 1,
 "posted": null,
 "region": "London / UK",
 "seed": true,
@@ -15239,41 +14742,6 @@
 "tier": "2",
 "title": "Audit - Japanese Business Network (JBN) - Intern - Summer 2028 - Destination CPA",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/Audit---Japanese-Business-Network---Intern---Summer-2028_757478WD"
-},
-"328cbe173d0b7221": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2026,
-2027
-],
-"rolling": true,
-"start": "2026-07"
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "328cbe173d0b7221",
-"key": "210788358",
-"level": "A",
-"location": "Frankfurt a. Main, Germany",
-"missing": 3,
-"posted": "2026-09-07",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Commercial & Investment Banking - Sales - Off-cycle Internship - Frankfurt",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788358"
 },
 "32a656bb43a0eeea": {
 "category": "Banque BB",
@@ -16144,36 +15612,6 @@
 "title": "2028 Strategic Advisory: Mergers & Acquisitions Summer Analyst Program – New York Generalist",
 "url": "https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-6/candidate/so/pm/1/pl/2/opp/3220-2028-Strategic-Advisory-Mergers-Acquisitions-Summer-Analyst-Program-New-York-Generalist/en-GB"
 },
-"356d044a861de964": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"grad_years": [
-2027,
-2028
-],
-"rolling": true
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "356d044a861de964",
-"key": "210774793",
-"level": "A",
-"location": "Dublin, Ireland",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Commercial & Investment Bank - Securities Services Leadership Programme - Summer Internship - Dublin",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774793"
-},
 "357be2c85c93b8d2": {
 "category": "Boutique M&A",
 "company": "Rothschild & Co",
@@ -16270,6 +15708,7 @@
 },
 "35ac4a37770a59d8": {
 "category": "Banque BB",
+"closed": "2026-11-29T00:33:36+00:00",
 "company": "MUFG",
 "cycle": "Summer",
 "details": {
@@ -17342,49 +16781,6 @@
 "url": "https://jobs.smartrecruiters.com/paconsulting/6c3c44dd-82d0-431c-8f6b-26c3697fefdf",
 "via": "YourFinanceJob · Summer internships"
 },
-"39feee61f3b569c3": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "39feee61f3b569c3",
-"key": "210765224",
-"level": "B",
-"location": "Plano, TX, United States",
-"missing": 3,
-"posted": "2026-07-06",
-"region": "New York / US",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Human Resources Analyst Development Program - Summer Analyst Opportunity",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210765224"
-},
-"3a0487b5e4e6fc55": {
-"category": "Transaction Services",
-"closed": "2026-10-29T19:15:45+00:00",
-"company": "PwC",
-"cycle": "Off-cycle",
-"first_seen": "2026-10-27T14:26:05+00:00",
-"hq": "London",
-"id": "3a0487b5e4e6fc55",
-"key": "/job/Neuilly-sur-Seine/Stagiaire-en-Fiscalit-des-entreprises---Services-financiers---F-H_770268WD",
-"level": "B",
-"location": "Neuilly-sur-Seine",
-"missing": 3,
-"posted": "2026-10-27",
-"region": "Paris / France",
-"seed": false,
-"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
-"source": "workday",
-"tier": "2",
-"title": "Stagiaire en Fiscalité des entreprises - Services financiers - F/H",
-"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Neuilly-sur-Seine/Stagiaire-en-Fiscalit-des-entreprises---Services-financiers---F-H_770268WD"
-},
 "3a053e459e0b3e8c": {
 "category": "Banque BB",
 "closed": "2026-11-23T22:35:39+00:00",
@@ -17645,36 +17041,6 @@
 "title": "Working in Technology (WiT) Data Science - Summer 2027",
 "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5242280007",
 "via": "YourFinanceJob · Summer internships"
-},
-"3b783a853ee988ca": {
-"category": "Investisseur institutionnel",
-"closed": "2026-10-29T23:12:49+00:00",
-"company": "CDPQ",
-"cycle": "Stage",
-"details": {
-"convention": true,
-"country": "France",
-"duration": "6 mois",
-"start": "2027-01",
-"team": "Restructuring"
-},
-"details_tried": true,
-"first_seen": "2026-10-05T13:00:23+00:00",
-"hq": "Montreal",
-"id": "3b783a853ee988ca",
-"key": "/job/Paris/Stagiaire--Fiscalit_R05153",
-"level": "A",
-"location": "Paris",
-"missing": 0,
-"posted": "2026-10-05",
-"region": "Paris / France",
-"seed": false,
-"skey": "CDPQ#workday#cdpq.wd10/CDPQ|CDPQ-recrutement-universitaire",
-"source": "workday",
-"tier": "2",
-"title": "Intern, Taxation",
-"upgraded": true,
-"url": "https://cdpq.wd10.myworkdayjobs.com/en-US/CDPQ-recrutement-universitaire/job/Paris/Stagiaire--Fiscalit_R05153"
 },
 "3b7f9a4e6803be77": {
 "category": "Transaction Services",
@@ -19834,47 +19200,6 @@
 "title": "Stagiaire RH - Administration du personnel",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Casablanca/Stagiaire-RH---Administration-du-personnel_767631WD-1"
 },
-"43752d3b05de808c": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2027
-],
-"languages": [
-"turc"
-],
-"rolling": true,
-"start": "2027-07",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "43752d3b05de808c",
-"key": "210780211",
-"level": "A",
-"location": "Istanbul, Türkiye",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Autre / NC",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Commercial & Investment Bank - Global Investment Banking Analyst Program - Off-Cycle Internship (July-Dec) - Istanbul",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780211"
-},
 "437db79f2a3434da": {
 "category": "Banque BB",
 "company": "Citi",
@@ -19960,28 +19285,6 @@
 "tier": "3",
 "title": "Intern, Global Securities Finance (GSF) Trading, Financial Markets",
 "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Singapore/Intern--Global-Securities-Finance--GSF--Trading--Financial-Markets_REQ-10123182-1"
-},
-"43be4abd3ed9e1bc": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "43be4abd3ed9e1bc",
-"key": "210773802",
-"level": "B",
-"location": "Bruxelles, Bruxelles, Belgium",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Private Bank - Advisor Summer Internship Program - Brussels",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773802"
 },
 "44012d35cf1c2ec7": {
 "category": "Banque BB",
@@ -20422,28 +19725,6 @@
 "title": "Intern, Corporates Sales",
 "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Singapore/Intern--Corporates-Sales_REQ-10122128"
 },
-"4587bc096b8c9e4d": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"first_seen": "2026-10-29T18:19:52+00:00",
-"hq": "New York",
-"id": "4587bc096b8c9e4d",
-"key": "210761713",
-"level": "B",
-"location": "China",
-"missing": 3,
-"posted": "2026-07-06",
-"region": "Autre / NC",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 China Seasonal Internship Program - Operations",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210761713"
-},
 "458d10c971f02250": {
 "category": "Banque BB",
 "company": "Jefferies",
@@ -20528,47 +19809,6 @@
 "tier": "1",
 "title": "2027 Summer Analyst Program - Human Capital",
 "url": "https://www.kkr.com/careers/student-careers/student-career-opportunities/post?gh_jid=6149022004"
-},
-"45fa0b2c9ef03b02": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"deadline": "2026-11-30",
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"tests": [
-"HireVue",
-"Entretien vidéo"
-],
-"work_auth_mentioned": true
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "45fa0b2c9ef03b02",
-"key": "210766058",
-"level": "B",
-"location": "Thailand",
-"missing": 3,
-"posted": "2026-07-31",
-"region": "Autre / NC",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Asia Analyst Development Program – Summer Analyst - Thailand",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210766058"
 },
 "4602274e667b4d3e": {
 "category": "Banque BB",
@@ -20690,28 +19930,6 @@
 "title": "3A - Internship - AI Lab - alignement des données pst transaction",
 "url": "https://murex.wd3.myworkdayjobs.com/en-US/MurexCareerPage1/job/Paris/XMLNAME-3A---Internship---AI-Lab---alignement-des-donnes-pst-transaction_JR103093",
 "via": "YourFinanceJob · France"
-},
-"4665ddc497c26fe0": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "4665ddc497c26fe0",
-"key": "210774813",
-"level": "B",
-"location": "GLASGOW, LANARKSHIRE, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Software Engineer Immersion Program - Summer Internship - Glasgow",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774813"
 },
 "466fd89ec24082b0": {
 "category": "Banque BB",
@@ -21294,47 +20512,6 @@
 "title": "Intern, Client Service - Emerging Europe (f/m/x)",
 "url": "https://careers.db.com/professionals/search-roles/#/professional/job/75825"
 },
-"47c484ca487f0294": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2028
-],
-"languages": [
-"italien"
-],
-"rolling": true,
-"start": "2027-07",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "47c484ca487f0294",
-"key": "210779982",
-"level": "A",
-"location": "Milan, Italy",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Commercial & Investment Bank - Global Investment Banking Analyst Program - Off-Cycle Internship (July-October ) Milan",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210779982"
-},
 "47cb7e6bc30a6d2a": {
 "category": "Autre (agrégateur)",
 "company": "Mako",
@@ -21542,30 +20719,6 @@
 "title": "Global Capital Markets Summer Analyst - 2027 - Seoul",
 "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/14357-Global-Capital-Markets-Summer-Analyst-2027-Seoul/en-GB"
 },
-"48e454c81edb99fd": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "Deutsche Bank",
-"cycle": "Stage",
-"details": {},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "Frankfurt",
-"id": "48e454c81edb99fd",
-"key": "75725",
-"level": "B",
-"location": "Luxemburg",
-"missing": 3,
-"posted": "2026-09-17",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "Deutsche Bank#beesite#api-deutschebank.beesite.de",
-"source": "beesite",
-"tier": "1",
-"title": "Intern (Luxembourg)",
-"url": "https://careers.db.com/professionals/search-roles/#/professional/job/75725"
-},
 "48e68981084c243d": {
 "category": "Private Equity",
 "company": "Ardian",
@@ -21605,45 +20758,6 @@
 "tier": "2",
 "title": "Internship – Data Engineer - Optimization of Data Delivery",
 "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Geneva/Internship---Data-Engineer---Optimization-of-Data-Delivery_R0007637"
-},
-"48fb762fdb6295b0": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2028
-],
-"rolling": true,
-"team": "Markets",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "48fb762fdb6295b0",
-"key": "210774888",
-"level": "B",
-"location": "Warszawa, Mazowieckie, Poland",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 - Corporate Functions - Global Finance & Business Management - Summer Internship - Warsaw",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774888"
 },
 "4908c0a19d90b3c4": {
 "category": "Banque BB",
@@ -21764,27 +20878,6 @@
 "tier": "1",
 "title": "Stage H/F - Analyste Produits Structurés et Alternatifs – Mars 2027",
 "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6341"
-},
-"4992e51432d1668f": {
-"category": "M&A Mid-Market",
-"closed": "2026-10-29T19:15:45+00:00",
-"company": "Stifel",
-"cycle": "Summer",
-"first_seen": "2026-10-21T22:46:00+00:00",
-"hq": "St. Louis",
-"id": "4992e51432d1668f",
-"key": "https://careers-stifel.icims.com/jobs/9881/graphic-design-intern--summer-2027/job",
-"level": "B",
-"location": "",
-"missing": 0,
-"posted": null,
-"region": "Autre / NC",
-"seed": false,
-"skey": "Stifel#html#/jobs/\\d+/[^/\\\"']+/job",
-"source": "html",
-"tier": "3",
-"title": "Title Graphic Design Intern- Summer 2027",
-"url": "https://careers-stifel.icims.com/jobs/9881/graphic-design-intern--summer-2027/job?in_iframe=1"
 },
 "49968e593365bfba": {
 "category": "Banque BB",
@@ -21933,47 +21026,6 @@
 "tier": "2",
 "title": "Intern/Trainee",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Bandar-Seri-Begawan/Intern-Trainee_400990WD"
-},
-"4a92dc84a3ac778a": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"deadline": "2026-12-31",
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"tests": [
-"HireVue",
-"Entretien vidéo"
-],
-"work_auth_mentioned": true
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "4a92dc84a3ac778a",
-"key": "210774277",
-"level": "B",
-"location": "Metro Manila, National Capital Region, Philippines",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Autre / NC",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Corporate Analyst Development Program - Summer Analyst - Philippines",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774277"
 },
 "4a989309ac3a45ef": {
 "category": "Banque BB",
@@ -22789,28 +21841,6 @@
 "title": "Global Markets Sales and Trading 2027 Off-Cycle Analyst - Paris",
 "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/14724-Global-Markets-Sales-and-Trading-2027-Off-Cycle-Analyst-Paris/en-GB"
 },
-"4d46938fb48dfb42": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "4d46938fb48dfb42",
-"key": "210774212",
-"level": "B",
-"location": "Milan, Italy",
-"missing": 3,
-"posted": "2026-09-03",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Private Bank - Advisor Summer Internship Program - Milan",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774212"
-},
 "4d480d1db4bbc237": {
 "category": "Banque BB",
 "company": "ING",
@@ -23167,27 +22197,6 @@
 "tier": "1",
 "title": "Stage Economie - Janvier 2027",
 "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/Rothschildandco_Lateral/job/Paris/Stage-Economie---Janvier-2027_JR016433"
-},
-"4e1d8fc0ff8c43be": {
-"category": "Transaction Services",
-"closed": "2026-10-29T19:15:45+00:00",
-"company": "PwC",
-"cycle": "Off-cycle",
-"first_seen": "2026-10-27T07:53:56+00:00",
-"hq": "London",
-"id": "4e1d8fc0ff8c43be",
-"key": "/job/Neuilly-sur-Seine/Stage-en-Fiscalit-des-entreprises---Mars-2027---F-H_762716WD",
-"level": "B",
-"location": "Neuilly-sur-Seine",
-"missing": 3,
-"posted": "2026-10-27",
-"region": "Paris / France",
-"seed": false,
-"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
-"source": "workday",
-"tier": "2",
-"title": "Stage en Fiscalité des entreprises - Mars 2027 - F/H",
-"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Neuilly-sur-Seine/Stage-en-Fiscalit-des-entreprises---Mars-2027---F-H_762716WD"
 },
 "4e27b77f522c5a8f": {
 "category": "Banque BB",
@@ -23619,28 +22628,6 @@
 "title": "Technology, Cyber Security, Summer Analyst, Irving - USA, 2027",
 "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Technology--Cyber-Security--Summer-Analyst--Irving---USA--2027_26999482"
 },
-"4f6ebf8b38181eda": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "4f6ebf8b38181eda",
-"key": "210780555",
-"level": "B",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 – Sales – Summer Internship - London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780555"
-},
 "4f78393ccec59410": {
 "category": "Banque BB",
 "closed": "2026-11-06T10:42:50+00:00",
@@ -23800,28 +22787,6 @@
 "tier": "1",
 "title": "2027 Investment Management Off-cycle Internship - Office of COO (Dublin)",
 "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22355-2027-Investment-Management-Off-cycle-Internship-Office-of-COO-Dublin/en-GB"
-},
-"50131e6f60d4daa2": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "50131e6f60d4daa2",
-"key": "210773855",
-"level": "B",
-"location": "Geneve, GE, Switzerland",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Suisse",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Private Bank - Advisor Summer Internship Program - Geneva",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773855"
 },
 "501b6bc23653be14": {
 "category": "Banque BB",
@@ -24397,28 +23362,6 @@
 "tier": "2",
 "title": "Internship – AI Software Engineer - AI-Powered Non-Regression Test Case Generation",
 "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Geneva/Internship---AI-Software-Engineer---AI-Powered-Non-Regression-Test-Case-Generation_R0007633"
-},
-"5281d3bf40386cc6": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "5281d3bf40386cc6",
-"key": "210774061",
-"level": "B",
-"location": "New York, NY, United States",
-"missing": 3,
-"posted": "2026-08-04",
-"region": "New York / US",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Quantitative Research – Markets – Summer Internship - Associate– United States",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774061"
 },
 "5299478816613b26": {
 "category": "Transaction Services",
@@ -25128,46 +24071,6 @@
 "title": "Buyout Intern - March 2027I Milan (M/F)",
 "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Milan/Buyout-Intern---March-2027I-Milan--M-F-_JR1002349"
 },
-"5559a823d22243d8": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"start": "2027-12",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "5559a823d22243d8",
-"key": "210775228",
-"level": "B",
-"location": "BOURNEMOUTH, DORSET, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 - Corporate Functions - Corporate Analyst Development Program - Summer Internship - Bournemouth",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775228"
-},
 "556d74c9b9458922": {
 "category": "Banque BB",
 "close_checked": true,
@@ -25324,28 +24227,6 @@
 "url": "https://jobs.temasek.com.sg/job/Off-Cycle-Intern%2C-Sustainable-Solutions-%28Jan-Jun-2027%29-238891/1368996957/",
 "via": "YourFinanceJob · Private equity"
 },
-"55cf386aeca80d0a": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "55cf386aeca80d0a",
-"key": "210780497",
-"level": "B",
-"location": "Paris, Paris, France",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Paris / France",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 – Global Markets – Summer Internship - Paris",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780497"
-},
 "55d9615fe70d936a": {
 "category": "Banque BB",
 "close_checked": true,
@@ -25357,7 +24238,7 @@
 "key": "22262",
 "level": "B",
 "location": "",
-"missing": 0,
+"missing": 1,
 "posted": null,
 "region": "London / UK",
 "seed": true,
@@ -25591,47 +24472,6 @@
 "title": "2027 Commercial & Investment Bank Risk Management Summer Analyst Program",
 "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210690781"
 },
-"56c628f11663f012": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"team": "Valuation",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "56c628f11663f012",
-"key": "210765289",
-"level": "A",
-"location": "New York, NY, United States",
-"missing": 3,
-"posted": "2026-07-07",
-"region": "New York / US",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Finance & Business Management - Summer Analyst  (New York Metro)",
-"upgraded": true,
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210765289"
-},
 "56d5dddb11cf2c71": {
 "category": "Banque BB",
 "close_checked": true,
@@ -25776,47 +24616,6 @@
 "tier": "2",
 "title": "Consulting - Strategy & Operations Year-End Internship (Dec 26 - Feb 27)",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Consulting---Strategy---Operations-Year-End-Internship--Dec-26---Feb-27-_740556WD"
-},
-"5743c256f11f7d7f": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"deadline": "2026-11-30",
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"tests": [
-"HireVue",
-"Entretien vidéo"
-],
-"work_auth_mentioned": true
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "5743c256f11f7d7f",
-"key": "210766057",
-"level": "B",
-"location": "Malaysia",
-"missing": 3,
-"posted": "2026-07-31",
-"region": "Autre / NC",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Asia Analyst Development Program – Summer Analyst - Malaysia",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210766057"
 },
 "574deb69a8bbe1bc": {
 "category": "Autre (agrégateur)",
@@ -26286,51 +25085,6 @@
 "tier": "1",
 "title": "Internship Innovation and AI - Cards Issuing and Acquiring - Milano (f/m/x)",
 "url": "https://careers.db.com/professionals/search-roles/#/professional/job/75427"
-},
-"59037d9e07bcf4f8": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2027,
-2028,
-2029
-],
-"languages": [
-"italien"
-],
-"rolling": true,
-"start": "2027-04",
-"team": "M&A / IBD",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "59037d9e07bcf4f8",
-"key": "210779577",
-"level": "A",
-"location": "Milan, Italy",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Corporate Banking Program - Large-Cap - Off-Cycle Internship (April-September) - Milan",
-"upgraded": true,
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210779577"
 },
 "59164c3c759bd63a": {
 "category": "Transaction Services",
@@ -27121,28 +25875,6 @@
 "url": "https://careers.brevanhoward.com/gb/en/job/JR101633/2027-Summer-Internship-Program-QIS-London",
 "via": "YourFinanceJob · Summer internships"
 },
-"5bfc48f5160f2262": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "5bfc48f5160f2262",
-"key": "210786047",
-"level": "B",
-"location": "Frankfurt a. Main, Germany",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 – Global Markets – Summer Internship - Frankfurt",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210786047"
-},
 "5bffa063c1c31dee": {
 "category": "Transaction Services",
 "company": "PwC",
@@ -27849,28 +26581,6 @@
 "title": "Compliance Intern",
 "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Luxembourg/Compliance-Intern_R0007664"
 },
-"5e98e41986a204b4": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "5e98e41986a204b4",
-"key": "210773872",
-"level": "B",
-"location": "Geneve, GE, Switzerland",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Suisse",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Private Bank - Advisor Summer Internship Program - Geneva LatAm",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773872"
-},
 "5ea5363700017802": {
 "category": "Banque BB",
 "company": "BMO Capital Markets",
@@ -28337,47 +27047,6 @@
 "title": "Intern - Retail Lending & Credit Cards (Summer 2027)",
 "url": "https://commercebank.wd1.myworkdayjobs.com/en-US/CommerceJobs/job/811-Main-Flr-12/Intern---Retail-Lending---Credit-Cards--Summer-2027-_38579",
 "via": "YourFinanceJob · Summer internships"
-},
-"6057c2ae3637cf8b": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"deadline": "2026-10-31",
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"tests": [
-"HireVue",
-"Entretien vidéo"
-],
-"work_auth_mentioned": true
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "6057c2ae3637cf8b",
-"key": "210753819",
-"level": "B",
-"location": "Hong Kong",
-"missing": 3,
-"posted": "2026-06-30",
-"region": "Corée / Asie",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Corporate Analyst Development Program - Summer Analyst - Hong Kong",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210753819"
 },
 "6086aef88217bed3": {
 "category": "Banque BB",
@@ -30151,47 +28820,6 @@
 "title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 London",
 "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/Sales--Trading-and-Structuring-Off-Cycle-Internship-Programme-2027-London_JR-0000124716"
 },
-"65cbc17d03a3515e": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"deadline": "2026-11-30",
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"tests": [
-"HireVue",
-"Entretien vidéo"
-],
-"work_auth_mentioned": true
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "65cbc17d03a3515e",
-"key": "210766489",
-"level": "B",
-"location": "Philippines",
-"missing": 3,
-"posted": "2026-07-31",
-"region": "Autre / NC",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Asia Analyst Development Program - Summer Analyst - Philippines",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210766489"
-},
 "6604fd476de06a58": {
 "category": "Banque BB",
 "closed": "2026-11-04T02:29:17+00:00",
@@ -30377,28 +29005,6 @@
 "tier": "3",
 "title": "Title Compliance-AML CIU Intern- Summer 2027",
 "url": "https://careers-stifel.icims.com/jobs/10058/compliance-aml-ciu-intern--summer-2027/job?in_iframe=1"
-},
-"677012257c77eedc": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"first_seen": "2026-10-29T18:19:52+00:00",
-"hq": "New York",
-"id": "677012257c77eedc",
-"key": "210761734",
-"level": "B",
-"location": "China",
-"missing": 3,
-"posted": "2026-07-06",
-"region": "Autre / NC",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 China Seasonal Internship Program - Research & Analytics",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210761734"
 },
 "677ba607e392477b": {
 "category": "Banque BB",
@@ -32499,48 +31105,6 @@
 "title": "Private Bank and Wealth Management Summer Internship Programme 2027 Singapore",
 "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Singapore-Marina-Bay-Financial-Tower-2/Private-Bank-and-Wealth-Management-Summer-Internship-Programme-2027-Singapore_JR-0000117561"
 },
-"6db8858314be7ab7": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2025,
-2026,
-2027
-],
-"languages": [
-"espagnol"
-],
-"rolling": true,
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "6db8858314be7ab7",
-"key": "210780002",
-"level": "A",
-"location": "Madrid, Madrid, Spain",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Commercial & Investment Bank - Global Investment Banking Analyst Program - Off-Cycle Internship - Madrid",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780002"
-},
 "6dcf53b5761312e7": {
 "category": "Banque BB",
 "company": "Goldman Sachs",
@@ -33119,28 +31683,6 @@
 "title": "Markets Quantitative Analyst Summer Internship Program 2028 New York",
 "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Markets-Quantitative-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139049"
 },
-"6ffb1155532cbc6f": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "6ffb1155532cbc6f",
-"key": "210776873",
-"level": "B",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Quantitative Research - Risk - Off-Cycle - Associate – London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210776873"
-},
 "7001e76936339415": {
 "category": "Transaction Services",
 "company": "PwC",
@@ -33491,68 +32033,6 @@
 "tier": "1",
 "title": "2027 Information Technology Summer Internship Programme in London",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1967-2027-Information-Technology-Summer-Internship-Programme-in-London/en-GB"
-},
-"70e2441b6aa6a209": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2027,
-2028
-],
-"languages": [
-"espagnol"
-],
-"rolling": true,
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "70e2441b6aa6a209",
-"key": "210780014",
-"level": "A",
-"location": "Madrid, Madrid, Spain",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Commercial & Investment Bank - Global Investment Banking Working Student Program - Off-Cycle Internship – Madrid",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780014"
-},
-"70e50cf67d6e40d6": {
-"category": "Banque BB",
-"closed": "2026-10-29T19:15:45+00:00",
-"company": "ING",
-"cycle": "Stage",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "Amsterdam",
-"id": "70e50cf67d6e40d6",
-"key": "/job/Luxembourg-Sige-Lux-House/INTERNSHIP---Business-Management---Strategy---Private-Banking_REQ-10120999",
-"level": "B",
-"location": "Luxembourg (Siège Lux House)",
-"missing": 3,
-"posted": "2026-10-01",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "ING#workday#ing.wd3/ICSGBLCOR|ICSFRADIR",
-"source": "workday",
-"tier": "3",
-"title": "INTERNSHIP - Business Management & Strategy - Private Banking",
-"url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Luxembourg-Sige-Lux-House/INTERNSHIP---Business-Management---Strategy---Private-Banking_REQ-10120999"
 },
 "71223ada94efbd2c": {
 "category": "Banque BB",
@@ -33972,44 +32452,6 @@
 "tier": "2",
 "title": "Client Advisor Intern",
 "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/CAMBRIDGE-Ontario-Canada/Client-Advisor-Intern_R-0000193381"
-},
-"726ccc3ccad2f4b3": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"tests": [
-"HireVue"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "726ccc3ccad2f4b3",
-"key": "210765753",
-"level": "B",
-"location": "Columbus, OH, United States",
-"missing": 3,
-"posted": "2026-07-08",
-"region": "New York / US",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Corporate Analyst Development Program - Summer Analyst (Columbus)",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210765753"
 },
 "7275e9c82b5436d2": {
 "category": "Banque BB",
@@ -35031,45 +33473,6 @@
 "title": "Title Rotational Operations Intern- Summer 2027",
 "url": "https://careers-stifel.icims.com/jobs/9964/rotational-operations-intern--summer-2027/job?in_iframe=1"
 },
-"751b6adaeac38772": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "21 mois",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "751b6adaeac38772",
-"key": "210768182",
-"level": "B",
-"location": "Tempe, AZ, United States",
-"missing": 3,
-"posted": "2026-07-09",
-"region": "New York / US",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Financial Advisor Development Program - Summer Analyst Opportunity (OH, TX, AZ)",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210768182"
-},
 "752202ea40bfd097": {
 "category": "Transaction Services",
 "closed": "2026-11-21T01:51:37+00:00",
@@ -35232,28 +33635,6 @@
 "title": "Branch Seasonal Associate - Fenton, MI 3JK",
 "url": "https://raymondjames.wd1.myworkdayjobs.com/en-US/RaymondJamesEarlyCareers/job/Fenton-Michigan---United-States/Branch-Seasonal-Associate---Fenton--MI-3JK_R-0013736"
 },
-"75838a408ab3c2fb": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "75838a408ab3c2fb",
-"key": "210774894",
-"level": "B",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Asset Management - Risk Summer Internship Program - London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774894"
-},
 "759d8ef179019769": {
 "category": "Banque BB",
 "company": "Goldman Sachs",
@@ -35277,6 +33658,7 @@
 },
 "75bfecd93133e358": {
 "category": "Private Equity",
+"closed": "2026-11-29T00:33:36+00:00",
 "company": "Ardian",
 "cycle": "Stage",
 "details": {
@@ -35289,7 +33671,7 @@
 "key": "/job/Luxembourg/Infrastructure-Intern---Luxembourg---March-2027_JR1002223",
 "level": "A",
 "location": "Luxembourg",
-"missing": 2,
+"missing": 3,
 "posted": "2026-09-08",
 "region": "Europe (autre)",
 "seed": true,
@@ -35544,45 +33926,6 @@
 "tier": "1",
 "title": "2027 Markets Quantitative Trading & Research Associate Program – Off-Cycle Internship - Hong Kong",
 "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784369"
-},
-"76c4b68527a56c00": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2028
-],
-"rolling": true,
-"team": "Markets",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "76c4b68527a56c00",
-"key": "210774857",
-"level": "B",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 - Corporate Functions - Global Finance & Business Management - Summer Internship - London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774857"
 },
 "76c88e05c8903ee4": {
 "category": "Private Equity",
@@ -38609,7 +36952,6 @@
 "8203f2bcb7c5c35a": {
 "category": "Banque BB",
 "close_checked": true,
-"closed": "2026-10-31T00:15:28+00:00",
 "company": "Standard Chartered",
 "cycle": "Stage",
 "first_seen": "2026-10-30T02:12:58+00:00",
@@ -38618,7 +36960,7 @@
 "key": "https://jobs.standardchartered.com/job/Seoul-Global-Markets-Internship-Programme-Korea-2027/1373707157/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "level": "B",
 "location": "",
-"missing": 3,
+"missing": 0,
 "posted": null,
 "region": "Corée / Asie",
 "seed": false,
@@ -38627,48 +36969,6 @@
 "tier": "3",
 "title": "Global Markets Internship Programme Korea 2027 (Seoul, KR)",
 "url": "https://jobs.standardchartered.com/job/Seoul-Global-Markets-Internship-Programme-Korea-2027/1373707157/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS"
-},
-"821a1b4d52045f8e": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "6 mois",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"team": "M&A / IBD",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-],
-"work_auth_mentioned": true
-},
-"details_tried": true,
-"first_seen": "2026-10-29T18:19:52+00:00",
-"hq": "New York",
-"id": "821a1b4d52045f8e",
-"key": "210761731",
-"level": "A",
-"location": "China",
-"missing": 3,
-"posted": "2026-07-06",
-"region": "Autre / NC",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 China Seasonal Internship Program - Payments",
-"upgraded": true,
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210761731"
 },
 "822cbb179b679702": {
 "category": "Banque BB",
@@ -38920,28 +37220,6 @@
 "title": "Summer 2027- Indigenous Student Internship, New Brunswick",
 "upgraded": true,
 "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/MONCTON-New-Brunswick-Canada/Summer-2027--Indigenous-Student-Internship--New-Brunswick_R-0000193781"
-},
-"836ef75047dc4c5e": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "836ef75047dc4c5e",
-"key": "210774369",
-"level": "B",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 - Corporate Functions - Human Resources Analyst Development Program - Summer Internship - London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774369"
 },
 "837527906bd51337": {
 "category": "Autre (agrégateur)",
@@ -39206,28 +37484,6 @@
 "title": "2027 Summer Analyst, RCMC Asset Management",
 "url": "https://www.related.jobs/jobs/22030?lang=en-us",
 "via": "YourFinanceJob · Summer internships"
-},
-"841a7139423dfa75": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "841a7139423dfa75",
-"key": "210773869",
-"level": "B",
-"location": "Chicago, IL, United States",
-"missing": 3,
-"posted": "2026-08-24",
-"region": "New York / US",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Data & AI Program - Summer Internship - Analyst - United States",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773869"
 },
 "844de8870d8e2464": {
 "category": "M&A Mid-Market",
@@ -40680,7 +38936,7 @@
 "key": "https://jobs.standardchartered.com/job/Seoul-Mergers-&-Acquisitions-Corporate-&-Investment-Banking-Internship-Programme-Korea-2027/1373707057/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "level": "A",
 "location": "",
-"missing": 0,
+"missing": 1,
 "posted": null,
 "region": "Corée / Asie",
 "seed": false,
@@ -40949,6 +39205,40 @@
 "tier": "3",
 "title": "Intern, Sustainable Solutions Group APAC",
 "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Singapore/Intern--Sustainable-Solutions-Group-APAC_REQ-10122371"
+},
+"8a094d6c462c5ffa": {
+"category": "Banque BB",
+"company": "Morgan Stanley",
+"cycle": "Off-cycle",
+"details": {
+"documents": [
+"CV",
+"Lettre de motivation"
+],
+"duration": "12 mois",
+"start": "2027-06",
+"study": [
+"année pénultième"
+],
+"team": "Markets"
+},
+"details_tried": true,
+"first_seen": "2026-11-29T00:33:36+00:00",
+"hq": "New York",
+"id": "8a094d6c462c5ffa",
+"key": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21513-2027-Financial-Resources-Strategy-Industrial-Placement-Internship-London/en-GB",
+"level": "B",
+"location": "London",
+"missing": 0,
+"posted": null,
+"region": "London / UK",
+"seed": false,
+"skey": "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week",
+"source": "aggregator",
+"tier": "1",
+"title": "2027 Financial Resources & Strategy Industrial Placement Internship (London)",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21513-2027-Financial-Resources-Strategy-Industrial-Placement-Internship-London/en-GB",
+"via": "YourFinanceJob · Investment banks"
 },
 "8a20114549cd2777": {
 "category": "Transaction Services",
@@ -41515,28 +39805,6 @@
 "title": "FY27 - Intern - IFS - Finance",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/FY27---Intern---IFS---Finance_772833WD"
 },
-"8c42dc9041fe6a07": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "8c42dc9041fe6a07",
-"key": "210774271",
-"level": "B",
-"location": "Frankfurt a. Main, Germany",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Private Bank - Advisor Summer Internship Program - Frankfurt, Munich, Hamburg",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774271"
-},
 "8c49390babc4ae0e": {
 "category": "Banque BB",
 "company": "RBC Capital Markets",
@@ -41761,51 +40029,6 @@
 "tier": "2",
 "title": "Stagiaire Consulting & Risk",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Casablanca/Stagiaire-Consulting---Risk_750231WD"
-},
-"8d4e5fd47b2d299a": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2026,
-2027,
-2028
-],
-"languages": [
-"allemand"
-],
-"rolling": true,
-"start": "2027-09",
-"team": "M&A / IBD",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "8d4e5fd47b2d299a",
-"key": "210779707",
-"level": "A",
-"location": "Zurich, ZH, Switzerland",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Suisse",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Corporate Banking Program - Large Cap - Off-Cycle Internship (Sept-Dec) - Zurich",
-"upgraded": true,
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210779707"
 },
 "8d763787a2c71c94": {
 "category": "Boutique M&A",
@@ -42130,51 +40353,6 @@
 "tier": "2",
 "title": "Financial Planner Relationship Intern",
 "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/MONTRAL-Quebec-Canada/Financial-Planner-Relationship-Intern_R-0000192909-2"
-},
-"8e512869ff0dc537": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2025,
-2026,
-2027
-],
-"languages": [
-"espagnol"
-],
-"rolling": true,
-"start": "2027-07",
-"team": "M&A / IBD",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "8e512869ff0dc537",
-"key": "210779692",
-"level": "A",
-"location": "Madrid, Madrid, Spain",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Corporate Banking Analyst Program - Large Cap - Off-Cycle Internship (July-Dec) - Madrid",
-"upgraded": true,
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210779692"
 },
 "8e5a6ec195fd9b01": {
 "category": "Banque BB",
@@ -42730,42 +40908,6 @@
 "title": "Stage Group Compliance & Tax Transparency - Janvier 2027",
 "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/Rothschildandco_Lateral/job/Paris/Stage-Group-Compliance---Tax-Transparency---Janvier-2027_JR016476"
 },
-"8fa91d8df0d497b6": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2028
-],
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "8fa91d8df0d497b6",
-"key": "210775710",
-"level": "A",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Investment Banking Analyst Program - Summer Internship - London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775710"
-},
 "8fbadedaa484f9d1": {
 "category": "Banque BB",
 "company": "Nomura",
@@ -43034,6 +41176,7 @@
 },
 "90a09acebfe9509e": {
 "category": "Banque BB",
+"closed": "2026-11-29T00:33:36+00:00",
 "company": "MUFG",
 "cycle": "Summer",
 "first_seen": "2026-10-05T11:47:54+00:00",
@@ -43160,34 +41303,6 @@
 "title": "Digital Transformation Intern - Milano [DIG]",
 "upgraded": true,
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Milan/Digital-Transformation-Intern---Milano--DIG-_749880WD"
-},
-"91094bc59044d7f9": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"grad_years": [
-2028
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "91094bc59044d7f9",
-"key": "210774757",
-"level": "A",
-"location": "Dublin, Ireland",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Commercial & Investment Bank – Global Payments Analyst Program - Summer Internship – Dublin",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774757"
 },
 "910f8599e72735a7": {
 "category": "Transaction Services",
@@ -43445,28 +41560,6 @@
 "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Miami-FL/Hotels-and-Hospitality-Summer-2027-Internship---Miami--FL_REQ542763",
 "via": "YourFinanceJob · Summer internships"
 },
-"91deecf52e6c174e": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "91deecf52e6c174e",
-"key": "210774281",
-"level": "B",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Private Bank - Investment Solutions Summer Internship Program - London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774281"
-},
 "91e34b2d6d2dd0ad": {
 "category": "Banque BB",
 "close_checked": true,
@@ -43538,28 +41631,6 @@
 "tier": "3",
 "title": "(Sec) Financial Markets Sales Intern - 2027 1H",
 "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Seoul/XMLNAME--Sec--Financial-Markets-Sales-Intern---2027-1H_REQ-10124316"
-},
-"92840a770a19b040": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "92840a770a19b040",
-"key": "210774210",
-"level": "B",
-"location": "Madrid, Madrid, Spain",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Private Bank - Advisor Summer Internship Program - Madrid",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774210"
 },
 "928d0398979efb6f": {
 "category": "Autre (agrégateur)",
@@ -44539,46 +42610,6 @@
 "url": "https://jobs.temasek.com.sg/job/Shanghai-Project-Intern%2C-AI-for-Investment-%28Shanghai%29-%28Sep-Dec-2026%29-SH-200040/1372561257/",
 "via": "YourFinanceJob · Private equity"
 },
-"95a30c2a9dc34ae4": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"deadline": "2026-11-01",
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2028
-],
-"rolling": true,
-"team": "Infrastructure",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "95a30c2a9dc34ae4",
-"key": "210775302",
-"level": "A",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-09-01",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Corporate Banking Analyst Program - Summer Internship - London",
-"upgraded": true,
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775302"
-},
 "95b14fe44de83d44": {
 "category": "M&A Mid-Market",
 "close_checked": true,
@@ -45026,36 +43057,6 @@
 "url": "https://wsfsbank.wd1.myworkdayjobs.com/en-US/wsfscareers/job/Wilmington-DE/XMLNAME-2027-Summer-Internship---Enterprise-Learning---Change-Management_R-104138-2",
 "via": "YourFinanceJob · Summer internships"
 },
-"96f300db6123da0b": {
-"category": "Banque BB",
-"closed": "2026-10-29T20:37:46+00:00",
-"company": "Deutsche Bank",
-"cycle": "Stage",
-"details": {
-"languages": [
-"allemand"
-],
-"study": [
-"césure / gap year"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-09T14:41:23+00:00",
-"hq": "Frankfurt",
-"id": "96f300db6123da0b",
-"key": "/job/Luxembourg-2-Blvd-K-Adenauer/Intern--Luxembourg-_R0450544",
-"level": "B",
-"location": "Luxembourg 2 Blvd K. Adenauer",
-"missing": 3,
-"posted": "2026-09-17",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "Deutsche Bank#workday#db.wd3/DBWebsite",
-"source": "workday",
-"tier": "1",
-"title": "Intern (Luxembourg)",
-"url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Luxembourg-2-Blvd-K-Adenauer/Intern--Luxembourg-_R0450544"
-},
 "96ff418276bb220d": {
 "category": "Autre (agrégateur)",
 "company": "NXP Semiconductors",
@@ -45330,28 +43331,6 @@
 "title": "Data Center Operations Intern, Summer 2027 (Hybrid, NYC)",
 "url": "https://job-boards.greenhouse.io/memx/jobs/5449276008",
 "via": "YourFinanceJob · Summer internships"
-},
-"980eaa60c200d4da": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"first_seen": "2026-10-29T18:19:52+00:00",
-"hq": "New York",
-"id": "980eaa60c200d4da",
-"key": "210774659",
-"level": "B",
-"location": "Shanghai, China",
-"missing": 3,
-"posted": "2026-07-30",
-"region": "Corée / Asie",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 China Seasonal Internship Program - Asset Management - Research Analyst",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774659"
 },
 "983fdd42a267c0a1": {
 "category": "Banque BB",
@@ -45824,28 +43803,6 @@
 "title": "Intern - TDS",
 "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Houston-Texas/Intern---TDS_R_1522219"
 },
-"99975997e7e2a662": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "99975997e7e2a662",
-"key": "210780476",
-"level": "B",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 – Research – Summer Internship - London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780476"
-},
 "99a199a33aa8783a": {
 "category": "Banque BB",
 "closed": "2026-11-14T09:25:26+00:00",
@@ -46083,28 +44040,6 @@
 "tier": "2",
 "title": "Internship - Project Manager (6-month contract)",
 "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Luxembourg/Internship---Project-Manager--6-month-contract-_R0007604"
-},
-"9a339c29885a6a90": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "9a339c29885a6a90",
-"key": "210774074",
-"level": "B",
-"location": "New York, NY, United States",
-"missing": 3,
-"posted": "2026-08-04",
-"region": "New York / US",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Quantitative Research – Asset Management – Summer Internship – Analyst - United States",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774074"
 },
 "9a40d831ac4565b2": {
 "category": "Transaction Services",
@@ -48422,27 +46357,6 @@
 "title": "2028 Investment Banking Summer Internship – Early Careers (Houston)",
 "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/HOUSTON-TX/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Houston-_R-584479"
 },
-"a0dec10fcee623f7": {
-"category": "Banque BB",
-"closed": "2026-10-29T19:15:45+00:00",
-"company": "Barclays",
-"cycle": "Off-cycle",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "London",
-"id": "a0dec10fcee623f7",
-"key": "/job/Zurich-Beethovenstrasse-19/Sales--Trading-and-Structuring-Off-Cycle-Internship-Programme-2027-Zurich_JR-0000124764",
-"level": "B",
-"location": "Zurich, Beethovenstrasse 19",
-"missing": 3,
-"posted": "2026-09-05",
-"region": "Suisse",
-"seed": true,
-"skey": "Barclays#workday#barclays.wd3/External_Career_Site_Barclays",
-"source": "workday",
-"tier": "1",
-"title": "Sales, Trading and Structuring Off Cycle Internship Programme 2027 Zurich",
-"url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Zurich-Beethovenstrasse-19/Sales--Trading-and-Structuring-Off-Cycle-Internship-Programme-2027-Zurich_JR-0000124764"
-},
 "a0ee7a68fda310b9": {
 "category": "Autre (agrégateur)",
 "company": "Euronext",
@@ -49435,32 +47349,6 @@
 "title": "2027 Information Technology Summer Analyst (Equity Technology) - Hong Kong",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2053-2027-Information-Technology-Summer-Analyst-Equity-Technology-Hong-Kong/en-GB"
 },
-"a5c20fa9653d7c02": {
-"category": "M&A Mid-Market",
-"closed": "2026-10-29T20:37:46+00:00",
-"company": "Raymond James",
-"cycle": "Summer",
-"details": {
-"duration": "4–6 mois",
-"team": "M&A / IBD"
-},
-"details_tried": true,
-"first_seen": "2026-10-12T17:00:55+00:00",
-"hq": "St. Petersburg",
-"id": "a5c20fa9653d7c02",
-"key": "/job/NC---Charlotte---650-S-Tryon-St-Ste-1525/XMLNAME-2027-Investment-Banking-Summer-Analyst-Consumer-Charlotte--NC_R-0012361",
-"level": "A",
-"location": "",
-"missing": 3,
-"posted": "2026-10-12",
-"region": "New York / US",
-"seed": false,
-"skey": "Raymond James#workday#raymondjames.wd1/RaymondJamesEarlyCareers",
-"source": "workday",
-"tier": "3",
-"title": "2027 Investment Banking Summer Analyst Consumer Charlotte, NC",
-"url": "https://raymondjames.wd1.myworkdayjobs.com/en-US/RaymondJamesEarlyCareers/job/NC---Charlotte---650-S-Tryon-St-Ste-1525/XMLNAME-2027-Investment-Banking-Summer-Analyst-Consumer-Charlotte--NC_R-0012361"
-},
 "a5c92adeceb9001b": {
 "category": "Banque BB",
 "closed": "2026-11-28T19:09:56+00:00",
@@ -49703,28 +47591,6 @@
 "tier": "3",
 "title": "Stagiaire département Transaction Services – Wholesale Banking H/F/X",
 "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSFRADIR/job/Paris-Bercy/Stagiaire-dpartement-Transaction-Services---Wholesale-Banking-H-F-X_REQ-10054356"
-},
-"a6958035985285ac": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "a6958035985285ac",
-"key": "210780517",
-"level": "B",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 – Global Markets – Summer Internship - London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780517"
 },
 "a6a5d2cccd0b563a": {
 "category": "Transaction Services",
@@ -50361,28 +48227,6 @@
 "title": "Consulting - Digital, Cloud, Data (Data) Year-End Internship (Dec 26 - Feb 27)",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Consulting---Digital--Cloud--Data--Data--Year-End-Internship--Dec-26---Feb-27-_740962WD"
 },
-"a8d270215747eeec": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "a8d270215747eeec",
-"key": "210765972",
-"level": "B",
-"location": "Newark, DE, United States",
-"missing": 3,
-"posted": "2026-07-07",
-"region": "New York / US",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Operations Analyst Program - Summer Analyst (AZ, DE, FL, OH, TX)",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210765972"
-},
 "a8dd0d96254c1b53": {
 "category": "Banque BB",
 "company": "ING",
@@ -50991,43 +48835,6 @@
 "title": "Assistant chef de projet édition financière - Stage - F/H",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Neuilly-sur-Seine/Assistant-chef-de-projet-dition-financire---Stage_764385WD"
 },
-"aa22c09bb585815f": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"documents": [
-"CV"
-],
-"grad_years": [
-2028
-],
-"rolling": true,
-"tests": [
-"HireVue",
-"Entretien vidéo",
-"Superday"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "aa22c09bb585815f",
-"key": "210775727",
-"level": "A",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Commercial & Investment Banking - Risk Management Program - Summer Internship - London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775727"
-},
 "aa2437898923e45f": {
 "category": "Boutique M&A",
 "company": "LionTree",
@@ -51294,47 +49101,6 @@
 "title": "Corporate Bank - Trade Finance & Lending Local Intern",
 "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Beijing-China-Central-Place/Corporate-Bank---Trade-Finance---Lending-Local-Intern_R0453523",
 "via": "YourFinanceJob · Student & graduate"
-},
-"ab283ae3996a8260": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"team": "Valuation",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "ab283ae3996a8260",
-"key": "210768195",
-"level": "A",
-"location": "Columbus, OH, United States",
-"missing": 3,
-"posted": "2026-07-09",
-"region": "New York / US",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Chase Leadership Development Program - Summer Analyst Opportunity (OH, TX, DE)",
-"upgraded": true,
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210768195"
 },
 "ab46022cd7586bf9": {
 "category": "Transaction Services",
@@ -52160,46 +49926,6 @@
 "title": "Leasing Summer 2027 Internship - Denver, CO",
 "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Denver-CO/Leasing-Summer-2027-Internship---Denver--CO_REQ540045",
 "via": "YourFinanceJob · Summer internships"
-},
-"ae6eb6c559019ed2": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"start": "2027-12",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "ae6eb6c559019ed2",
-"key": "210775238",
-"level": "B",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 - Corporate Functions - Corporate Analyst Development Program - Summer Internship - London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775238"
 },
 "ae7ab1a65fe5f15d": {
 "category": "M&A Mid-Market",
@@ -53188,48 +50914,6 @@
 "title": "Branch Seasonal Associate - Sumter, SC QBF",
 "url": "https://raymondjames.wd1.myworkdayjobs.com/en-US/RaymondJamesEarlyCareers/job/Sumter-South-Carolina---United-States/Branch-Seasonal-Associate---Sumter--SC-QBF_R-0013780"
 },
-"b1cbc60584fc5463": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2025,
-2026,
-2027
-],
-"languages": [
-"arabe"
-],
-"rolling": true,
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "b1cbc60584fc5463",
-"key": "210780201",
-"level": "A",
-"location": "Dubai, United Arab Emirates",
-"missing": 3,
-"posted": "2026-09-01",
-"region": "Moyen-Orient",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Commercial & Investment Bank - Global Investment Banking Analyst Program - Off-Cycle Internship Dubai",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780201"
-},
 "b1d04001583f6480": {
 "category": "Banque BB",
 "close_checked": true,
@@ -53424,28 +51108,6 @@
 "tier": "3",
 "title": "2027 Technology Internship - Valuation Services Software Engineer - 6-month Internship (January – July)",
 "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Dublin-Ireland/XMLNAME-2027-Technology-Internship---Valuation-Services-Software-Engineer---6-month-Internship--January---July-_R_1513793"
-},
-"b29a6055c4626d97": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "b29a6055c4626d97",
-"key": "210774194",
-"level": "B",
-"location": "Luxembourg, Luxembourg, Luxembourg",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Private Bank - Advisor Summer Internship Program - Luxembourg",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774194"
 },
 "b29f31c03d3cb0b2": {
 "category": "Banque BB",
@@ -54627,27 +52289,6 @@
 "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpCareers/job/Indonesia---Jakarta/Summer-Internship---Wells---Indonesia_RQ116665-1",
 "via": "YourFinanceJob · Summer internships"
 },
-"b6ba5aa82f3dc415": {
-"category": "Transaction Services",
-"closed": "2026-10-29T19:15:45+00:00",
-"company": "PwC",
-"cycle": "Off-cycle",
-"first_seen": "2026-10-22T15:58:30+00:00",
-"hq": "London",
-"id": "b6ba5aa82f3dc415",
-"key": "/job/Neuilly-sur-Seine/Stage-en-fiscalit-des-entreprises---Avril-2027---F-H_762712WD",
-"level": "B",
-"location": "Neuilly-sur-Seine",
-"missing": 3,
-"posted": "2026-10-22",
-"region": "Paris / France",
-"seed": false,
-"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
-"source": "workday",
-"tier": "2",
-"title": "Stage en fiscalité des entreprises - Avril 2027 - F/H",
-"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Neuilly-sur-Seine/Stage-en-fiscalit-des-entreprises---Avril-2027---F-H_762712WD"
-},
 "b6fad51d4cad06dc": {
 "category": "Transaction Services",
 "closed": "2026-11-26T11:33:36+00:00",
@@ -54753,46 +52394,6 @@
 "title": "2028 Investment Banking Summer Analyst - New York ",
 "url": "https://job-boards.greenhouse.io/ducerapartnerscampus/jobs/8030829003"
 },
-"b71e3d6fa288ff60": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"deadline": "2026-11-01",
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2028
-],
-"rolling": true,
-"team": "M&A / IBD",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "b71e3d6fa288ff60",
-"key": "210775312",
-"level": "A",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Corporate Banking Analyst Program - Public Sector - Summer Internship - London",
-"upgraded": true,
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775312"
-},
 "b7219f9f11b66ed9": {
 "category": "Banque BB",
 "company": "Goldman Sachs",
@@ -54862,28 +52463,6 @@
 "tier": "3",
 "title": "2027 KeyBank Corporate Real Estate Summer Internship - Cleveland, OH",
 "url": "https://keybank.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Brooklyn-OH/XMLNAME-2027-KeyBank-Corporate-Real-Estate-Summer-Internship---Cleveland--OH_R-42994"
-},
-"b7347e504799d25f": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "b7347e504799d25f",
-"key": "210774235",
-"level": "B",
-"location": "Zurich, ZH, Switzerland",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Suisse",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Private Bank - Advisor Summer Internship Program - Zurich",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774235"
 },
 "b75a1538aa70b41f": {
 "category": "Banque BB",
@@ -55207,28 +52786,6 @@
 "tier": "2",
 "title": "Private Equity Internship - Frankfurt TMM (July - September 2027)",
 "url": "https://tritonpartners.wd3.myworkdayjobs.com/en-US/External/job/Frankfurt/PE-Intern-FFM-TMM-Q3-2027_R1123"
-},
-"b82bc754f03b8cba": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "b82bc754f03b8cba",
-"key": "210775278",
-"level": "B",
-"location": "Frankfurt a. Main, Germany",
-"missing": 3,
-"posted": "2026-09-01",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Asset Management Investments - Analyst Training Program - Off-Cycle-Frankfurt",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775278"
 },
 "b834f463305dba88": {
 "category": "M&A Mid-Market",
@@ -55657,69 +53214,6 @@
 "tier": "2",
 "title": "Tax - Corporate Tax Off-Cycle Internship (Jan - Jun 27)",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Tax---Corporate-Tax-Off-Cycle-Internship--Jan---Jun-27-_737974WD"
-},
-"b99a47cf8aae3213": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "b99a47cf8aae3213",
-"key": "210776890",
-"level": "B",
-"location": "Paris, Paris, France",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Paris / France",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Quantitative Research - Risk - Off-Cycle – Analyst – Paris",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210776890"
-},
-"b9a57ba1a0c8ece5": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"deadline": "2026-11-30",
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"tests": [
-"HireVue",
-"Entretien vidéo"
-],
-"work_auth_mentioned": true
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "b9a57ba1a0c8ece5",
-"key": "210766050",
-"level": "B",
-"location": "Indonesia",
-"missing": 3,
-"posted": "2026-07-31",
-"region": "Autre / NC",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Asia Analyst Development Program – Summer Analyst - Indonesia",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210766050"
 },
 "b9a6f8d5c0e7dba8": {
 "category": "Banque BB",
@@ -56820,49 +54314,6 @@
 "url": "https://rothschildandco.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1019-Stage-Rothschild-Co-immobilier-Global-Advisory-Juillet-Septembre-2027/en-GB",
 "via": "YourFinanceJob · Boutique advisory"
 },
-"bd61f0f52d43188e": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2027,
-2028
-],
-"languages": [
-"arabe"
-],
-"rolling": true,
-"team": "M&A / IBD",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-29T18:19:52+00:00",
-"hq": "New York",
-"id": "bd61f0f52d43188e",
-"key": "210742406",
-"level": "A",
-"location": "Riyadh, Saudi Arabia",
-"missing": 3,
-"posted": "2026-04-30",
-"region": "Moyen-Orient",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Corporate Banking - Large-Cap - Off-Cycle Internship Program – Saudi Arabia",
-"upgraded": true,
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210742406"
-},
 "bd62def1ba3dfd1a": {
 "category": "Banque BB",
 "company": "RBC Capital Markets",
@@ -57058,28 +54509,6 @@
 "title": "Werkstudent Eventmanagement bei WoMen@Allianz (m/w/d)",
 "url": "https://careers.allianz.com/global/en/job/108251/Werkstudent-Eventmanagement-bei-WoMen-Allianz-m-w-d",
 "via": "YourFinanceJob · Spring weeks & insight days"
-},
-"bdbedbf1fd3f68b1": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "bdbedbf1fd3f68b1",
-"key": "210775295",
-"level": "B",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Asset Management Investments - Summer Internship Program - London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775295"
 },
 "bdcd509c7662ccdc": {
 "category": "Private Equity",
@@ -57320,28 +54749,6 @@
 "tier": "1",
 "title": "Private Equity-Co-investment Stage - Juillet 2027 | Paris (M/F)",
 "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Private-Equity-Co-investment-Stage---Juillet-2027---Paris--M-F-_JR1002339"
-},
-"be729b5cbf5d856a": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "be729b5cbf5d856a",
-"key": "210783022",
-"level": "B",
-"location": "Singapore, Singapore",
-"missing": 3,
-"posted": "2026-08-27",
-"region": "Corée / Asie",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Data & AI Program - Summer Internship - Singapore",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783022"
 },
 "bea8d5998f57a9cc": {
 "category": "Banque BB",
@@ -57960,37 +55367,6 @@
 "tier": "1",
 "title": "Stage Analyste Multi Gestion - Janvier 2027",
 "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/Rothschildandco_Lateral/job/Paris/Stage-Analyste-Multi-Gestion---Janvier-2027_JR016414"
-},
-"c07b5f726001f2cb": {
-"category": "Banque BB",
-"closed": "2026-10-29T19:15:45+00:00",
-"company": "Barclays",
-"cycle": "Summer",
-"details": {
-"duration": "10 sem.",
-"start": "2027-06",
-"study": [
-"année pénultième"
-],
-"team": "Research",
-"work_auth_mentioned": true
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "London",
-"id": "c07b5f726001f2cb",
-"key": "/job/Canary-Wharf-1-Churchill-Place/Global-Transaction-Banking-Summer-Internship-Programme-2027-London_JR-0000124230",
-"level": "B",
-"location": "Canary Wharf, 1 Churchill Place",
-"missing": 3,
-"posted": "2026-09-05",
-"region": "London / UK",
-"seed": true,
-"skey": "Barclays#workday#barclays.wd3/External_Career_Site_Barclays",
-"source": "workday",
-"tier": "1",
-"title": "Global Transaction Banking Summer Internship Programme 2027 London",
-"url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/Global-Transaction-Banking-Summer-Internship-Programme-2027-London_JR-0000124230"
 },
 "c0b14d38038f85a2": {
 "category": "Autre (agrégateur)",
@@ -58736,6 +56112,27 @@
 "tier": "1",
 "title": "Real Estate Private Equity Intern - December 2026 - Q1 2027  / Frankfurt (M/F)",
 "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Frankfurt/Real-Estate-Private-Equity-Intern---November-2026---Q1-2027----Frankfurt--M-F-_JR1002217"
+},
+"c4018585de58a288": {
+"category": "Banque BB",
+"company": "Morgan Stanley",
+"cycle": "Off-cycle",
+"first_seen": "2026-11-29T00:33:36+00:00",
+"hq": "New York",
+"id": "c4018585de58a288",
+"key": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21511-2027-Sales-Trading-Industrial-Placement-Internship-London/en-GB",
+"level": "B",
+"location": "London",
+"missing": 0,
+"posted": null,
+"region": "London / UK",
+"seed": false,
+"skey": "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week",
+"source": "aggregator",
+"tier": "1",
+"title": "2027 Sales & Trading Industrial Placement Internship (London)",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21511-2027-Sales-Trading-Industrial-Placement-Internship-London/en-GB",
+"via": "YourFinanceJob · Investment banks"
 },
 "c42e7666e83a55f3": {
 "category": "Banque BB",
@@ -59804,45 +57201,6 @@
 "tier": "1",
 "title": "2027 Investment Banking Internship – Frankfurt, Equity Capital Markets (July / October Start Dates)",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1833-2027-Investment-Banking-Internship-Frankfurt-Equity-Capital-Markets-July-October-Start-Dates/en-GB"
-},
-"c78739536bd3289f": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "c78739536bd3289f",
-"key": "210775305",
-"level": "B",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Chase Digital Development Programme – Summer Internship (London)",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775305"
 },
 "c79640f8fabb4ebe": {
 "category": "Banque BB",
@@ -61660,30 +59018,6 @@
 "title": "2027 Equity Research Summer Internship Programme - London",
 "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1929-2027-Equity-Research-Summer-Internship-Programme-London/en-GB"
 },
-"cd88415da3e55bfb": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "cd88415da3e55bfb",
-"key": "210774762",
-"level": "A",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Commercial & Investment Bank - Global Payments Analyst Program - Summer Internship - London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774762"
-},
 "cdbe486e699f12a7": {
 "category": "Transaction Services",
 "company": "KPMG",
@@ -61703,28 +59037,6 @@
 "tier": "2",
 "title": "Stage Audit Special Assurance Services - Rotterdam / Den Haag",
 "url": "https://jobs.smartrecruiters.com/KPMGNederland/744000164062466"
-},
-"cdc75597ecf49897": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "cdc75597ecf49897",
-"key": "210774745",
-"level": "B",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Data & AI - Summer Internship -  Glasgow, London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774745"
 },
 "cde008a879d88f37": {
 "category": "Banque BB",
@@ -62130,28 +59442,6 @@
 "title": "Risk Services - Program Management (AI Hub) Off-Cycle Internship (Jan - Jun 27)",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore---Marina-One/Risk-Services---Program-Management--AI-Hub--Off-Cycle-Internship--Jan---Jun-27-_766566WD"
 },
-"cf125edee2023b09": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "cf125edee2023b09",
-"key": "210773761",
-"level": "B",
-"location": "Amsterdam, Noord-Holland, Netherlands",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Private Bank - Advisor Summer Internship Program - Amsterdam",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773761"
-},
 "cf1b47892abcfd55": {
 "category": "Banque BB",
 "close_checked": true,
@@ -62284,28 +59574,6 @@
 "title": "STAGE - Stratégie et Plan Long Terme (périmètre Afrique) - H/F",
 "url": "https://jobs.totalenergies.com/en_US/careers/JobDetail/STAGE-Strat-gie-et-Plan-Long-Terme-p-rim-tre-Afrique-H-F/85090",
 "via": "YourFinanceJob · France"
-},
-"cf4f743cdf776188": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "cf4f743cdf776188",
-"key": "210773978",
-"level": "B",
-"location": "New York, NY, United States",
-"missing": 3,
-"posted": "2026-08-03",
-"region": "New York / US",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Quantitative Research - Risk and Treasury - Summer Internship - Associate - United States",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773978"
 },
 "cf620b12276d33e2": {
 "category": "Transaction Services",
@@ -62636,28 +59904,6 @@
 "title": "Praktikants/-e PwC Audita nodaļā",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Riga/Praktikants--e-PwC-Audita-noda_771082WD"
 },
-"d067b8f77adc8083": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "d067b8f77adc8083",
-"key": "210773791",
-"level": "B",
-"location": "Athens, Attica, Greece",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Autre / NC",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Private Bank - Advisor Summer Internship Program - Athens",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773791"
-},
 "d06e274a28283095": {
 "category": "Autre (agrégateur)",
 "company": "EEX",
@@ -62867,48 +60113,6 @@
 "title": "Transfer Pricing - Japanese Business Network (JBN) - Intern - Summer 2027",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/Transfer-Pricing---Japanese-Business-Network---Intern---Summer-2027_756415WD"
 },
-"d11b6970bf7b4b16": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2027,
-2028
-],
-"languages": [
-"néerlandais"
-],
-"rolling": true,
-"start": "2027-09",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "d11b6970bf7b4b16",
-"key": "210780224",
-"level": "A",
-"location": "Amsterdam, Noord-Holland, Netherlands",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Commercial & Investment Bank - Global Investment Banking Analyst Program - Off-Cycle Internship (September-December) - Amsterdam",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780224"
-},
 "d1328270a5dc6895": {
 "category": "Investisseur institutionnel",
 "company": "Temasek",
@@ -63093,48 +60297,6 @@
 "tier": "2",
 "title": "Relationship Manager Intern, Business Markets",
 "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/BURNABY-British-Columbia-Canada/Relationship-Manager-Intern--Business-Markets_R-0000193317"
-},
-"d1e324e39a9a915e": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"deadline": "2026-07-31",
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2026,
-2027,
-2028
-],
-"rolling": true,
-"team": "M&A / IBD",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-29T18:19:52+00:00",
-"hq": "New York",
-"id": "d1e324e39a9a915e",
-"key": "210742641",
-"level": "A",
-"location": "Paris, Paris, France",
-"missing": 3,
-"posted": "2026-04-30",
-"region": "Paris / France",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Corporate Banking - Large-Cap - Off-Cycle Internship Program – Paris",
-"upgraded": true,
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210742641"
 },
 "d1f4ae72800ef1e3": {
 "category": "Boutique M&A",
@@ -63826,28 +60988,6 @@
 "title": "2028 Equities: Sales & Trading Summer Intern Program – New York",
 "url": "https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-6/candidate/so/pm/1/pl/2/opp/3260-2028-Equities-Sales-Trading-Summer-Intern-Program-New-York/en-GB"
 },
-"d3f8ab7fa778f9b5": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "d3f8ab7fa778f9b5",
-"key": "210774038",
-"level": "B",
-"location": "New York, NY, United States",
-"missing": 3,
-"posted": "2026-08-04",
-"region": "New York / US",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Quantitative Research – Markets – Summer Internship - Analyst – United States",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774038"
-},
 "d40851fc3d7890b3": {
 "category": "Banque BB",
 "company": "Goldman Sachs",
@@ -64185,46 +61325,6 @@
 "tier": "2",
 "title": "Werkstudent Audit",
 "url": "https://jobs.smartrecruiters.com/deloittenetherlands/743999929924407"
-},
-"d5e25c9037285194": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"start": "2027-12",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "d5e25c9037285194",
-"key": "210774353",
-"level": "B",
-"location": "EDINBURGH, MIDLOTHIAN, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 - Corporate Functions - Corporate Analyst Development Program - Summer Internship - Edinburgh",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774353"
 },
 "d5e99e59caba0699": {
 "category": "Corporate Finance",
@@ -65318,45 +62418,6 @@
 "title": "Werkstudent Business Tax",
 "url": "https://jobs.smartrecruiters.com/deloittenetherlands/744000151888691"
 },
-"d8fa3ef347d3b09e": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2026,
-2027,
-2028
-],
-"languages": [
-"allemand"
-],
-"rolling": true,
-"team": "M&A / IBD"
-},
-"details_tried": true,
-"first_seen": "2026-10-29T18:19:52+00:00",
-"hq": "New York",
-"id": "d8fa3ef347d3b09e",
-"key": "210742043",
-"level": "A",
-"location": "Frankfurt a. Main, Germany",
-"missing": 3,
-"posted": "2026-04-30",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Corporate & Investment Bank - Global Investment Banking Analyst Program - Off-Cycle Internship - Frankfurt",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210742043"
-},
 "d8fb0925d7f0732c": {
 "category": "M&A Mid-Market",
 "company": "Kepler Cheuvreux",
@@ -65654,28 +62715,6 @@
 "tier": "3",
 "title": "Our internship offers",
 "url": "https://totalenergies.com/careers"
-},
-"da1663e83647ac21": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Stage",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "da1663e83647ac21",
-"key": "210774454",
-"level": "B",
-"location": "Columbus, OH, United States",
-"missing": 3,
-"posted": "2026-08-26",
-"region": "New York / US",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Focused Analytics Solutions Team (FAST) Intern Associate Program – Analytics Solutions",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774454"
 },
 "da17dfa2faf98241": {
 "category": "Banque BB",
@@ -66578,6 +63617,7 @@
 "dca782fa8bf74654": {
 "category": "Private Equity",
 "close_checked": true,
+"closed": "2026-11-29T00:33:36+00:00",
 "company": "StepStone Group",
 "cycle": "Summer",
 "first_seen": "2026-11-11T23:59:23+00:00",
@@ -66586,7 +63626,7 @@
 "key": "stepstone-8368989",
 "level": "B",
 "location": "La Jolla",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-11",
 "region": "Autre / NC",
 "seed": false,
@@ -67473,45 +64513,6 @@
 "title": "Intern - IFS - Marketing & Communications",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Intern---IFS---Marketing---Communications_649813WD"
 },
-"dfcac2e46849ea7c": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2026,
-2027
-],
-"rolling": true,
-"start": "2026-07",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "dfcac2e46849ea7c",
-"key": "210788269",
-"level": "A",
-"location": "Istanbul, Türkiye",
-"missing": 3,
-"posted": "2026-09-07",
-"region": "Autre / NC",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Commercial & Investment Banking - Markets - Off-cycle Internship – Istanbul",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788269"
-},
 "dfe9d62cd4647fd1": {
 "category": "Autre (agrégateur)",
 "company": "Wise",
@@ -67604,28 +64605,6 @@
 "tier": "1",
 "title": "Internship Private Equity, Club Deal Team (f/m/x)",
 "url": "https://careers.db.com/professionals/search-roles/#/professional/job/73412"
-},
-"e056f22a1c2c19aa": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "e056f22a1c2c19aa",
-"key": "210754294",
-"level": "B",
-"location": "Hong Kong",
-"missing": 3,
-"posted": "2026-06-30",
-"region": "Corée / Asie",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Human Resources Analyst Development Program - Summer Analyst - Hong Kong",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210754294"
 },
 "e0698da117dee6f9": {
 "category": "Transaction Services",
@@ -68433,41 +65412,6 @@
 "url": "https://jobs.zs.com/jobs/68243?lang=en-us",
 "via": "YourFinanceJob · Student & graduate"
 },
-"e2a3ee8d9b3a93b2": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2026,
-2027
-],
-"rolling": true,
-"start": "2026-07"
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "e2a3ee8d9b3a93b2",
-"key": "210788262",
-"level": "A",
-"location": "Frankfurt a. Main, Germany",
-"missing": 3,
-"posted": "2026-09-07",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Commercial & Investment Banking - Global Markets - Off-cycle Internship - Frankfurt",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788262"
-},
 "e2bab3d9740c7930": {
 "category": "Autre (agrégateur)",
 "company": "ISS STOXX",
@@ -68789,49 +65733,6 @@
 "tier": "1",
 "title": "2027 | EMEA | Dubai | Asset Management, Client Solutions Group - Third Party Wealth | Seasonal/Off-Cycle",
 "url": "https://higher.gs.com/roles/183943"
-},
-"e3b818eb45515ab4": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Lettre de motivation",
-"Questions"
-],
-"duration": "6 mois",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"team": "M&A / IBD",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-],
-"work_auth_mentioned": true
-},
-"details_tried": true,
-"first_seen": "2026-10-29T18:19:52+00:00",
-"hq": "New York",
-"id": "e3b818eb45515ab4",
-"key": "210761711",
-"level": "A",
-"location": "China",
-"missing": 3,
-"posted": "2026-07-06",
-"region": "Autre / NC",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 China Seasonal Internship Program - Global Corporate Banking",
-"upgraded": true,
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210761711"
 },
 "e420ec98bbb355a3": {
 "category": "Transaction Services",
@@ -69366,49 +66267,6 @@
 "title": "Summer Internship Programme 2027 – Global Compliance",
 "url": "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Hong-Kong---Airside/Summer-Internship-Programme-2027---Global-Compliance_10079446-WD-1"
 },
-"e5b2659ecef2d50e": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2026,
-2027,
-2028
-],
-"languages": [
-"arabe"
-],
-"rolling": true,
-"team": "M&A / IBD",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-29T18:19:52+00:00",
-"hq": "New York",
-"id": "e5b2659ecef2d50e",
-"key": "210742404",
-"level": "A",
-"location": "Dubai, United Arab Emirates",
-"missing": 3,
-"posted": "2026-05-01",
-"region": "Moyen-Orient",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Corporate Banking - CEE Coverage - Off-Cycle Internship Program – Dubai",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210742404"
-},
 "e5bda23c673a20a2": {
 "category": "Boutique M&A",
 "company": "Rothschild & Co",
@@ -69431,6 +66289,7 @@
 },
 "e5c3138b14747e3d": {
 "category": "Banque BB",
+"closed": "2026-11-29T00:33:36+00:00",
 "company": "MUFG",
 "cycle": "Summer",
 "first_seen": "2026-10-05T11:47:54+00:00",
@@ -69914,28 +66773,6 @@
 "title": "Spring Insight Programme 2027 - US (New York, US)",
 "url": "https://jobs.standardchartered.com/job/New-York-Spring-Insight-Programme-2027-US/1375091657/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS"
 },
-"e741dc558af74573": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "e741dc558af74573",
-"key": "210788659",
-"level": "B",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-09-07",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Quantitative Research Markets Analyst Program – Off-Cycle Internship – London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788659"
-},
 "e75bd9e297b20734": {
 "category": "Transaction Services",
 "company": "PwC",
@@ -70235,28 +67072,6 @@
 "tier": "3",
 "title": "Finance Intern (Wholesale Banking, Manila Branch)",
 "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Manila-Arthaland-Century-Pacific-Tower/Finance-Intern--Wholesale-Banking--Manila-Branch-_REQ-10119098-1"
-},
-"e80ff34eb9d767c0": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "e80ff34eb9d767c0",
-"key": "210774738",
-"level": "B",
-"location": "GLASGOW, LANARKSHIRE, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Software Engineer Program - 12 Month Industrial Placement - Glasgow",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774738"
 },
 "e820dd2e90ab12f2": {
 "category": "Banque BB",
@@ -70807,48 +67622,6 @@
 "tier": "1",
 "title": "2027 Investment Management Off-cycle Internship - Sales & Distribution (London)",
 "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22377-2027-Investment-Management-Off-cycle-Internship-Sales-Distribution-London/en-GB"
-},
-"e9f388b709ce7bd8": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Off-cycle",
-"details": {
-"country": "France",
-"deadline": "2026-07-31",
-"documents": [
-"CV",
-"Questions"
-],
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"team": "ECM",
-"tests": [
-"HireVue",
-"Entretien vidéo"
-]
-},
-"details_tried": true,
-"first_seen": "2026-10-29T18:19:52+00:00",
-"hq": "New York",
-"id": "e9f388b709ce7bd8",
-"key": "210742431",
-"level": "A",
-"location": "Paris, Paris, France",
-"missing": 3,
-"posted": "2026-04-30",
-"region": "Paris / France",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Corporate Banking - Mid-Cap - Off-Cycle Internship Program – Paris",
-"upgraded": true,
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210742431"
 },
 "e9ff839758082d32": {
 "category": "Banque BB",
@@ -72824,28 +69597,6 @@
 "title": "Werkstudent Sustainable Corporate Mobility & Fuhrparkmanagement (w/m/d)",
 "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Frankfurt/Werkstudent-Sustainable-Corporate-Mobility---Fuhrparkmanagement--w-m-d-_REQ-10123339"
 },
-"ef9d220c26e23fee": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "ef9d220c26e23fee",
-"key": "210774286",
-"level": "B",
-"location": "Metro Manila, National Capital Region, Philippines",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Autre / NC",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Human Resources Analyst Development Program - Summer Analyst - Philippines",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774286"
-},
 "efb1abf8ebec9f2c": {
 "category": "Autre (agrégateur)",
 "company": "Sia Partners",
@@ -72866,36 +69617,6 @@
 "title": "Final Year Internship Consultant - Cybersecurity",
 "url": "https://jobs.smartrecruiters.com/sia/a5c6d9c0-91d4-4e2d-a93d-31f2b7989f01",
 "via": "YourFinanceJob · France"
-},
-"efd49a15af6eeafa": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"grad_years": [
-2027,
-2028
-],
-"rolling": true
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "efd49a15af6eeafa",
-"key": "210774766",
-"level": "A",
-"location": "LONDON, LONDON, United Kingdom",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "London / UK",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Commercial & Investment Bank - Securities Services Leadership Programme - Summer Internship - London",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774766"
 },
 "efd7e9679f57d63e": {
 "category": "Banque BB",
@@ -73989,28 +70710,6 @@
 "tier": "1",
 "title": "Investment Banking intern - YTP program",
 "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Singapore-One-Raffles-Quay/Investment-Banking-intern---YTP-program_R0453769"
-},
-"f444d09a780c224e": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "f444d09a780c224e",
-"key": "210774227",
-"level": "B",
-"location": "STOCKHOLM, STOCKHOLM, Sweden",
-"missing": 3,
-"posted": "2026-08-31",
-"region": "Europe (autre)",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Global Private Bank - Advisor Summer Internship Program - Stockholm",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774227"
 },
 "f45047324937c4f3": {
 "category": "Banque BB",
@@ -76305,47 +73004,6 @@
 "title": "Risk Services - AI Factory Data Scientist Off-Cycle Internship (Jan - Jun 27)",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore---Marina-One/Risk-Services---AI-Factory-Data-Scientist-Off-Cycle-Internship--Jan---Jun-27-_741280WD"
 },
-"fd8843c69e168f87": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-10-29T21:59:23+00:00",
-"company": "J.P. Morgan",
-"cycle": "Summer",
-"details": {
-"deadline": "2026-10-31",
-"documents": [
-"CV",
-"Questions"
-],
-"duration": "9 sem.",
-"grad_years": [
-2027,
-2028
-],
-"rolling": true,
-"tests": [
-"HireVue",
-"Entretien vidéo"
-],
-"work_auth_mentioned": true
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "fd8843c69e168f87",
-"key": "210754291",
-"level": "B",
-"location": "Singapore",
-"missing": 3,
-"posted": "2026-06-30",
-"region": "Corée / Asie",
-"seed": true,
-"skey": "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001",
-"source": "oracle",
-"tier": "1",
-"title": "2027 Corporate Analyst Development Program - Summer Analyst - Singapore",
-"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210754291"
-},
 "fd8c7ce2a2711766": {
 "category": "Banque BB",
 "company": "Goldman Sachs",
@@ -77088,27 +73746,6 @@
 "title": "Sustainability CP&I - Senior Associate Intern - Summer 2027",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/Sustainability-CP-I---Senior-Associate-Intern---Summer-2027_765702WD"
 },
-"ffd4df410764559e": {
-"category": "Banque BB",
-"closed": "2026-10-29T23:12:49+00:00",
-"company": "Barclays",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "London",
-"id": "ffd4df410764559e",
-"key": "/job/Building-400-Whippany-Campus-Jefferson-Park/XMLNAME-2027-Technology-Developer-Summer-Internship-Program-Whippany_JR-0000123234",
-"level": "B",
-"location": "Building 400-Whippany Campus, Jefferson Park",
-"missing": 3,
-"posted": "2026-09-05",
-"region": "Autre / NC",
-"seed": true,
-"skey": "Barclays#workday#barclays.wd3/External_Career_Site_Barclays",
-"source": "workday",
-"tier": "1",
-"title": "2027 Technology Developer Summer Internship Program Whippany",
-"url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Building-400-Whippany-Campus-Jefferson-Park/XMLNAME-2027-Technology-Developer-Summer-Internship-Program-Whippany_JR-0000123234"
-},
 "fff5dafc18ecdb06": {
 "category": "Banque BB",
 "company": "Jefferies",
@@ -77139,9 +73776,9 @@
 "at": "2026-11-28T19:09:56+00:00",
 "rows": []
 },
-"last_deep": "2026-11-28T19:09:56+00:00",
+"last_deep": "2026-11-29T00:33:36+00:00",
 "last_digest": "2026-11-28",
-"last_full": "2026-11-28T19:09:56+00:00",
+"last_full": "2026-11-29T00:33:36+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
 "ats": [
@@ -77534,7 +74171,7 @@
 "https://hgcapital.com/join-us": {
 "ats": [],
 "error": "HTTPError: HTTP Error 404: Not Found",
-"fails": 40,
+"fails": 41,
 "highlights": [],
 "history": [],
 "lines": [
@@ -77688,7 +74325,7 @@
 "https://pwpartners.com/careers/intern-graduate-recruitment/": {
 "ats": [],
 "error": "HTTPError: HTTP Error 403: Forbidden",
-"fails": 82,
+"fails": 83,
 "highlights": [
 "We screen each application and provide a highly communicative and detailed process that ensures we hire the most talented, diverse individuals. Here’s what to expect :",
 "Submit your Application: Apply via the PWP PORTAL .",
@@ -78390,7 +75027,7 @@
 "https://www.lazard.com/careers/students/": {
 "ats": [],
 "error": "HTTPError: HTTP Error 404: Not Found",
-"fails": 97,
+"fails": 98,
 "highlights": [],
 "history": [
 {
@@ -78847,7 +75484,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -78855,7 +75492,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -78863,7 +75500,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -78871,7 +75508,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -78879,7 +75516,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 23,
 "raw": 13
 },
@@ -78888,7 +75525,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-30T12:46:00+00:00"
@@ -78897,7 +75534,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 53,
 "raw": 49
 },
@@ -78905,7 +75542,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -78913,7 +75550,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -78921,7 +75558,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 19,
 "raw": 17
 },
@@ -78929,7 +75566,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -78938,7 +75575,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -78947,7 +75584,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 64,
 "raw": 53
 },
@@ -78955,7 +75592,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 75,
 "raw": 62
 },
@@ -78963,7 +75600,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 251,
 "raw": 225
 },
@@ -78971,15 +75608,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 730,
-"raw": 584
+"raw": 585
 },
 "BMO Capital Markets#workday#bmo.wd3/Campus": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 47,
 "raw": 30
 },
@@ -78987,7 +75624,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 36,
 "raw": 35
 },
@@ -78995,7 +75632,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 125,
 "raw": 26
 },
@@ -79003,23 +75640,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 2088,
-"raw": 2042
+"raw": 2043
 },
 "Barclays#workday#barclays.wd3/External_Career_Site_Barclays": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 784,
-"raw": 635
+"raw": 631
 },
 "Barings#workday#barings.wd1/Early_Talent|Barings": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 48,
 "raw": 46
 },
@@ -79027,7 +75664,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79035,7 +75672,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 39,
 "raw": 38
 },
@@ -79043,7 +75680,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 203,
 "raw": 150
 },
@@ -79051,7 +75688,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 55,
 "raw": 51
 },
@@ -79059,7 +75696,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 146,
 "raw": 132
 },
@@ -79067,7 +75704,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79075,7 +75712,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 47,
 "raw": 32
 },
@@ -79083,7 +75720,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 55,
 "raw": 33
 },
@@ -79091,7 +75728,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 46,
 "raw": 44
 },
@@ -79099,7 +75736,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79107,7 +75744,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79115,7 +75752,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 77,
 "raw": 60
 },
@@ -79124,7 +75761,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T20:14:44+00:00"
@@ -79133,7 +75770,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -79141,7 +75778,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79149,7 +75786,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 2000,
 "raw": 2000
 },
@@ -79157,7 +75794,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 5,
 "raw": 4
 },
@@ -79165,7 +75802,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -79173,7 +75810,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -79181,7 +75818,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79189,7 +75826,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79197,7 +75834,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 741,
 "raw": 702
 },
@@ -79205,7 +75842,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79213,15 +75850,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 572,
-"raw": 546
+"raw": 547
 },
 "Deutsche Bank#workday#db.wd3/DBWebsite": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1201,
 "raw": 1150
 },
@@ -79229,7 +75866,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 11,
 "raw": 8
 },
@@ -79237,7 +75874,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 17,
 "raw": 15
 },
@@ -79245,7 +75882,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79253,7 +75890,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79261,7 +75898,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79269,7 +75906,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 29,
 "raw": 19
 },
@@ -79277,7 +75914,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 126,
 "raw": 59
 },
@@ -79285,7 +75922,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 9,
 "raw": 2
 },
@@ -79293,7 +75930,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79301,7 +75938,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -79309,7 +75946,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 150,
 "raw": 90
 },
@@ -79317,7 +75954,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79325,7 +75962,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 14,
 "raw": 11
 },
@@ -79333,7 +75970,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 232,
 "raw": 182
 },
@@ -79341,7 +75978,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 34,
 "raw": 33
 },
@@ -79349,7 +75986,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 62,
 "raw": 55
 },
@@ -79357,7 +75994,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 46,
 "raw": 39
 },
@@ -79365,7 +76002,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 40,
 "raw": 33
 },
@@ -79373,7 +76010,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79382,7 +76019,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 6,
 "raw": 0,
 "zero_since": "2026-11-10T10:52:10+00:00"
@@ -79391,7 +76028,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 52,
 "raw": 44
 },
@@ -79399,7 +76036,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 77,
 "raw": 75
 },
@@ -79407,7 +76044,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 19,
 "raw": 9
 },
@@ -79415,7 +76052,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 86,
 "raw": 73
 },
@@ -79423,7 +76060,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 22,
 "raw": 21
 },
@@ -79431,7 +76068,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -79439,15 +76076,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 777,
-"raw": 620
+"raw": 619
 },
 "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 5000,
 "raw": 5000
 },
@@ -79455,7 +76092,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 84,
 "raw": 62
 },
@@ -79463,7 +76100,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 19,
 "raw": 10
 },
@@ -79471,7 +76108,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 202,
 "raw": 200
 },
@@ -79479,7 +76116,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79487,7 +76124,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 9,
 "raw": 3
 },
@@ -79495,7 +76132,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79503,7 +76140,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 627,
 "raw": 597
 },
@@ -79511,7 +76148,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79519,7 +76156,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79527,7 +76164,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 3,
 "raw": 3
 },
@@ -79535,7 +76172,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79543,7 +76180,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79551,7 +76188,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 54,
 "raw": 40
 },
@@ -79559,7 +76196,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 85,
 "raw": 54
 },
@@ -79567,7 +76204,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 137,
 "raw": 94
 },
@@ -79575,7 +76212,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 137,
 "raw": 94
 },
@@ -79583,7 +76220,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 43,
 "raw": 42
 },
@@ -79591,7 +76228,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -79599,7 +76236,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 71,
 "raw": 67
 },
@@ -79607,7 +76244,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 116,
 "raw": 106
 },
@@ -79615,15 +76252,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 707,
-"raw": 692
+"raw": 686
 },
 "Macquarie#watch#https://www.macquarie.com/fr/en.html": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79631,7 +76268,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 12,
 "raw": 7
 },
@@ -79639,7 +76276,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79647,7 +76284,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79655,7 +76292,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 122,
 "raw": 113
 },
@@ -79663,7 +76300,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 37,
 "raw": 2
 },
@@ -79671,7 +76308,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 38,
 "raw": 28
 },
@@ -79679,15 +76316,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 138,
-"raw": 70
+"raw": 67
 },
 "Mubadala#watch#https://www.mubadala.com/en": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79695,7 +76332,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79703,7 +76340,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 94,
 "raw": 88
 },
@@ -79711,7 +76348,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 37,
 "raw": 23
 },
@@ -79719,7 +76356,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79727,7 +76364,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79735,7 +76372,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 61,
 "raw": 54
 },
@@ -79743,7 +76380,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79751,7 +76388,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 40,
 "raw": 36
 },
@@ -79759,7 +76396,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79767,7 +76404,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 10,
 "raw": 7
 },
@@ -79775,7 +76412,7 @@
 "error": "HTTPError: HTTP Error 403: Forbidden",
 "ever_ok": true,
 "fail_since": "2026-11-25T01:56:18+00:00",
-"fails": 12,
+"fails": 13,
 "last_ok": "2026-11-24T17:57:47+00:00",
 "max_raw": 0,
 "raw": 0
@@ -79784,7 +76421,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 56,
 "raw": 43
 },
@@ -79792,7 +76429,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 54,
 "raw": 51
 },
@@ -79800,7 +76437,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79808,7 +76445,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -79816,7 +76453,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 15,
 "raw": 4
 },
@@ -79824,7 +76461,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 8,
 "raw": 4
 },
@@ -79832,7 +76469,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -79840,7 +76477,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79848,7 +76485,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 55,
 "raw": 44
 },
@@ -79856,7 +76493,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1374,
 "raw": 1201
 },
@@ -79864,7 +76501,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 71,
 "raw": 15
 },
@@ -79872,7 +76509,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 3,
 "raw": 3
 },
@@ -79880,7 +76517,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79888,7 +76525,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 42,
 "raw": 35
 },
@@ -79896,7 +76533,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 872,
 "raw": 795
 },
@@ -79904,7 +76541,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -79912,7 +76549,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 11,
 "raw": 10
 },
@@ -79920,7 +76557,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 33,
 "raw": 19
 },
@@ -79928,7 +76565,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 122,
 "raw": 111
 },
@@ -79936,7 +76573,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -79944,15 +76581,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1177,
-"raw": 1058
+"raw": 1056
 },
 "Scotiabank#rss#https://jobs.scotiabank.com/services/rss/job/?locale=en_US&keywords=intern": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -79960,7 +76597,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79968,7 +76605,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 19,
 "raw": 17
 },
@@ -79976,7 +76613,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79984,7 +76621,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -79992,7 +76629,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -80000,7 +76637,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 65,
 "raw": 62
 },
@@ -80008,7 +76645,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 126,
 "raw": 114
 },
@@ -80016,7 +76653,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 68,
 "raw": 8
 },
@@ -80024,7 +76661,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1901,
 "raw": 1651
 },
@@ -80032,7 +76669,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 21,
 "raw": 11
 },
@@ -80040,7 +76677,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -80048,7 +76685,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 76,
 "raw": 69
 },
@@ -80056,7 +76693,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 6,
 "raw": 6
 },
@@ -80064,7 +76701,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -80072,7 +76709,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -80080,7 +76717,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 12,
 "raw": 10
 },
@@ -80088,7 +76725,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 39,
 "raw": 31
 },
@@ -80096,7 +76733,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 441,
 "raw": 418
 },
@@ -80104,7 +76741,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -80112,7 +76749,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -80120,7 +76757,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1728,
 "raw": 1304
 },
@@ -80128,14 +76765,14 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-11-28T19:09:56+00:00",
+"last_ok": "2026-11-29T00:33:36+00:00",
 "max_raw": 1662,
 "raw": 1657
 }
 },
 "tracker_errors": {},
 "trackr": {
-"at": "2026-11-27T21:05:29+00:00",
+"at": "2026-11-29T00:33:36+00:00",
 "rows": [
 {
 "company": "Nomura",
