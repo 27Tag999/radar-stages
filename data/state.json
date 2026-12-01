@@ -329,7 +329,7 @@
 "key": "/job/Pune---Business-Bay/BITs-Interns_R0455625",
 "level": "B",
 "location": "Pune - Business Bay",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-30",
 "region": "Autre / NC",
 "seed": true,
@@ -1120,6 +1120,26 @@
 "url": "https://travelers.wd5.myworkdayjobs.com/en-US/External/job/CT---Hartford/Business-Insights---Analytics-Leadership-Development-Program--BI-A-LDP--Geospatial-Intern_R-52305",
 "via": "YourFinanceJob · Spring weeks & insight days"
 },
+"02f7dde65552b42f": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "02f7dde65552b42f",
+"key": "/job/Singapore/Tax---Corporate-Tax--Financial-Services--Off-Cycle-Internship--Jul---Dec-27-_777441WD",
+"level": "B",
+"location": "Singapore",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Tax - Corporate Tax (Financial Services) Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Tax---Corporate-Tax--Financial-Services--Off-Cycle-Internship--Jul---Dec-27-_777441WD"
+},
 "0300c165b78dcc2d": {
 "category": "Banque BB",
 "close_checked": true,
@@ -1141,6 +1161,35 @@
 "tier": "1",
 "title": "2027 Operations Off-cycle Internship (Paris)",
 "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22238-2027-Operations-Off-cycle-Internship-Paris/en-GB"
+},
+"0317494a97f9f98f": {
+"category": "M&A Mid-Market",
+"company": "Piper Sandler",
+"cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"grad_years": [
+2028,
+2029
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Minneapolis",
+"id": "0317494a97f9f98f",
+"key": "/job/Boston-MA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Boston--MA_R-100781",
+"level": "A",
+"location": "Boston, MA",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "New York / US",
+"seed": false,
+"skey": "Piper Sandler#workday#pipersandler.wd501/Piper_Sandler_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Campus Recruiting – 2028 Investment Banking Summer Analyst – Boston, MA",
+"url": "https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/Boston-MA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Boston--MA_R-100781"
 },
 "031cf9876b19bb2a": {
 "category": "Banque BB",
@@ -1883,6 +1932,37 @@
 "title": "2027 ISG Central Risk Industrial Placement Internship (London)",
 "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22047-2027-ISG-Central-Risk-Industrial-Placement-Internship-London/en-GB"
 },
+"056d24884c1e9771": {
+"category": "Banque BB",
+"company": "Morgan Stanley",
+"cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"grad_years": [
+2027,
+2028
+],
+"rolling": true,
+"team": "Asset Management"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "New York",
+"id": "056d24884c1e9771",
+"key": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22304-2027-Investment-Management-Summer-Analyst-Programme-Real-Assets-London/en-GB",
+"level": "A",
+"location": "London",
+"missing": 0,
+"posted": null,
+"region": "London / UK",
+"seed": false,
+"skey": "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week",
+"source": "aggregator",
+"tier": "1",
+"title": "2027 Investment Management Summer Analyst Programme - Real Assets (London)",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22304-2027-Investment-Management-Summer-Analyst-Programme-Real-Assets-London/en-GB",
+"via": "YourFinanceJob · Summer internships"
+},
 "05a98f2bd2bf84bd": {
 "category": "Banque BB",
 "company": "MUFG",
@@ -2339,6 +2419,26 @@
 "tier": "2",
 "title": "Internship Program - Advisory - CVA",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Internship-Program---Advisory---CVA_560996WD"
+},
+"07012afa396cbcfb": {
+"category": "Transaction Services",
+"company": "Deloitte",
+"cycle": "Stage",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "07012afa396cbcfb",
+"key": "744000164503945",
+"level": "B",
+"location": "Amsterdam, NL",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Europe (autre)",
+"seed": false,
+"skey": "Deloitte#smartrecruiters#deloittenetherlands",
+"source": "smartrecruiters",
+"tier": "2",
+"title": "Working Student – Diversity, Equity & Inclusion (Data Analytics Focus)",
+"url": "https://jobs.smartrecruiters.com/deloittenetherlands/744000164503945"
 },
 "070a6560a886c3ee": {
 "category": "Investisseur institutionnel",
@@ -4054,7 +4154,6 @@
 },
 "0eb202797376fa2f": {
 "category": "Banque BB",
-"closed": "2026-11-27T12:04:26+00:00",
 "company": "Citi",
 "cycle": "Stage",
 "details": {
@@ -4073,7 +4172,7 @@
 "key": "/job/London--United-Kingdom/Banking--Financing--Debt-Capital-Markets--Placement-Analyst--London---United-Kingdom-2027_26993437",
 "level": "A",
 "location": "London  United Kingdom",
-"missing": 3,
+"missing": 0,
 "posted": "2026-11-23",
 "region": "London / UK",
 "seed": false,
@@ -4085,6 +4184,7 @@
 },
 "0ecc8ab2d4fa4da3": {
 "category": "Banque BB",
+"close_checked": true,
 "company": "Crédit Agricole CIB",
 "cycle": "Off-cycle",
 "first_seen": "2026-11-20T20:53:45+00:00",
@@ -4093,7 +4193,7 @@
 "key": "https://jobs.ca-cib.com/offre-de-emploi/emploi-12-month-internship-legal-operations_117631.aspx",
 "level": "B",
 "location": "",
-"missing": 0,
+"missing": 1,
 "posted": null,
 "region": "Autre / NC",
 "seed": false,
@@ -4173,6 +4273,26 @@
 "tier": "1",
 "title": "Stage Assistant(e) Banquier Privé - Bordeaux - Janvier 2026",
 "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/Rothschildandco_Lateral/job/Paris-Messine-29/Stage-Assistant-e--Banquier-Priv---Bordeaux---Janvier-2026_JR014182"
+},
+"0f15699a55ab38d6": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "0f15699a55ab38d6",
+"key": "/job/Singapore/Tax---Knowledge--Analytics-and-Solutions-Off-Cycle-Internship--Jul---Dec-27-_777440WD",
+"level": "B",
+"location": "Singapore",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Tax - Knowledge, Analytics and Solutions Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Tax---Knowledge--Analytics-and-Solutions-Off-Cycle-Internship--Jul---Dec-27-_777440WD"
 },
 "0f1cbae52a7515a7": {
 "category": "Transaction Services",
@@ -4577,7 +4697,7 @@
 "key": "/job/Luxembourg-2-Blvd-K-Adenauer/Internship-Human-Resources_R0448764",
 "level": "B",
 "location": "Luxembourg 2 Blvd K. Adenauer",
-"missing": 0,
+"missing": 1,
 "posted": "2026-10-15",
 "region": "Europe (autre)",
 "seed": false,
@@ -4672,6 +4792,26 @@
 "tier": "1",
 "title": "Banking - Investment Banking, Summer Analyst, Taiwan – APAC, 2027",
 "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taipei-Taipei-City-Taiwan/Banking---Investment-Banking--Summer-Analyst--Taiwan---APAC--2027_26985504"
+},
+"10916c6d4930c61b": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "10916c6d4930c61b",
+"key": "/job/Singapore---Marina-One/Operations-and-Change-Management---Process---Change-Off-Cycle-Internship--Jul---Dec-27-_777378WD",
+"level": "B",
+"location": "Singapore - Marina One",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Operations and Change Management - Process & Change Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore---Marina-One/Operations-and-Change-Management---Process---Change-Off-Cycle-Internship--Jul---Dec-27-_777378WD"
 },
 "10993dbe605eb71e": {
 "category": "Investisseur institutionnel",
@@ -5265,6 +5405,7 @@
 "134c3f44318fa56c": {
 "category": "Transaction Services",
 "close_checked": true,
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "KPMG",
 "cycle": "Stage",
 "first_seen": "2026-11-24T17:57:47+00:00",
@@ -5273,7 +5414,7 @@
 "key": "744000163451769",
 "level": "B",
 "location": "Amstelveen, NL",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-24",
 "region": "Autre / NC",
 "seed": false,
@@ -5319,7 +5460,7 @@
 "key": "/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457628",
 "level": "B",
 "location": "Mumbai, Nirlon Knowledge Park",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-30",
 "region": "Corée / Asie",
 "seed": true,
@@ -6138,6 +6279,7 @@
 },
 "15e469732c44d6fb": {
 "category": "Banque BB",
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Citi",
 "cycle": "Summer",
 "details": {
@@ -6157,7 +6299,7 @@
 "key": "/job/San-Francisco-California-United-States/Banking---Commercial-Banking--Summer-Analyst--San-Francisco---US--2027_25926683",
 "level": "A",
 "location": "San Francisco California United States",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-19",
 "region": "New York / US",
 "seed": false,
@@ -7161,6 +7303,35 @@
 "url": "https://job-boards.greenhouse.io/rothesaygraduates/jobs/8811551002",
 "via": "YourFinanceJob · Summer internships"
 },
+"197a80845b9163fe": {
+"category": "M&A Mid-Market",
+"company": "Piper Sandler",
+"cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"grad_years": [
+2028,
+2029
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Minneapolis",
+"id": "197a80845b9163fe",
+"key": "/job/Birmingham-MI/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Birmingham--MI_R-100780",
+"level": "A",
+"location": "Birmingham, MI",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "London / UK",
+"seed": false,
+"skey": "Piper Sandler#workday#pipersandler.wd501/Piper_Sandler_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Campus Recruiting – 2028 Investment Banking Summer Analyst – Birmingham, MI",
+"url": "https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/Birmingham-MI/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Birmingham--MI_R-100780"
+},
 "1984c53aed0e8eac": {
 "category": "Boutique M&A",
 "company": "Lazard",
@@ -7587,7 +7758,7 @@
 "key": "/job/Montreal/Analyste---Placements-privs_R05163",
 "level": "A",
 "location": "Montreal",
-"missing": 1,
+"missing": 2,
 "posted": "2026-10-13",
 "region": "Autre / NC",
 "seed": false,
@@ -9028,7 +9199,7 @@
 "key": "/job/Neuilly-sur-Seine/Stage-Assistant-Chef-de-Projet-Green-Tech---Mars-2027---F-H_776676WD",
 "level": "B",
 "location": "Neuilly-sur-Seine",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-26",
 "region": "Paris / France",
 "seed": false,
@@ -9571,7 +9742,7 @@
 "key": "/job/Hong-Kong-Cheung-Kong-Center/Quantitative-Analytics-Associate-Off-Cycle-Internship-2027-Hong-Kong_JR-0000117565",
 "level": "B",
 "location": "Hong Kong, Cheung Kong Center",
-"missing": 1,
+"missing": 2,
 "posted": "2026-09-05",
 "region": "Corée / Asie",
 "seed": true,
@@ -9600,6 +9771,26 @@
 "tier": "2",
 "title": "6 months internship - Stagiaire Direction Juridique/Legal Counsel Internship - January 2027",
 "url": "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Paris/XMLNAME-6-months-internship---Stagiaire-Direction-Juridique-Legal-Counsel-Internship---January-2027_10079577-WD-1"
+},
+"2302cd5457f396ec": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "2302cd5457f396ec",
+"key": "/job/Singapore/Human-Resources---Learning---Development-Off-Cycle-Internship--Jul---Dec-27-_777407WD",
+"level": "B",
+"location": "Singapore",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Human Resources - Learning & Development Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Human-Resources---Learning---Development-Off-Cycle-Internship--Jul---Dec-27-_777407WD"
 },
 "230c4bf19e9f9365": {
 "category": "Investisseur institutionnel",
@@ -9914,7 +10105,7 @@
 "key": "/job/CDR-Amsterdam---Cedar/Internship-Talent--Learning--Leadership---DIB_REQ-10125133",
 "level": "B",
 "location": "CDR (Amsterdam - Cedar)",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-26",
 "region": "Europe (autre)",
 "seed": false,
@@ -11250,6 +11441,36 @@
 "title": "Private Equity – 2027 Off Cycle Intern",
 "url": "https://www.kkr.com/careers/student-careers/student-career-opportunities/post?gh_jid=4777518004"
 },
+"2816371dcafd75fd": {
+"category": "M&A Mid-Market",
+"company": "Harris Williams",
+"cycle": "Summer",
+"details": {
+"documents": [
+"CV",
+"Lettre de motivation"
+],
+"duration": "10 sem.",
+"no_sponsorship": true,
+"team": "Research"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Richmond",
+"id": "2816371dcafd75fd",
+"key": "/job/NY---New-York-10022/XMLNAME-2028-Capital-Solutions-Summer-Analyst---New-York_R243263",
+"level": "A",
+"location": "NY - New York (10022)",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "New York / US",
+"seed": false,
+"skey": "Harris Williams#workday#pnc.wd5/HarrisWilliams",
+"source": "workday",
+"tier": "2",
+"title": "2028 Capital Solutions Summer Analyst | New York",
+"url": "https://pnc.wd5.myworkdayjobs.com/en-US/HarrisWilliams/job/NY---New-York-10022/XMLNAME-2028-Capital-Solutions-Summer-Analyst---New-York_R243263"
+},
 "28279bc39476bf78": {
 "category": "Private Equity",
 "company": "Brookfield",
@@ -11314,6 +11535,35 @@
 "title": "Summer 2027 Internship - Phoenix, AZ - Accounting",
 "url": "https://westernalliancebank.wd5.myworkdayjobs.com/en-US/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---Accounting_R13756-1",
 "via": "YourFinanceJob · Summer internships"
+},
+"28a14bf1811caf05": {
+"category": "M&A Mid-Market",
+"company": "Piper Sandler",
+"cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"grad_years": [
+2028,
+2029
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Minneapolis",
+"id": "28a14bf1811caf05",
+"key": "/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Private-Funds-Group_R-100811",
+"level": "A",
+"location": "New York, NY",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "New York / US",
+"seed": false,
+"skey": "Piper Sandler#workday#pipersandler.wd501/Piper_Sandler_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Campus Recruiting – 2028 Investment Banking Summer Analyst – Private Funds Group",
+"url": "https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Private-Funds-Group_R-100811"
 },
 "28a4172b76b41444": {
 "category": "Transaction Services",
@@ -11850,6 +12100,7 @@
 },
 "2aa89be8944641d3": {
 "category": "Private Equity",
+"close_checked": true,
 "company": "StepStone Group",
 "cycle": "Stage",
 "first_seen": "2026-10-21T12:45:30+00:00",
@@ -11858,7 +12109,7 @@
 "key": "744000156789323",
 "level": "B",
 "location": "Dusseldorf, DE",
-"missing": 0,
+"missing": 1,
 "posted": "2026-10-21",
 "region": "Autre / NC",
 "seed": false,
@@ -13109,7 +13360,7 @@
 "key": "2056",
 "level": "A",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "New York / US",
 "seed": false,
@@ -13685,7 +13936,7 @@
 "key": "12227",
 "level": "B",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "Autre / NC",
 "seed": true,
@@ -14900,7 +15151,7 @@
 "key": "/job/Singapore---Marina-One/Operations-and-Change-Management---Data-Analyst-Off-Cycle-Internship--Jan---Jun-27-_742359WD",
 "level": "B",
 "location": "Singapore - Marina One",
-"missing": 0,
+"missing": 1,
 "posted": "2026-09-05",
 "region": "Corée / Asie",
 "seed": true,
@@ -14961,6 +15212,36 @@
 "title": "2027 Markets Quantitative Trading & Research Analyst Program – Off-Cycle Internship - Singapore",
 "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784366"
 },
+"349e12901a849348": {
+"category": "Banque BB",
+"company": "Wells Fargo",
+"cycle": "Summer",
+"details": {
+"country": "Canada",
+"duration": "10 sem.",
+"grad_years": [
+2028,
+2029
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "New York",
+"id": "349e12901a849348",
+"key": "/job/Toronto-Canada/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Toronto-_R-589770",
+"level": "A",
+"location": "Toronto, Canada",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Autre / NC",
+"seed": false,
+"skey": "Wells Fargo#workday#wf.wd1/WellsFargoJobs",
+"source": "workday",
+"tier": "2",
+"title": "2028 Investment Banking Summer Internship – Early Careers (Toronto)",
+"url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Toronto-Canada/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Toronto-_R-589770"
+},
 "34b28fd1083f9ed1": {
 "category": "Autre (agrégateur)",
 "company": "ABN AMRO",
@@ -15014,7 +15295,7 @@
 "key": "210795737",
 "level": "A",
 "location": "Warszawa, Mazowieckie, Poland",
-"missing": 1,
+"missing": 2,
 "posted": "2026-10-05",
 "region": "Europe (autre)",
 "seed": true,
@@ -15552,6 +15833,32 @@
 "title": "2027 Technology Spring Insight (Glasgow)",
 "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22453-2027-Technology-Spring-Insight-Glasgow/en-GB"
 },
+"367c6aa5e34c119a": {
+"category": "Banque BB",
+"company": "Deutsche Bank",
+"cycle": "Stage",
+"details": {
+"country": "Inde",
+"team": "Valuation"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Frankfurt",
+"id": "367c6aa5e34c119a",
+"key": "/job/Mumbai-Nirlon-Knowledge-Park/Intern_R0457906",
+"level": "A",
+"location": "Mumbai, Nirlon Knowledge Park",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": true,
+"skey": "Deutsche Bank#workday#db.wd3/DBWebsite",
+"source": "workday",
+"tier": "1",
+"title": "Intern",
+"upgraded": true,
+"url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Intern_R0457906"
+},
 "369136cdb0e909a1": {
 "category": "M&A Mid-Market",
 "closed": "2026-11-18T10:17:47+00:00",
@@ -15888,7 +16195,7 @@
 "key": "2028",
 "level": "A",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "New York / US",
 "seed": false,
@@ -16106,7 +16413,7 @@
 "key": "/job/Mexico-City-Avenida-Paseo-de-la-Reforma-505/Banking-Analyst-Summer-Internship-Program-2027-Mexico-City_JR-0000130188",
 "level": "A",
 "location": "Mexico City, Avenida Paseo de la Reforma 505",
-"missing": 1,
+"missing": 2,
 "posted": "2026-09-05",
 "region": "Autre / NC",
 "seed": true,
@@ -16162,6 +16469,7 @@
 },
 "39257766ff74ae86": {
 "category": "Banque BB",
+"close_checked": true,
 "company": "Crédit Agricole CIB",
 "cycle": "Off-cycle",
 "first_seen": "2026-11-20T20:53:45+00:00",
@@ -16170,7 +16478,7 @@
 "key": "https://jobs.ca-cib.com/offre-de-emploi/emploi-12-month-internship-compliance-surveillance_117639.aspx",
 "level": "B",
 "location": "",
-"missing": 0,
+"missing": 1,
 "posted": null,
 "region": "Autre / NC",
 "seed": false,
@@ -16250,6 +16558,27 @@
 "tier": "2",
 "title": "2027 - Global Markets - Rates Structuring - Off Cycle Internship – Paris",
 "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1558-2027-Global-Markets-Rates-Structuring-Off-Cycle-Internship-Paris/en-GB"
+},
+"39604771a01ffa93": {
+"category": "Investisseur institutionnel",
+"company": "Lombard Odier",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Geneva",
+"id": "39604771a01ffa93",
+"key": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Geneva/Generative-AI-Intern_R0007656",
+"level": "B",
+"location": "Geneva",
+"missing": 0,
+"posted": null,
+"region": "Suisse",
+"seed": false,
+"skey": "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week",
+"source": "aggregator",
+"tier": "2",
+"title": "Generative AI Intern",
+"url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Geneva/Generative-AI-Intern_R0007656",
+"via": "YourFinanceJob · Suisse"
 },
 "3993d6b2ce05a8e2": {
 "category": "Banque BB",
@@ -17061,7 +17390,7 @@
 "key": "1548",
 "level": "A",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "London / UK",
 "seed": true,
@@ -17505,7 +17834,7 @@
 "key": "/job/Singapore/Infrastructure-Equity-Intern_R3370",
 "level": "A",
 "location": "Singapore",
-"missing": 0,
+"missing": 1,
 "posted": "2026-10-30",
 "region": "Corée / Asie",
 "seed": false,
@@ -17812,7 +18141,7 @@
 "key": "/job/Milan-Milano-Italy/Banking--Corporate-Banking--Placement-Analyst--Milan--Italy-2027---January-February-Start_261007566",
 "level": "A",
 "location": "Milan Milano Italy",
-"missing": 1,
+"missing": 0,
 "posted": "2026-11-04",
 "region": "Europe (autre)",
 "seed": false,
@@ -17902,6 +18231,7 @@
 "3fe86a5621f6b2a7": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Deutsche Bank",
 "cycle": "Stage",
 "details": {
@@ -17914,7 +18244,7 @@
 "key": "76893",
 "level": "B",
 "location": "Pune",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-27",
 "region": "Autre / NC",
 "seed": true,
@@ -18006,27 +18336,35 @@
 "title": "SEAC Consulting Finance Off Cycle  Internship (July 2026 - December 2026)",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/SEAC-Consulting-Finance-Off-Cycle--Internship--July-2026---December-2026-_692273WD"
 },
-"4050a6e20345c457": {
+"405754d9c316abf6": {
 "category": "Banque BB",
-"close_checked": true,
-"closed": "2026-11-01T09:23:45+00:00",
-"company": "Crédit Agricole CIB",
-"cycle": "Stage",
-"first_seen": "2026-10-22T15:58:30+00:00",
-"hq": "Paris",
-"id": "4050a6e20345c457",
-"key": "https://jobs.ca-cib.com/offre-de-emploi/emploi-12-month-internship-sales-project-management-_116814.aspx",
-"level": "B",
-"location": "",
-"missing": 3,
-"posted": null,
-"region": "Autre / NC",
+"company": "Wells Fargo",
+"cycle": "Summer",
+"details": {
+"country": "États-Unis",
+"duration": "10 sem.",
+"grad_years": [
+2028,
+2029
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "New York",
+"id": "405754d9c316abf6",
+"key": "/job/WASHINGTON-DC/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Chicago-DC-_R-588594-1",
+"level": "A",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "New York / US",
 "seed": false,
-"skey": "Crédit Agricole CIB#html#/offre-de-emploi/emploi-[a-z0-9-]+_\\d+\\.aspx",
-"source": "html",
-"tier": "1",
-"title": "12-Month Internship - Sales Project Management",
-"url": "https://jobs.ca-cib.com/offre-de-emploi/emploi-12-month-internship-sales-project-management-_116814.aspx"
+"skey": "Wells Fargo#workday#wf.wd1/WellsFargoJobs",
+"source": "workday",
+"tier": "2",
+"title": "2028 Investment Banking Summer Internship – Early Careers (Chicago/DC)",
+"url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/WASHINGTON-DC/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--Chicago-DC-_R-588594-1"
 },
 "4065ae0c07e9a567": {
 "category": "Banque BB",
@@ -19532,7 +19870,7 @@
 "key": "/job/CDR-Amsterdam---Cedar/Internship-Risk-Culture---Behavioural-Risk_REQ-10125476",
 "level": "B",
 "location": "CDR (Amsterdam - Cedar)",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-30",
 "region": "Europe (autre)",
 "seed": false,
@@ -21086,28 +21424,6 @@
 "title": "Stage - Sélection Private Assets - Janvier 2027",
 "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/Rothschildandco_Lateral/job/Paris/Stage---Slection-Private-Assets---Janvier-2027_JR016391"
 },
-"4c03d36d66b5e49c": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-11-01T09:23:45+00:00",
-"company": "Morgan Stanley",
-"cycle": "Off-cycle",
-"first_seen": "2026-10-05T12:21:45+00:00",
-"hq": "New York",
-"id": "4c03d36d66b5e49c",
-"key": "21771",
-"level": "B",
-"location": "",
-"missing": 3,
-"posted": null,
-"region": "Suisse",
-"seed": true,
-"skey": "Morgan Stanley#oleeo#morganstanley",
-"source": "oleeo",
-"tier": "1",
-"title": "2027 Investment Management Off-Cycle Internship - Global Sales & Marketing (Zurich)",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21771-2027-Investment-Management-Off-Cycle-Internship-Global-Sales-Marketing-Zurich/en-GB"
-},
 "4c238ad5f6f474df": {
 "category": "Banque BB",
 "company": "Deutsche Bank",
@@ -21205,6 +21521,26 @@
 "title": "Stagiaire de fin d’études - Conseil Secteur Public - Neuilly (H/F)",
 "upgraded": true,
 "url": "https://carrieresfrance.grant-thornton.fr/o/stagiaire-de-fin-detudes-conseil-secteur-public-neuilly-hf"
+},
+"4c686028f95a865b": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "4c686028f95a865b",
+"key": "/job/Singapore/Clients---Markets---Marketing---Events-Off-Cycle-Internship--Jul---Dec-27-_777401WD",
+"level": "B",
+"location": "Singapore",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Clients & Markets - Marketing & Events Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Clients---Markets---Marketing---Events-Off-Cycle-Internship--Jul---Dec-27-_777401WD"
 },
 "4c8970a71e1fcc84": {
 "category": "Banque BB",
@@ -21320,6 +21656,26 @@
 "title": "AI & Automation Intern, Procurement (Jan - Jun 2027)",
 "url": "https://jobs.temasek.com.sg/job/AI-&amp;-Automation-Intern%2C-Procurement-%28Jan-Jun-2027%29-238891/1369203757/",
 "via": "YourFinanceJob · Private equity"
+},
+"4cde5e082ff0ac32": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "4cde5e082ff0ac32",
+"key": "/job/Singapore/Clients---Markets---Brand---Comms-Off-Cycle-Internship--Jul---Dec-27-_777390WD",
+"level": "B",
+"location": "Singapore",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Clients & Markets - Brand & Comms Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Clients---Markets---Brand---Comms-Off-Cycle-Internship--Jul---Dec-27-_777390WD"
 },
 "4cfdd4896c57d5e2": {
 "category": "Banque BB",
@@ -21617,7 +21973,7 @@
 "key": "/job/Dubai-United-Arab-Emirates/Corporate-Banking-Summer-Intern-Analyst--Dubai--UAE--UAE-Nationals-Preferred-_261008537",
 "level": "A",
 "location": "Dubai United Arab Emirates",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-16",
 "region": "Moyen-Orient",
 "seed": false,
@@ -22288,6 +22644,52 @@
 "title": "Data Analyst - Intern - Financial Crime team",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Prague/Data-Analyst---Intern---Financial-Crime-team_768785WD"
 },
+"4fbaa5b51710a35e": {
+"category": "Banque BB",
+"company": "Deutsche Bank",
+"cycle": "Stage",
+"details": {
+"country": "Inde",
+"team": "Valuation"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Frankfurt",
+"id": "4fbaa5b51710a35e",
+"key": "/job/Mumbai-Nirlon-Knowledge-Park/BITS-Intern---ETRM_R0457867",
+"level": "A",
+"location": "Mumbai, Nirlon Knowledge Park",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "Deutsche Bank#workday#db.wd3/DBWebsite",
+"source": "workday",
+"tier": "1",
+"title": "BITS Intern - ETRM",
+"upgraded": true,
+"url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITS-Intern---ETRM_R0457867"
+},
+"4fd370ba865ce34c": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "4fd370ba865ce34c",
+"key": "/job/Singapore/Clients---Markets---Multimedia-Design-Off-Cycle-Internship--Jul---Dec-27-_777387WD",
+"level": "B",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Autre / NC",
+"seed": true,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Clients & Markets - Multimedia Design Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Clients---Markets---Multimedia-Design-Off-Cycle-Internship--Jul---Dec-27-_777387WD"
+},
 "4fef238c703b54b3": {
 "category": "Infra / Real Assets",
 "company": "Antin Infrastructure Partners",
@@ -22786,7 +23188,7 @@
 "key": "1934",
 "level": "A",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "London / UK",
 "seed": true,
@@ -23546,6 +23948,27 @@
 "title": "Buyout Intern - March 2027I Milan (M/F)",
 "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Milan/Buyout-Intern---March-2027I-Milan--M-F-_JR1002349"
 },
+"554d9ff3c1da558b": {
+"category": "Investisseur institutionnel",
+"company": "Lombard Odier",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Geneva",
+"id": "554d9ff3c1da558b",
+"key": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Geneva/Quantitative-Analyst-Intern-Multi-Asset_R0007658",
+"level": "B",
+"location": "Geneva",
+"missing": 0,
+"posted": null,
+"region": "Suisse",
+"seed": false,
+"skey": "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week",
+"source": "aggregator",
+"tier": "2",
+"title": "Quantitative Analyst Intern Multi-Asset",
+"url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Geneva/Quantitative-Analyst-Intern-Multi-Asset_R0007658",
+"via": "YourFinanceJob · Suisse"
+},
 "556d74c9b9458922": {
 "category": "Banque BB",
 "close_checked": true,
@@ -23723,6 +24146,28 @@
 "tier": "1",
 "title": "2027 Investment Management Summer Analyst Programme - Global Sales and Marketing (London)",
 "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22262-2027-Investment-Management-Summer-Analyst-Programme-Global-Sales-and-Marketing-London/en-GB"
+},
+"55f64044d14dd085": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Stage",
+"details": {},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "55f64044d14dd085",
+"key": "/job/Wien---Donau-City-Strae-7/Das-perfekte-Sommerpraktikum-in-der-Steuerberatung_404816WD",
+"level": "B",
+"location": "4 Locations",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Autre / NC",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Das perfekte Sommerpraktikum in der Steuerberatung",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Wien---Donau-City-Strae-7/Das-perfekte-Sommerpraktikum-in-der-Steuerberatung_404816WD"
 },
 "55f6c983145d2986": {
 "category": "Transaction Services",
@@ -24229,6 +24674,36 @@
 "url": "https://job-boards.greenhouse.io/memx/jobs/5447824008",
 "via": "YourFinanceJob · Summer internships"
 },
+"57c8602f3daf2302": {
+"category": "Boutique M&A",
+"company": "Lazard",
+"cycle": "Stage",
+"details": {
+"duration": "6 mois",
+"start": "2027-09",
+"study": [
+"dernière année",
+"césure / gap year"
+],
+"team": "Real Estate"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "New York",
+"id": "57c8602f3daf2302",
+"key": "6878",
+"level": "A",
+"location": "France",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Paris / France",
+"seed": false,
+"skey": "Lazard#oracle#icbpjb.fa.ocs.oraclecloud.com/LazardStudentCareers",
+"source": "oracle",
+"tier": "1",
+"title": "September 2027 - Investment Banking intern - Real Estate team - Paris",
+"url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6878"
+},
 "57d8686cdf76cfaf": {
 "category": "Autre (agrégateur)",
 "company": "SCOR",
@@ -24338,7 +24813,7 @@
 "key": "/job/Belfast-United-Kingdom/XMLNAME-2027-Summer-Internship---Technology_R_1518241",
 "level": "B",
 "location": "Belfast, United Kingdom",
-"missing": 1,
+"missing": 0,
 "posted": "2026-10-28",
 "region": "London / UK",
 "seed": true,
@@ -25949,7 +26424,7 @@
 "key": "/job/Luxembourg/Compliance-Intern_R0007664",
 "level": "B",
 "location": "Luxembourg",
-"missing": 0,
+"missing": 1,
 "posted": "2026-10-07",
 "region": "Europe (autre)",
 "seed": false,
@@ -26798,6 +27273,37 @@
 "title": "Stage – Analyste Développement Durable – Five Arrows – Mars 2027",
 "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/Rothschildandco_Lateral/job/Paris/Stage---Analyste-Dveloppement-Durable---Five-Arrows---Mars-2027_JR016142"
 },
+"614e57b7886ddc58": {
+"category": "Banque BB",
+"company": "Morgan Stanley",
+"cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"grad_years": [
+2027,
+2028
+],
+"rolling": true,
+"team": "Asset Management"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "New York",
+"id": "614e57b7886ddc58",
+"key": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22272-2027-Investment-Management-Summer-Analyst-Programme-Office-of-the-COO-London/en-GB",
+"level": "A",
+"location": "London",
+"missing": 0,
+"posted": null,
+"region": "London / UK",
+"seed": false,
+"skey": "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week",
+"source": "aggregator",
+"tier": "1",
+"title": "2027 Investment Management Summer Analyst Programme - Office of the COO (London)",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22272-2027-Investment-Management-Summer-Analyst-Programme-Office-of-the-COO-London/en-GB",
+"via": "YourFinanceJob · Summer internships"
+},
 "616668b328630de6": {
 "category": "Banque BB",
 "company": "Goldman Sachs",
@@ -26881,7 +27387,7 @@
 "key": "/job/Milano-Bicocca-Calendario-3/Internship---Wealth-Management-Lending--f-m-x-_R0457466",
 "level": "B",
 "location": "Milano Bicocca Calendario 3",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-03",
 "region": "Europe (autre)",
 "seed": false,
@@ -27026,7 +27532,7 @@
 "key": "/job/Milano-Bicocca-Calendario-3/Internship---Structured-Lending-Team--f-m-x-_R0457264",
 "level": "A",
 "location": "Milano Bicocca Calendario 3",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-06",
 "region": "Europe (autre)",
 "seed": true,
@@ -27703,8 +28209,38 @@
 "title": "Corporate Finance Intern - January 2027 | London",
 "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Corporate-Finance-Intern---January-2027---London_JR1002346"
 },
+"63fcc853d64918ae": {
+"category": "M&A Mid-Market",
+"company": "Piper Sandler",
+"cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"grad_years": [
+2028,
+2029
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Minneapolis",
+"id": "63fcc853d64918ae",
+"key": "/job/Tysons-Corner-VA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Tysons-Corner--VA_R-100787",
+"level": "A",
+"location": "Tysons Corner, VA",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Autre / NC",
+"seed": false,
+"skey": "Piper Sandler#workday#pipersandler.wd501/Piper_Sandler_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Campus Recruiting – 2028 Investment Banking Summer Analyst – Tysons Corner, VA",
+"url": "https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/Tysons-Corner-VA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Tysons-Corner--VA_R-100787"
+},
 "640244df711d13e8": {
 "category": "Banque BB",
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Deutsche Bank",
 "cycle": "Stage",
 "details": {
@@ -27718,7 +28254,7 @@
 "key": "/job/Pune---Business-Bay/BITs-Interns-Jan---June-2027_R0456805",
 "level": "A",
 "location": "Pune - Business Bay",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-27",
 "region": "Autre / NC",
 "seed": true,
@@ -27850,27 +28386,6 @@
 "title": "FY27_ASR Internship Campaign (HAN)",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Hanoi/FY27-ASR-Internship-Campaign--HAN-_724334WD"
 },
-"6451f95757c52401": {
-"category": "M&A Mid-Market",
-"closed": "2026-11-01T09:23:45+00:00",
-"company": "KeyBanc Capital Markets",
-"cycle": "Summer",
-"first_seen": "2026-10-27T19:59:59+00:00",
-"hq": "Cleveland",
-"id": "6451f95757c52401",
-"key": "/job/Brooklyn-OH/Summer-2027-KeyBank-Procurement-Internship---Cleveland--OH_R-41723",
-"level": "B",
-"location": "Brooklyn, OH",
-"missing": 0,
-"posted": "2026-10-27",
-"region": "Autre / NC",
-"seed": false,
-"skey": "KeyBanc Capital Markets#workday#keybank.wd5/External_Career_Site",
-"source": "workday",
-"tier": "3",
-"title": "Summer 2027 KeyBank Procurement Internship – Cleveland, OH",
-"url": "https://keybank.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Brooklyn-OH/Summer-2027-KeyBank-Procurement-Internship---Cleveland--OH_R-41723"
-},
 "646fc1c57fbd27ae": {
 "category": "Private Equity",
 "company": "Ardian",
@@ -27977,6 +28492,37 @@
 "tier": "1",
 "title": "Technology- Application Development, Summer Analyst, Singapore 2027  ",
 "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Technology--Application-Development--Summer-Analyst--Singapore-2027--_261005873"
+},
+"651840fd56ad7bdf": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"details": {
+"documents": [
+"CV"
+],
+"start": "2027-03",
+"study": [
+"dernière année",
+"césure / gap year"
+]
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "651840fd56ad7bdf",
+"key": "/job/Neuilly-sur-Seine/Stage-Pentester-Scurit-IT---Mars-2027---F-H_777205WD",
+"level": "B",
+"location": "Neuilly-sur-Seine",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Paris / France",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Stage Pentester Sécurité IT - Mars 2027 - F/H",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Neuilly-sur-Seine/Stage-Pentester-Scurit-IT---Mars-2027---F-H_777205WD"
 },
 "651bcc2c7e8ca7da": {
 "category": "Banque BB",
@@ -28228,7 +28774,7 @@
 "key": "76888",
 "level": "B",
 "location": "Luxemburg",
-"missing": 1,
+"missing": 2,
 "posted": "2026-11-27",
 "region": "Autre / NC",
 "seed": true,
@@ -28429,7 +28975,7 @@
 "key": "/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457629",
 "level": "B",
 "location": "Mumbai, Nirlon Knowledge Park",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-30",
 "region": "Corée / Asie",
 "seed": true,
@@ -28475,7 +29021,7 @@
 "key": "/job/Shanghai-Two-IFC/Investment-Bank---Fixed-Income---Currencies-Trading-Local-Intern_R0445832",
 "level": "A",
 "location": "Shanghai Two IFC",
-"missing": 0,
+"missing": 1,
 "posted": "2026-10-16",
 "region": "Corée / Asie",
 "seed": false,
@@ -29082,7 +29628,7 @@
 "key": "76909",
 "level": "B",
 "location": "Pune",
-"missing": 1,
+"missing": 2,
 "posted": "2026-11-30",
 "region": "Autre / NC",
 "seed": true,
@@ -29543,6 +30089,7 @@
 "6aa6b79913a98210": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Deutsche Bank",
 "cycle": "Stage",
 "details": {
@@ -29555,7 +30102,7 @@
 "key": "76896",
 "level": "B",
 "location": "Pune",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-27",
 "region": "Autre / NC",
 "seed": true,
@@ -30830,6 +31377,7 @@
 "6f4a4dde51bd475a": {
 "category": "Boutique M&A",
 "close_checked": true,
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Evercore",
 "cycle": "Off-cycle",
 "deadline": "2026-11-30",
@@ -30847,7 +31395,7 @@
 "key": "3286",
 "level": "A",
 "location": "",
-"missing": 2,
+"missing": 3,
 "posted": null,
 "region": "Europe (autre)",
 "seed": true,
@@ -30929,6 +31477,33 @@
 "tier": "2",
 "title": "2027 Operations Summer Analyst Program - Tampa, FL",
 "url": "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Tampa-FL/XMLNAME-2027-Operation-Summer-Analyst-Program---Tampa--FL_10079128-WD-1"
+},
+"6f8beced9cbd54dc": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"details": {
+"documents": [
+"CV",
+"Relevés de notes"
+]
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "6f8beced9cbd54dc",
+"key": "/job/Singapore/Network-Information-Security-Off-Cycle-Internship--Jul---Dec-27-_777380WD",
+"level": "B",
+"location": "Singapore",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Network Information Security Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Network-Information-Security-Off-Cycle-Internship--Jul---Dec-27-_777380WD"
 },
 "6fc2a9fd06201cef": {
 "category": "Private Equity",
@@ -31228,28 +31803,6 @@
 "title": "Werkstudent Audit",
 "url": "https://jobs.smartrecruiters.com/deloittenetherlands/744000159393829"
 },
-"70860c39843dcd4c": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-11-01T09:23:45+00:00",
-"company": "Crédit Agricole CIB",
-"cycle": "Summer",
-"first_seen": "2026-10-20T18:15:35+00:00",
-"hq": "Paris",
-"id": "70860c39843dcd4c",
-"key": "https://jobs.ca-cib.com/offre-de-emploi/emploi-2027-summer-internship-risk-department_116700.aspx",
-"level": "B",
-"location": "",
-"missing": 3,
-"posted": null,
-"region": "Autre / NC",
-"seed": false,
-"skey": "Crédit Agricole CIB#html#/offre-de-emploi/emploi-[a-z0-9-]+_\\d+\\.aspx",
-"source": "html",
-"tier": "1",
-"title": "2027 Summer Internship - Risk Department",
-"url": "https://jobs.ca-cib.com/offre-de-emploi/emploi-2027-summer-internship-risk-department_116700.aspx"
-},
 "70a8567e8ff6b7ba": {
 "category": "Banque BB",
 "close_checked": true,
@@ -31480,6 +32033,7 @@
 "71839d2aa7ff6fd5": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Deutsche Bank",
 "cycle": "Stage",
 "details": {},
@@ -31490,7 +32044,7 @@
 "key": "76159",
 "level": "B",
 "location": "Milano",
-"missing": 2,
+"missing": 3,
 "posted": "2026-10-13",
 "region": "Europe (autre)",
 "seed": true,
@@ -31659,6 +32213,34 @@
 "title": "2027 Global Transaction Banking Summer Analyst",
 "upgraded": true,
 "url": "https://santander.wd3.myworkdayjobs.com/en-US/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2027-Global-Transaction-Banking-Summer-Analyst_Req1537396"
+},
+"721e9c899ed5c1fc": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"details": {
+"documents": [
+"CV",
+"Relevés de notes"
+],
+"team": "Research"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "721e9c899ed5c1fc",
+"key": "/job/Singapore/Business-Development-Off-Cycle-Internship--Jul---Dec-27-_777385WD",
+"level": "B",
+"location": "Singapore",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Business Development Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Business-Development-Off-Cycle-Internship--Jul---Dec-27-_777385WD"
 },
 "7241bf943ddc97e4": {
 "category": "Transaction Services",
@@ -32026,7 +32608,7 @@
 "key": "210795339",
 "level": "B",
 "location": "Frankfurt a. Main, Germany",
-"missing": 1,
+"missing": 2,
 "posted": "2026-09-30",
 "region": "Europe (autre)",
 "seed": true,
@@ -33001,6 +33583,35 @@
 "title": "Stagiaire IA & Automatisation des processus - Assurance",
 "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/Rothschildandco_Lateral/job/Marseille/Stagiaire-IA---Automatisation-des-processus---Assurance_JR016724"
 },
+"75ebb0967f3c6859": {
+"category": "M&A Mid-Market",
+"company": "Piper Sandler",
+"cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"grad_years": [
+2028,
+2029
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Minneapolis",
+"id": "75ebb0967f3c6859",
+"key": "/job/San-Francisco-CA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---San-Francisco--CA_R-100786",
+"level": "A",
+"location": "San Francisco, CA",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "New York / US",
+"seed": false,
+"skey": "Piper Sandler#workday#pipersandler.wd501/Piper_Sandler_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Campus Recruiting – 2028 Investment Banking Summer Analyst – San Francisco, CA",
+"url": "https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/San-Francisco-CA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---San-Francisco--CA_R-100786"
+},
 "75fcb3d7daab1c7e": {
 "category": "Banque BB",
 "company": "J.P. Morgan",
@@ -33245,6 +33856,7 @@
 "76e65b0ffdae7100": {
 "category": "Boutique M&A",
 "close_checked": true,
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Evercore",
 "cycle": "Off-cycle",
 "details": {
@@ -33258,7 +33870,7 @@
 "key": "744000162283414",
 "level": "A",
 "location": "London, GB",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-18",
 "region": "London / UK",
 "seed": false,
@@ -33789,6 +34401,35 @@
 "tier": "3",
 "title": "Indiana (New York) Summer 2028 Internship - Investment Banking",
 "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/New-York-NY-USA/Indiana--New-York--Summer-2028-Internship---Investment-Banking_R260030128"
+},
+"797a81af19b72744": {
+"category": "M&A Mid-Market",
+"company": "Piper Sandler",
+"cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"grad_years": [
+2028,
+2029
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Minneapolis",
+"id": "797a81af19b72744",
+"key": "/job/Minneapolis-MN---HQ/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Minneapolis--MN_R-100784",
+"level": "A",
+"location": "Minneapolis, MN - HQ",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Autre / NC",
+"seed": false,
+"skey": "Piper Sandler#workday#pipersandler.wd501/Piper_Sandler_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Campus Recruiting – 2028 Investment Banking Summer Analyst – Minneapolis, MN",
+"url": "https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/Minneapolis-MN---HQ/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Minneapolis--MN_R-100784"
 },
 "7984bb9e962f3b8c": {
 "category": "Transaction Services",
@@ -34515,6 +35156,26 @@
 "url": "https://jobs.aon.com/jobs/108018?lang=en-us",
 "via": "YourFinanceJob · Summer internships"
 },
+"7ba9b46655b90f19": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "7ba9b46655b90f19",
+"key": "/job/Singapore---Marina-One/Finance---Finance-Data---Systems-Off-Cycle-Internship--Jul---Dec-27-_777406WD",
+"level": "B",
+"location": "Singapore - Marina One",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Finance - Finance Data & Systems Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore---Marina-One/Finance---Finance-Data---Systems-Off-Cycle-Internship--Jul---Dec-27-_777406WD"
+},
 "7bb2c305a42abcc3": {
 "category": "Banque BB",
 "company": "Deutsche Bank",
@@ -34568,6 +35229,31 @@
 "tier": "1",
 "title": "2027 Investment Management Summer Analyst Programme - Real Assets (London)",
 "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22304-2027-Investment-Management-Summer-Analyst-Programme-Real-Assets-London/en-GB"
+},
+"7be73c2595364d21": {
+"category": "Banque BB",
+"company": "Deutsche Bank",
+"cycle": "Stage",
+"details": {
+"country": "Inde",
+"duration": "6 mois"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Frankfurt",
+"id": "7be73c2595364d21",
+"key": "/job/Mumbai-Nirlon-Knowledge-Park/BITS-Intern_R0458562",
+"level": "B",
+"location": "Mumbai, Nirlon Knowledge Park",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "Deutsche Bank#workday#db.wd3/DBWebsite",
+"source": "workday",
+"tier": "1",
+"title": "BITS Intern",
+"url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITS-Intern_R0458562"
 },
 "7bf7f98f85b88797": {
 "category": "Banque BB",
@@ -34805,6 +35491,26 @@
 "title": "Advisory - Intern - Milano - Deals Valuation Financial Services",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Milan/Advisory---Intern---Milano---Deals-Valuation-Financial-Services_605599WD"
 },
+"7d201f06b1fa59b6": {
+"category": "Banque BB",
+"company": "ING",
+"cycle": "Stage",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Amsterdam",
+"id": "7d201f06b1fa59b6",
+"key": "/job/Frankfurt/Intern-Expertise-Tax--f-m-x-_REQ-10105644",
+"level": "B",
+"location": "Frankfurt",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Europe (autre)",
+"seed": false,
+"skey": "ING#workday#ing.wd3/ICSGBLCOR|ICSFRADIR",
+"source": "workday",
+"tier": "3",
+"title": "Intern Expertise Tax (f/m/x)",
+"url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Frankfurt/Intern-Expertise-Tax--f-m-x-_REQ-10105644"
+},
 "7d3894260ad400db": {
 "category": "Transaction Services",
 "closed": "2026-11-03T02:21:43+00:00",
@@ -34836,7 +35542,7 @@
 "key": "/job/CDR-Amsterdam---Cedar/Internship-Risk-Culture---Behavioural-Risk-2_REQ-10125477",
 "level": "B",
 "location": "CDR (Amsterdam - Cedar)",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-30",
 "region": "Europe (autre)",
 "seed": false,
@@ -35406,7 +36112,7 @@
 "key": "/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457631",
 "level": "B",
 "location": "Mumbai, Nirlon Knowledge Park",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-30",
 "region": "Corée / Asie",
 "seed": true,
@@ -36091,6 +36797,26 @@
 "title": "Tester Intern - Trento [DIG]",
 "upgraded": true,
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Trento/Tester-Intern---Trento--DIG-_591164WD"
+},
+"8189f6928905bc7a": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "8189f6928905bc7a",
+"key": "/job/Singapore/Clients---Markets---Multimedia-Design-Off-Cycle-Internship--Jul---Dec-27-_777400WD",
+"level": "B",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Autre / NC",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Clients & Markets - Multimedia Design Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Clients---Markets---Multimedia-Design-Off-Cycle-Internship--Jul---Dec-27-_777400WD"
 },
 "818f1c9472a0deee": {
 "category": "M&A Mid-Market",
@@ -37315,7 +38041,7 @@
 "key": "/job/New-York/Data-Scientist-Intern---February-2027---NYC_JR1002271",
 "level": "B",
 "location": "New York",
-"missing": 1,
+"missing": 2,
 "posted": "2026-10-15",
 "region": "New York / US",
 "seed": false,
@@ -37925,6 +38651,26 @@
 "title": "Intern (Accounting)",
 "url": "https://jobs.smartrecruiters.com/Vitol/744000150027364"
 },
+"88694d39a4077bcc": {
+"category": "Banque BB",
+"company": "Jefferies",
+"cycle": "Summer",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "New York",
+"id": "88694d39a4077bcc",
+"key": "2060",
+"level": "B",
+"location": "",
+"missing": 0,
+"posted": null,
+"region": "New York / US",
+"seed": false,
+"skey": "Jefferies#oleeo#jefferies",
+"source": "oleeo",
+"tier": "1",
+"title": "2028 Equity Sales & Trading Quantiative Summer Analyst - New York",
+"url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2060-2028-Equity-Sales-Trading-Quantiative-Summer-Analyst-New-York/en-GB"
+},
 "8888f67a4534e806": {
 "category": "Private Equity",
 "company": "Ardian",
@@ -38284,6 +39030,7 @@
 },
 "897d8ea0fadfc14f": {
 "category": "Boutique M&A",
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Rothschild & Co",
 "cycle": "Stage",
 "first_seen": "2026-10-05T11:47:54+00:00",
@@ -38292,7 +39039,7 @@
 "key": "/job/Luxembourg/Administrative---Finance-Intern---Five-Arrows---Luxembourg---March-2027_JR016404",
 "level": "B",
 "location": "Luxembourg",
-"missing": 2,
+"missing": 3,
 "posted": "2026-09-07",
 "region": "Europe (autre)",
 "seed": true,
@@ -38656,6 +39403,30 @@
 "title": "Risk & Reg - Technology & Analytics Senior Associate Intern - Summer 2027",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/Risk---Reg---Technology---Analytics-Senior-Associate-Intern---Summer-2027_765386WD"
 },
+"8a993294151412ff": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Stage",
+"details": {
+"team": "Markets"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "8a993294151412ff",
+"key": "/job/Jakarta/IFS---Business-Development-Intern_653547WD",
+"level": "B",
+"location": "Jakarta",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Autre / NC",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "IFS - Business Development Intern",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/IFS---Business-Development-Intern_653547WD"
+},
 "8aa794c80c78a26b": {
 "category": "Transaction Services",
 "company": "PwC",
@@ -38920,6 +39691,7 @@
 },
 "8b84b8191be0b59e": {
 "category": "Banque BB",
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Deutsche Bank",
 "cycle": "Stage",
 "details": {
@@ -38934,7 +39706,7 @@
 "key": "/job/Milano-Via-Turati-25-27/Internship-RMS-FX-desk---Milan--f-m-x-_R0452148",
 "level": "A",
 "location": "Milano Via Turati 25-27",
-"missing": 2,
+"missing": 3,
 "posted": "2026-10-13",
 "region": "Europe (autre)",
 "seed": false,
@@ -39222,6 +39994,7 @@
 },
 "8cfcca485fe82a7c": {
 "category": "Transaction Services",
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "PwC",
 "cycle": "Off-cycle",
 "first_seen": "2026-11-26T11:33:36+00:00",
@@ -39230,7 +40003,7 @@
 "key": "/job/Neuilly-sur-Seine/Stage-en-Droit-du-numrique-et-Donnes-Personnelles---Janvier-2027---F-H_728796WD",
 "level": "B",
 "location": "Neuilly-sur-Seine",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-26",
 "region": "Paris / France",
 "seed": false,
@@ -42332,6 +43105,26 @@
 "url": "https://wsfsbank.wd1.myworkdayjobs.com/en-US/wsfscareers/job/Wilmington-DE/XMLNAME-2027-Summer-Internship---Enterprise-Learning---Change-Management_R-104138-2",
 "via": "YourFinanceJob · Summer internships"
 },
+"96f53bd479ea4013": {
+"category": "Banque BB",
+"company": "Citi",
+"cycle": "Summer",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "New York",
+"id": "96f53bd479ea4013",
+"key": "/job/Warsaw--Poland/Internal-Audit---Summer-Analyst--Warsaw--2027_26991713",
+"level": "B",
+"location": "Warsaw  Poland",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Europe (autre)",
+"seed": false,
+"skey": "Citi#workday#citi.wd5/2",
+"source": "workday",
+"tier": "1",
+"title": "Internal Audit - Summer Analyst, Warsaw, 2027",
+"url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Warsaw--Poland/Internal-Audit---Summer-Analyst--Warsaw--2027_26991713"
+},
 "96ff418276bb220d": {
 "category": "Autre (agrégateur)",
 "company": "NXP Semiconductors",
@@ -42885,6 +43678,7 @@
 },
 "98f5920b637416d5": {
 "category": "Transaction Services",
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "PwC",
 "cycle": "Off-cycle",
 "first_seen": "2026-10-09T14:00:25+00:00",
@@ -42893,7 +43687,7 @@
 "key": "/job/Lyon/Consultant-Stagiaire--Oprations---Manufacturing---Supply-Chain---Lyon-Marseille---H-F_685235WD-1",
 "level": "B",
 "location": "Lyon",
-"missing": 2,
+"missing": 3,
 "posted": "2026-09-09",
 "region": "Paris / France",
 "seed": true,
@@ -43025,33 +43819,6 @@
 "tier": "2",
 "title": "Stage - Conseil Technologique",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Casablanca/Stage---Conseil-Technologique_766653WD"
-},
-"99551d36b9263fe9": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-11-01T09:23:45+00:00",
-"company": "Morgan Stanley",
-"cycle": "Off-cycle",
-"details": {
-"rolling": true,
-"start": "2027-07"
-},
-"details_tried": true,
-"first_seen": "2026-10-05T12:21:45+00:00",
-"hq": "New York",
-"id": "99551d36b9263fe9",
-"key": "21241",
-"level": "A",
-"location": "",
-"missing": 3,
-"posted": null,
-"region": "Paris / France",
-"seed": true,
-"skey": "Morgan Stanley#oleeo#morganstanley",
-"source": "oleeo",
-"tier": "1",
-"title": "2027 Investment Banking Off-Cycle Internship (Paris)",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21241-2027-Investment-Banking-Off-Cycle-Internship-Paris/en-GB"
 },
 "9962c3aaa7094341": {
 "category": "Banque BB",
@@ -43726,6 +44493,7 @@
 },
 "9b62f985a0e244f2": {
 "category": "Transaction Services",
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "PwC",
 "cycle": "Stage",
 "first_seen": "2026-11-03T17:21:23+00:00",
@@ -43734,7 +44502,7 @@
 "key": "/job/Wien---Donau-City-Strae-7/Intern--w-m-d--Enterprise-Architecture--Technology-Consulting_771918WD",
 "level": "B",
 "location": "Wien - Donau-City-Straße 7",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-03",
 "region": "Autre / NC",
 "seed": false,
@@ -43952,7 +44720,7 @@
 "key": "21829",
 "level": "A",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "Europe (autre)",
 "seed": true,
@@ -44033,7 +44801,7 @@
 "key": "/job/Newport-Beach-California---United-States/Branch-Seasonal-Associate---Newport-Beach--CA-NGQ01_R-0013807",
 "level": "B",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": "2026-11-12",
 "region": "Autre / NC",
 "seed": true,
@@ -44822,6 +45590,7 @@
 },
 "9e6ce00963a75ecf": {
 "category": "Boutique M&A",
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Rothschild & Co",
 "cycle": "Off-cycle",
 "first_seen": "2026-10-15T15:08:41+00:00",
@@ -44830,7 +45599,7 @@
 "key": "/job/Zurich-Z183/Internship-in-Human-Resources--9---12-months-_JR016579",
 "level": "B",
 "location": "Zurich (Z183)",
-"missing": 2,
+"missing": 3,
 "posted": "2026-10-15",
 "region": "Suisse",
 "seed": false,
@@ -45147,7 +45916,7 @@
 "key": "/job/Dubai-United-Arab-Emirates/Corporate-Banking--Placement-Analyst--Dubai--UAE_261008539",
 "level": "A",
 "location": "Dubai United Arab Emirates",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-16",
 "region": "Moyen-Orient",
 "seed": false,
@@ -45625,7 +46394,7 @@
 "key": "182635_GS_CAMPUS",
 "level": "B",
 "location": "Japan",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "Corée / Asie",
 "seed": true,
@@ -45698,7 +46467,7 @@
 "key": "21876",
 "level": "B",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "Europe (autre)",
 "seed": false,
@@ -45794,6 +46563,7 @@
 "a14c68015d47ec29": {
 "category": "Boutique M&A",
 "close_checked": true,
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Evercore",
 "cycle": "Stage",
 "deadline": "2026-11-30",
@@ -45816,7 +46586,7 @@
 "key": "3290",
 "level": "A",
 "location": "",
-"missing": 2,
+"missing": 3,
 "posted": null,
 "region": "Europe (autre)",
 "seed": true,
@@ -45925,6 +46695,26 @@
 "tier": "3",
 "title": "Intern, GenAI and Digital Workplace (January – April 2027)",
 "url": "https://investpsp.wd3.myworkdayjobs.com/en-US/psp_careers/job/Montreal/Intern--GenAI-and-Digital-Workplace--January---April-2027-_R5003"
+},
+"a21a8809394e155a": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "a21a8809394e155a",
+"key": "/job/Singapore/Global-Technology-Solutions---Service-Delivery-Off-Cycle-Internship--Jul---Dec-27-_777382WD",
+"level": "B",
+"location": "Singapore",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Global Technology Solutions - Service Delivery Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Global-Technology-Solutions---Service-Delivery-Off-Cycle-Internship--Jul---Dec-27-_777382WD"
 },
 "a23f12066a9f515a": {
 "category": "Transaction Services",
@@ -46854,6 +47644,7 @@
 },
 "a674e791e40d29d2": {
 "category": "Banque BB",
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Deutsche Bank",
 "cycle": "Stage",
 "details": {
@@ -46866,7 +47657,7 @@
 "key": "/job/Pune---Business-Bay/BITs-Interns-Jan--June-2027_R0456670",
 "level": "B",
 "location": "Pune - Business Bay",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-27",
 "region": "Autre / NC",
 "seed": true,
@@ -47466,7 +48257,7 @@
 "key": "/job/Shanghai-Shanghai-China/Services---Summer-Analyst--China--2027_26978889",
 "level": "B",
 "location": "Shanghai Shanghai China",
-"missing": 1,
+"missing": 2,
 "posted": "2026-11-26",
 "region": "Corée / Asie",
 "seed": false,
@@ -47981,6 +48772,35 @@
 "tier": "3",
 "title": "Summer 2027 Key Investment Services Internship (Certified Financial Planner Track) - Toledo, OH",
 "url": "https://keybank.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Toledo-OH/Summer-2027-Key-Investment-Services-Internship--Certified-Financial-Planner-Track----Toledo--OH_R-41225"
+},
+"a9bcdae96a2a09a9": {
+"category": "M&A Mid-Market",
+"company": "Piper Sandler",
+"cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"grad_years": [
+2028,
+2029
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Minneapolis",
+"id": "a9bcdae96a2a09a9",
+"key": "/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Capital-Solutions_R-100813",
+"level": "A",
+"location": "New York, NY",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "New York / US",
+"seed": false,
+"skey": "Piper Sandler#workday#pipersandler.wd501/Piper_Sandler_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Campus Recruiting – 2028 Investment Banking Summer Analyst – Capital Solutions",
+"url": "https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Capital-Solutions_R-100813"
 },
 "a9bf2a1496e75ea3": {
 "category": "Autre (agrégateur)",
@@ -48515,6 +49335,35 @@
 "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21758-2027-Investment-Banking-Off-Cycle-Internship-Dubai/en-GB",
 "via": "YourFinanceJob · Investment banks"
 },
+"aba6966178a43299": {
+"category": "M&A Mid-Market",
+"company": "Piper Sandler",
+"cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"grad_years": [
+2028,
+2029
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Minneapolis",
+"id": "aba6966178a43299",
+"key": "/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---New-York--NY_R-100785",
+"level": "A",
+"location": "New York, NY",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "New York / US",
+"seed": false,
+"skey": "Piper Sandler#workday#pipersandler.wd501/Piper_Sandler_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Campus Recruiting – 2028 Investment Banking Summer Analyst – New York, NY",
+"url": "https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---New-York--NY_R-100785"
+},
 "abaede04b399b31c": {
 "category": "Banque BB",
 "company": "Deutsche Bank",
@@ -48658,7 +49507,7 @@
 "key": "184906_GS_CAMPUS",
 "level": "A",
 "location": "Frankfurt",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "Europe (autre)",
 "seed": true,
@@ -49951,6 +50800,7 @@
 "b17375ba4ec753b2": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Deutsche Bank",
 "cycle": "Stage",
 "details": {
@@ -49963,7 +50813,7 @@
 "key": "76887",
 "level": "B",
 "location": "Pune",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-27",
 "region": "Autre / NC",
 "seed": true,
@@ -50867,6 +51717,36 @@
 "tier": "3",
 "title": "2027 Ireland Audit Summer Internship (Dublin, D, IE)",
 "url": "https://jobs.scotiabank.com/job/Dublin-2027-Ireland-Audit-Summer-Internship-D/607849017/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS"
+},
+"b3dc792632e5b332": {
+"category": "Banque BB",
+"company": "Wells Fargo",
+"cycle": "Summer",
+"details": {
+"country": "États-Unis",
+"duration": "10 sem.",
+"grad_years": [
+2028,
+2029
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "New York",
+"id": "b3dc792632e5b332",
+"key": "/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577",
+"level": "A",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Autre / NC",
+"seed": false,
+"skey": "Wells Fargo#workday#wf.wd1/WellsFargoJobs",
+"source": "workday",
+"tier": "2",
+"title": "2028 Investment Banking Summer Internship – Early Careers",
+"url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers_R-588577"
 },
 "b3f74db9af7bd692": {
 "category": "Banque BB",
@@ -51791,6 +52671,7 @@
 },
 "b79ae6dbe8663b8e": {
 "category": "Banque BB",
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Barclays",
 "cycle": "Off-cycle",
 "details": {
@@ -51809,7 +52690,7 @@
 "key": "/job/Amsterdam-SOM-Building/Banking-Off-Cycle-Internship-Programme-2027-Amsterdam_JR-0000124409",
 "level": "A",
 "location": "Amsterdam, SOM Building",
-"missing": 2,
+"missing": 3,
 "posted": "2026-09-22",
 "region": "Europe (autre)",
 "seed": true,
@@ -51898,7 +52779,7 @@
 "key": "22354",
 "level": "A",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "London / UK",
 "seed": false,
@@ -52478,6 +53359,32 @@
 "title": "2027 | Americas | Dallas Metro Area | Investment Banking Quantitative Strats | Summer Analyst",
 "url": "https://higher.gs.com/roles/171548"
 },
+"ba1d130fc813084f": {
+"category": "Banque BB",
+"company": "Deutsche Bank",
+"cycle": "Stage",
+"details": {
+"country": "Inde",
+"team": "Valuation"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Frankfurt",
+"id": "ba1d130fc813084f",
+"key": "/job/Mumbai-Nirlon-Knowledge-Park/Intern_R0457869",
+"level": "A",
+"location": "Mumbai, Nirlon Knowledge Park",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "Deutsche Bank#workday#db.wd3/DBWebsite",
+"source": "workday",
+"tier": "1",
+"title": "Intern",
+"upgraded": true,
+"url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Intern_R0457869"
+},
 "ba5c315d8544fe30": {
 "category": "Transaction Services",
 "company": "PwC",
@@ -52950,6 +53857,7 @@
 },
 "bc10f2499d201b28": {
 "category": "Transaction Services",
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "PwC",
 "cycle": "Stage",
 "first_seen": "2026-10-05T11:47:54+00:00",
@@ -52958,7 +53866,7 @@
 "key": "/job/Copenhagen/Praktikant---f-bred-erfaring-med-HR--lring-og-udvikling_765731WD",
 "level": "B",
 "location": "Copenhagen",
-"missing": 2,
+"missing": 3,
 "posted": "2026-10-02",
 "region": "Europe (autre)",
 "seed": true,
@@ -53172,6 +54080,26 @@
 "tier": "3",
 "title": "Internship Front End Engineering— InfraPort DMS",
 "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/HBP-Amsterdam---Haarlerbergpark/Internship-Front-End-Engineering--InfraPort-DMS_REQ-10124745"
+},
+"bc78e4205ad304cf": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Stage",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "bc78e4205ad304cf",
+"key": "/job/Singapore/Tax---Financial-Services--US-Tax--Mid-Year-Internship--May---Aug-27-_777439WD",
+"level": "B",
+"location": "Singapore",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Tax - Financial Services (US Tax) Mid-Year Internship (May - Aug 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Tax---Financial-Services--US-Tax--Mid-Year-Internship--May---Aug-27-_777439WD"
 },
 "bc7f932fe62debca": {
 "category": "Banque BB",
@@ -53424,6 +54352,26 @@
 "title": "Internship - Group Investment Monitoring Analyst - January 2027",
 "url": "https://careers.axa.com/jobs/28766?lang=en-us",
 "via": "YourFinanceJob · France"
+},
+"bd31c14614daba75": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "bd31c14614daba75",
+"key": "/job/Singapore/Human-Resources---Services---Solutions-Off-Cycle-Internship--Jul---Dec-27-_777418WD",
+"level": "B",
+"location": "Singapore",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Human Resources - Services & Solutions Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Human-Resources---Services---Solutions-Off-Cycle-Internship--Jul---Dec-27-_777418WD"
 },
 "bd3e2e7383819b60": {
 "category": "Banque BB",
@@ -53805,6 +54753,34 @@
 "title": "INTERNSHIP - CORPORATE FINANCE - DEBT ADVISORY - PARIS / NYON",
 "url": "https://keplercheuvreux.teamtailor.com/jobs/8507116-internship-corporate-finance-debt-advisory-paris-nyon",
 "via": "YourFinanceJob · France"
+},
+"be0bdceb88277c59": {
+"category": "Transaction Services",
+"company": "Grant Thornton",
+"cycle": "Off-cycle",
+"details": {
+"duration": "6 mois",
+"grad_years": [
+2027
+],
+"start": "2027-06",
+"team": "Restructuring"
+},
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Chicago",
+"id": "be0bdceb88277c59",
+"key": "2837794",
+"level": "A",
+"location": "Neuilly-sur-Seine, Île-de-France, France",
+"missing": 0,
+"posted": "2026-11-23",
+"region": "Paris / France",
+"seed": true,
+"skey": "Grant Thornton#recruitee#grantthornton",
+"source": "recruitee",
+"tier": "3",
+"title": "Stagiaire - Restructuring - juin 2027 - Neuilly-sur-Seine (H/F)",
+"url": "https://carrieresfrance.grant-thornton.fr/o/stagiaire-restructuring-juin-2027-neuilly-sur-seine-hf"
 },
 "be17931c441ccd84": {
 "category": "Boutique M&A",
@@ -54632,6 +55608,7 @@
 },
 "c0e4c966e16bbfe1": {
 "category": "Banque BB",
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "ING",
 "cycle": "Stage",
 "first_seen": "2026-11-27T21:05:29+00:00",
@@ -54640,7 +55617,7 @@
 "key": "/job/Bruxelles-Avenue-Marnix-ING/Intern-IT-Risk---Application-Security-Analyst_REQ-10125288",
 "level": "B",
 "location": "Bruxelles Avenue Marnix (ING)",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-27",
 "region": "Europe (autre)",
 "seed": false,
@@ -55150,6 +56127,35 @@
 "url": "https://www.related.jobs/jobs/22032?lang=en-us",
 "via": "YourFinanceJob · Summer internships"
 },
+"c34273e4ae1a4f22": {
+"category": "M&A Mid-Market",
+"company": "Piper Sandler",
+"cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"grad_years": [
+2028,
+2029
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Minneapolis",
+"id": "c34273e4ae1a4f22",
+"key": "/job/Chicago-IL/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Chicago--IL_R-100783",
+"level": "A",
+"location": "Chicago, IL",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "New York / US",
+"seed": false,
+"skey": "Piper Sandler#workday#pipersandler.wd501/Piper_Sandler_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Campus Recruiting – 2028 Investment Banking Summer Analyst – Chicago, IL",
+"url": "https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/Chicago-IL/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Chicago--IL_R-100783"
+},
 "c349998d6574d9f2": {
 "category": "Banque BB",
 "company": "Santander CIB",
@@ -55204,7 +56210,7 @@
 "key": "/job/Singapore-Marina-Bay-Financial-Tower-2/Quantitative-Analytics-Associate-Off-Cycle-Internship-2027-Singapore_JR-0000117563",
 "level": "B",
 "location": "Singapore, Marina Bay Financial Tower 2",
-"missing": 1,
+"missing": 2,
 "posted": "2026-09-05",
 "region": "Corée / Asie",
 "seed": true,
@@ -55544,7 +56550,7 @@
 "key": "2030",
 "level": "A",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "New York / US",
 "seed": false,
@@ -55775,7 +56781,7 @@
 "key": "170821_GS_CAMPUS",
 "level": "B",
 "location": "Japan",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "Corée / Asie",
 "seed": true,
@@ -56424,6 +57430,7 @@
 },
 "c81df68f7378d60a": {
 "category": "Banque BB",
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Barclays",
 "cycle": "Off-cycle",
 "details": {
@@ -56445,7 +57452,7 @@
 "key": "/job/The-Medelan-Building-Milan/Banking-Off-Cycle-Internship-Programme-2027-Milan_JR-0000124539",
 "level": "A",
 "location": "The Medelan Building, Milan",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-26",
 "region": "Europe (autre)",
 "seed": false,
@@ -58410,7 +59417,7 @@
 "key": "/job/Shanghai-Shanghai-China/Banking---Corporate-Banking--Summer-Analyst--China---APAC--2027_26983683",
 "level": "A",
 "location": "Shanghai Shanghai China",
-"missing": 1,
+"missing": 2,
 "posted": "2026-11-26",
 "region": "Corée / Asie",
 "seed": false,
@@ -58697,6 +59704,35 @@
 "title": "Hartford - Digital Assurance & Transparency (DAT) - Associate - Summer/Fall 2027",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/CT-Hartford/Hartford---Digital-Assurance---Transparency--DAT----Associate---Summer-Fall-2027_52926188EIB",
 "via": "YourFinanceJob · Summer internships"
+},
+"cfb0da4848e009bb": {
+"category": "M&A Mid-Market",
+"company": "Piper Sandler",
+"cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"grad_years": [
+2028,
+2029
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Minneapolis",
+"id": "cfb0da4848e009bb",
+"key": "/job/Charlotte-2-NC/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Charlotte--NC_R-100782",
+"level": "A",
+"location": "Charlotte #2, NC",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "New York / US",
+"seed": false,
+"skey": "Piper Sandler#workday#pipersandler.wd501/Piper_Sandler_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Campus Recruiting – 2028 Investment Banking Summer Analyst – Charlotte, NC",
+"url": "https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/Charlotte-2-NC/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Charlotte--NC_R-100782"
 },
 "cfc2a178f31f86a0": {
 "category": "Autre (agrégateur)",
@@ -59135,6 +60171,27 @@
 "title": "Transfer Pricing - Japanese Business Network (JBN) - Intern - Summer 2027",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/Transfer-Pricing---Japanese-Business-Network---Intern---Summer-2027_756415WD"
 },
+"d1101b465c44f0ba": {
+"category": "Investisseur institutionnel",
+"company": "Lombard Odier",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Geneva",
+"id": "d1101b465c44f0ba",
+"key": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Geneva/Quantitative-Research-Intern---AI-for-Investment-Research_R0007657",
+"level": "B",
+"location": "Geneva",
+"missing": 0,
+"posted": null,
+"region": "Suisse",
+"seed": false,
+"skey": "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week",
+"source": "aggregator",
+"tier": "2",
+"title": "Quantitative Research Intern – AI for Investment Research",
+"url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Geneva/Quantitative-Research-Intern---AI-for-Investment-Research_R0007657",
+"via": "YourFinanceJob · Suisse"
+},
 "d1328270a5dc6895": {
 "category": "Investisseur institutionnel",
 "company": "Temasek",
@@ -59178,6 +60235,26 @@
 "tier": "1",
 "title": "2027 | EMEA | London | Investment Banking Quantitative Strats | Summer Analyst",
 "url": "https://higher.gs.com/roles/175428"
+},
+"d154b203de3ce9f6": {
+"category": "Banque BB",
+"company": "Jefferies",
+"cycle": "Summer",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "New York",
+"id": "d154b203de3ce9f6",
+"key": "2059",
+"level": "B",
+"location": "",
+"missing": 0,
+"posted": null,
+"region": "New York / US",
+"seed": false,
+"skey": "Jefferies#oleeo#jefferies",
+"source": "oleeo",
+"tier": "1",
+"title": "2028 Fixed Income Sales & Trading Summer Analyst - New York",
+"url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2059-2028-Fixed-Income-Sales-Trading-Summer-Analyst-New-York/en-GB"
 },
 "d15647e08ba2940f": {
 "category": "Banque BB",
@@ -59337,7 +60414,7 @@
 "key": "959",
 "level": "A",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "Autre / NC",
 "seed": true,
@@ -60567,7 +61644,7 @@
 "key": "/job/Austin-Texas---United-States/Branch-Seasonal-Associate---Austin--TX--34S_R-0013898",
 "level": "B",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": "2026-11-23",
 "region": "Autre / NC",
 "seed": false,
@@ -60972,7 +62049,7 @@
 "key": "/job/Luxembourg-2-Blvd-K-Adenauer/Internship-Private-Bank---Client-Lifecyle-Management-Team_R0454925",
 "level": "B",
 "location": "Luxembourg 2 Blvd K. Adenauer",
-"missing": 0,
+"missing": 1,
 "posted": "2026-10-14",
 "region": "Europe (autre)",
 "seed": false,
@@ -61273,7 +62350,7 @@
 "key": "/job/Seoul/XMLNAME--BANK--Client-Services-Delivery-Intern-2027-1H_REQ-10124584",
 "level": "B",
 "location": "Seoul",
-"missing": 1,
+"missing": 2,
 "posted": "2026-11-16",
 "region": "Corée / Asie",
 "seed": false,
@@ -62631,7 +63708,7 @@
 "key": "/job/Luxembourg-2-Blvd-K-Adenauer/Internship-International-Private-Bank---Nordics_R0456390",
 "level": "B",
 "location": "Luxembourg 2 Blvd K. Adenauer",
-"missing": 1,
+"missing": 2,
 "posted": "2026-11-27",
 "region": "Europe (autre)",
 "seed": false,
@@ -62738,6 +63815,7 @@
 },
 "dcd121eea8778936": {
 "category": "Boutique M&A",
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Houlihan Lokey",
 "cycle": "Off-cycle",
 "details": {
@@ -62760,7 +63838,7 @@
 "key": "/job/Munich-Germany/XMLNAME-6-Month-Off-Cycle-Intern--Real-Estate-Capital-Solutions--Q1-Munich_R3561",
 "level": "A",
 "location": "Munich, Germany",
-"missing": 2,
+"missing": 3,
 "posted": "2026-10-23",
 "region": "Europe (autre)",
 "seed": false,
@@ -62959,7 +64037,7 @@
 "key": "/job/6168-NO-3-RDRICHMOND/Banking-Advisor-Intern_R-0000193287",
 "level": "B",
 "location": "6168 NO 3 RD:RICHMOND",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-24",
 "region": "Autre / NC",
 "seed": true,
@@ -63222,6 +64300,26 @@
 "title": "Intern, Japan ICG Sales (6-months, LoA)",
 "url": "https://athene.wd5.myworkdayjobs.com/en-US/Apollo_Careers/job/Hong-Kong/Intern--ICG-Sales--6-months--LoA-_R255176"
 },
+"de16f828a30f3511": {
+"category": "Banque BB",
+"company": "Jefferies",
+"cycle": "Summer",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "New York",
+"id": "de16f828a30f3511",
+"key": "2061",
+"level": "B",
+"location": "",
+"missing": 0,
+"posted": null,
+"region": "New York / US",
+"seed": false,
+"skey": "Jefferies#oleeo#jefferies",
+"source": "oleeo",
+"tier": "1",
+"title": "2028 Equity Sales & Trading Summer Analyst - New York",
+"url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2061-2028-Equity-Sales-Trading-Summer-Analyst-New-York/en-GB"
+},
 "de1b7d3ee5cc7785": {
 "category": "Banque BB",
 "closed": "2026-11-25T10:49:34+00:00",
@@ -63454,6 +64552,35 @@
 "tier": "1",
 "title": "2027 | Americas | Albany | Engineering | Summer Analyst",
 "url": "https://higher.gs.com/roles/189373"
+},
+"df33d666f9fd4911": {
+"category": "M&A Mid-Market",
+"company": "Piper Sandler",
+"cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"grad_years": [
+2028,
+2029
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Minneapolis",
+"id": "df33d666f9fd4911",
+"key": "/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Secondary-Capital-Advisory_R-100812",
+"level": "A",
+"location": "New York, NY",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "New York / US",
+"seed": false,
+"skey": "Piper Sandler#workday#pipersandler.wd501/Piper_Sandler_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Campus Recruiting – 2028 Investment Banking Summer Analyst – Secondary Capital Advisory",
+"url": "https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Secondary-Capital-Advisory_R-100812"
 },
 "df3560c8874a7a54": {
 "category": "Banque BB",
@@ -64351,6 +65478,26 @@
 "url": "https://rothschildandco.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/994-2027-UK-Global-Advisory-Spring-Insight-Programme/en-GB",
 "via": "YourFinanceJob · Spring weeks & insight days"
 },
+"e271ca304305b620": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "e271ca304305b620",
+"key": "/job/Singapore/Global-Technology-Solutions---Business-Solutions--ServiceNow--Off-Cycle-Internship--Jul---Dec-27-_777383WD",
+"level": "B",
+"location": "Singapore",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Global Technology Solutions - Business Solutions (ServiceNow) Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Global-Technology-Solutions---Business-Solutions--ServiceNow--Off-Cycle-Internship--Jul---Dec-27-_777383WD"
+},
 "e27811a9515a9e06": {
 "category": "Banque BB",
 "close_checked": true,
@@ -64395,7 +65542,7 @@
 "key": "/job/Singapore/Consulting--SAP-Off-Cycle--Internship--Jul-26---Dec26-_692251WD",
 "level": "A",
 "location": "Singapore",
-"missing": 1,
+"missing": 2,
 "posted": "2026-09-09",
 "region": "Corée / Asie",
 "seed": true,
@@ -64535,6 +65682,26 @@
 "tier": "1",
 "title": "2026 | Americas | Sao Paulo | Engineering | Seasonal/Off Cycle Internship",
 "url": "https://higher.gs.com/roles/151750"
+},
+"e2fef8e7bd54e3dc": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "e2fef8e7bd54e3dc",
+"key": "/job/Singapore/Tax---Financial-Services--US-Tax--Off-Cycle-Internship--Jul---Dec-27-_777434WD",
+"level": "B",
+"location": "Singapore",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Tax - Financial Services (US Tax) Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Tax---Financial-Services--US-Tax--Off-Cycle-Internship--Jul---Dec-27-_777434WD"
 },
 "e312ccc06088f645": {
 "category": "Autre (agrégateur)",
@@ -65410,6 +66577,33 @@
 "tier": "1",
 "title": "Functions - Risk, Summer Analyst - Warsaw, 2027",
 "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Warsaw--Poland/Risk---Summer-Analyst--Warsaw--2027_26995422"
+},
+"e5ebf55e98bc9f07": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"details": {
+"documents": [
+"CV",
+"Relevés de notes"
+]
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "e5ebf55e98bc9f07",
+"key": "/job/Singapore/Finance---Record-to-Report-Off-Cycle-Internship--Jul---Dec-27-_777405WD",
+"level": "B",
+"location": "Singapore",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Finance - Record-to-Report Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Finance---Record-to-Report-Off-Cycle-Internship--Jul---Dec-27-_777405WD"
 },
 "e6068fc0f7693513": {
 "category": "Banque BB",
@@ -68244,6 +69438,7 @@
 "eeb25f21b2ea53a2": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Bank of America",
 "cycle": "Stage",
 "details": {
@@ -68257,7 +69452,7 @@
 "key": "15289",
 "level": "A",
 "location": "",
-"missing": 2,
+"missing": 3,
 "posted": null,
 "region": "Autre / NC",
 "seed": false,
@@ -68395,7 +69590,7 @@
 "key": "2038",
 "level": "B",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "New York / US",
 "seed": false,
@@ -68735,6 +69930,36 @@
 "tier": "3",
 "title": "Werkstudent Sustainable Corporate Mobility & Fuhrparkmanagement (w/m/d)",
 "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Frankfurt/Werkstudent-Sustainable-Corporate-Mobility---Fuhrparkmanagement--w-m-d-_REQ-10123339"
+},
+"ef7d12e9836b6123": {
+"category": "Banque BB",
+"company": "Wells Fargo",
+"cycle": "Summer",
+"details": {
+"country": "États-Unis",
+"duration": "10 sem.",
+"grad_years": [
+2028,
+2029
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "New York",
+"id": "ef7d12e9836b6123",
+"key": "/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587",
+"level": "A",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Autre / NC",
+"seed": false,
+"skey": "Wells Fargo#workday#wf.wd1/WellsFargoJobs",
+"source": "workday",
+"tier": "2",
+"title": "2028 Investment Banking Summer Internship – Early Careers (California)",
+"url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/SAN-FRANCISCO-CA/XMLNAME-2028-Investment-Banking-Summer-Internship---Early-Careers--California-_R-588587"
 },
 "efb1abf8ebec9f2c": {
 "category": "Autre (agrégateur)",
@@ -69970,6 +71195,35 @@
 "title": "Private Equity Infrastructure Stage - Juillet ou Septembre 2027 | Paris (H/F)",
 "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Private-Equity-Infrastructure-Stage---Juillet-ou-Septembre-2027---Paris--H-F-_JR1002323"
 },
+"f4a4e149a2a502d4": {
+"category": "M&A Mid-Market",
+"company": "Piper Sandler",
+"cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"grad_years": [
+2028,
+2029
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Minneapolis",
+"id": "f4a4e149a2a502d4",
+"key": "/job/Atlanta-GA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Atlanta--GA_R-100778",
+"level": "A",
+"location": "Atlanta, GA",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "New York / US",
+"seed": false,
+"skey": "Piper Sandler#workday#pipersandler.wd501/Piper_Sandler_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Campus Recruiting – 2028 Investment Banking Summer Analyst – Atlanta, GA",
+"url": "https://pipersandler.wd501.myworkdayjobs.com/en-US/Piper_Sandler_Careers/job/Atlanta-GA/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Atlanta--GA_R-100778"
+},
 "f4e056ce465cb4ee": {
 "category": "Boutique M&A",
 "company": "Rothschild & Co",
@@ -70326,6 +71580,7 @@
 },
 "f6a24eca7c21c6cf": {
 "category": "Boutique M&A",
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Houlihan Lokey",
 "cycle": "Spring / Insight",
 "details": {
@@ -70347,7 +71602,7 @@
 "key": "/job/London-UK/XMLNAME-2027-Spring-Insight-Week---Corporate-Finance_R3694",
 "level": "A",
 "location": "London, UK",
-"missing": 2,
+"missing": 3,
 "posted": "2026-10-26",
 "region": "London / UK",
 "seed": false,
@@ -70654,6 +71909,26 @@
 "tier": "2",
 "title": "FY22 Junior Software Engineer  (CS-ORCL&WD+technical intern+SH)",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Shanghai/FY22-Junior-Software-Engineer---CS-ORCL-WD-technical-intern-SH-_280979WD"
+},
+"f7a0aeffeb36f483": {
+"category": "Transaction Services",
+"company": "Deloitte",
+"cycle": "Stage",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "f7a0aeffeb36f483",
+"key": "744000164507932",
+"level": "B",
+"location": "Amsterdam, NL",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Europe (autre)",
+"seed": false,
+"skey": "Deloitte#smartrecruiters#deloittenetherlands",
+"source": "smartrecruiters",
+"tier": "2",
+"title": "Werkstudent Diversity, Equity & Inclusion – Data Analytics focus ",
+"url": "https://jobs.smartrecruiters.com/deloittenetherlands/744000164507932"
 },
 "f7c1a77f47181b59": {
 "category": "Banque BB",
@@ -71016,7 +72291,7 @@
 "key": "staged-6213029004",
 "level": "A",
 "location": "London, England, United Kingdom",
-"missing": 1,
+"missing": 2,
 "posted": "2026-10-07",
 "region": "London / UK",
 "seed": true,
@@ -71066,6 +72341,26 @@
 "title": "STAGE - Customer Experience Specialist",
 "url": "https://azelis.wd3.myworkdayjobs.com/en-US/Azelis_Careers/job/Courbevoie-FRA/Supply-Chain-Administrator_R7755",
 "via": "YourFinanceJob · France"
+},
+"f9c272baa9978c85": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "f9c272baa9978c85",
+"key": "/job/Singapore/Human-Resources---People---Talent-Off-Cycle-Internship--Jul---Dec-27-_777433WD",
+"level": "B",
+"location": "Singapore",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Human Resources - People & Talent Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Human-Resources---People---Talent-Off-Cycle-Internship--Jul---Dec-27-_777433WD"
 },
 "f9efef010663357d": {
 "category": "Boutique M&A",
@@ -71224,6 +72519,36 @@
 "tier": "1",
 "title": "2028 Restructuring Advisory Summer Analyst – NY",
 "url": "https://pwpcareers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1124-2028-Restructuring-Advisory-Summer-Analyst-NY/en-GB"
+},
+"fa4745f72f8c6fbd": {
+"category": "M&A Mid-Market",
+"company": "Harris Williams",
+"cycle": "Summer",
+"details": {
+"documents": [
+"CV",
+"Lettre de motivation"
+],
+"duration": "10 sem.",
+"no_sponsorship": true,
+"team": "M&A / IBD"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "Richmond",
+"id": "fa4745f72f8c6fbd",
+"key": "/job/CA---San-Francisco-94105/XMLNAME-2028-M-A-Summer-Analyst---San-Francisco_R243265",
+"level": "A",
+"location": "CA - San Francisco (94105)",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "New York / US",
+"seed": false,
+"skey": "Harris Williams#workday#pnc.wd5/HarrisWilliams",
+"source": "workday",
+"tier": "2",
+"title": "2028 M&A Summer Analyst | San Francisco",
+"url": "https://pnc.wd5.myworkdayjobs.com/en-US/HarrisWilliams/job/CA---San-Francisco-94105/XMLNAME-2028-M-A-Summer-Analyst---San-Francisco_R243265"
 },
 "fa58c049105c4463": {
 "category": "Autre (agrégateur)",
@@ -71491,6 +72816,7 @@
 },
 "fb0b97442d7bcaa6": {
 "category": "Banque BB",
+"closed": "2026-12-01T12:41:12+00:00",
 "company": "Deutsche Bank",
 "cycle": "Stage",
 "details": {
@@ -71506,7 +72832,7 @@
 "key": "/job/Pune---Business-Bay/BITS-Interns-Jan---June-2027_R0455693",
 "level": "B",
 "location": "Pune - Business Bay",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-27",
 "region": "Autre / NC",
 "seed": false,
@@ -71708,6 +73034,26 @@
 "title": "Werkstudent Tax Reporting",
 "url": "https://jobs.smartrecruiters.com/deloittenetherlands/744000156809205"
 },
+"fba81f975343bafd": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Stage",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "fba81f975343bafd",
+"key": "/job/Jakarta/FY-27---Intern---Tax---Risk-Management_777389WD",
+"level": "B",
+"location": "Jakarta",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Autre / NC",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "FY 27 - Intern - Tax - Risk Management",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/FY-27---Intern---Tax---Risk-Management_777389WD"
+},
 "fbb433d049ab74a2": {
 "category": "Investisseur institutionnel",
 "company": "Lombard Odier",
@@ -71718,7 +73064,7 @@
 "key": "/job/Luxembourg/Investment---Business-Risk-Management-Intern---Europe-6-months_R0007773",
 "level": "B",
 "location": "Luxembourg",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-09",
 "region": "Europe (autre)",
 "seed": false,
@@ -71783,6 +73129,26 @@
 "title": "2027 | Americas | New York City Area | Executive Office, Internal Communications | Summer Analyst",
 "url": "https://higher.gs.com/roles/188207"
 },
+"fbe4dadcb26d0851": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "fbe4dadcb26d0851",
+"key": "/job/Singapore/Human-Resources---Corporate-Sustainability-Off-Cycle-Internship--Jul---Dec-27-_777424WD",
+"level": "B",
+"location": "Singapore",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Human Resources - Corporate Sustainability Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Human-Resources---Corporate-Sustainability-Off-Cycle-Internship--Jul---Dec-27-_777424WD"
+},
 "fc199de60d1b2e28": {
 "category": "Banque BB",
 "company": "Scotiabank",
@@ -71845,6 +73211,26 @@
 "tier": "1",
 "title": "2027 Summer Analyst Intern, Valuations & Opinions Group ",
 "url": "http://www.lincolninternational.com/greenhouse/?gh_jid=8359318"
+},
+"fc7ae5c7a537f7d6": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "fc7ae5c7a537f7d6",
+"key": "/job/Singapore/Human-Resources---Talent-Acquisition-Coordinator-Off-Cycle-Internship--Jul---Dec-27-_777428WD",
+"level": "B",
+"location": "Singapore",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Human Resources - Talent Acquisition Coordinator Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Human-Resources---Talent-Acquisition-Coordinator-Off-Cycle-Internship--Jul---Dec-27-_777428WD"
 },
 "fc9a95ccb6576ac3": {
 "category": "Banque BB",
@@ -72274,7 +73660,7 @@
 "key": "/job/Hong-Kong-Cheung-Kong-Center/Electronic-Trading-Associate-Summer-Internship-Programme-2027-Hong-Kong_JR-0000117566",
 "level": "B",
 "location": "Hong Kong, Cheung Kong Center",
-"missing": 1,
+"missing": 2,
 "posted": "2026-09-05",
 "region": "Corée / Asie",
 "seed": true,
@@ -72369,6 +73755,26 @@
 "tier": "1",
 "title": "2027 | EMEA | London | FICC & Equities (Structuring) | Seasonal/Off Cycle Internship",
 "url": "https://higher.gs.com/roles/189736"
+},
+"feb877393011dcab": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "feb877393011dcab",
+"key": "/job/Singapore---Marina-One/Operations-and-Change-Management---Data-Analyst-Off-Cycle-Internship--Jul---Dec-27-_777376WD",
+"level": "B",
+"location": "Singapore - Marina One",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Operations and Change Management - Data Analyst Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore---Marina-One/Operations-and-Change-Management---Data-Analyst-Off-Cycle-Internship--Jul---Dec-27-_777376WD"
 },
 "febb228cbad2893f": {
 "category": "Banque BB",
@@ -72652,6 +74058,33 @@
 "title": "Stage H/F - Chargé de Marketing en Gestion Privée – Janvier 2027",
 "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6334"
 },
+"ff649cbc4860ad4a": {
+"category": "Transaction Services",
+"company": "PwC",
+"cycle": "Off-cycle",
+"details": {
+"documents": [
+"CV",
+"Relevés de notes"
+]
+},
+"details_tried": true,
+"first_seen": "2026-12-01T12:41:12+00:00",
+"hq": "London",
+"id": "ff649cbc4860ad4a",
+"key": "/job/Singapore/Finance---Procure-to-Pay-Off-Cycle-Internship--Jul---Dec-27-_777403WD",
+"level": "B",
+"location": "Singapore",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Corée / Asie",
+"seed": false,
+"skey": "PwC#workday#pwc.wd3/Global_Campus_Careers",
+"source": "workday",
+"tier": "2",
+"title": "Finance - Procure-to-Pay Off-Cycle Internship (Jul - Dec 27)",
+"url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Finance---Procure-to-Pay-Off-Cycle-Internship--Jul---Dec-27-_777403WD"
+},
 "ff656dd9bfc040ab": {
 "category": "Banque BB",
 "company": "Goldman Sachs",
@@ -72810,12 +74243,12 @@
 }
 },
 "l3vlup": {
-"at": "2026-12-01T04:58:45+00:00",
+"at": "2026-12-01T12:41:12+00:00",
 "rows": []
 },
-"last_deep": "2026-12-01T04:58:45+00:00",
-"last_digest": "2026-11-30",
-"last_full": "2026-12-01T04:58:45+00:00",
+"last_deep": "2026-12-01T12:41:12+00:00",
+"last_digest": "2026-12-01",
+"last_full": "2026-12-01T12:41:12+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
 "ats": [
@@ -73208,7 +74641,7 @@
 "https://hgcapital.com/join-us": {
 "ats": [],
 "error": "HTTPError: HTTP Error 404: Not Found",
-"fails": 47,
+"fails": 48,
 "highlights": [],
 "history": [],
 "lines": [
@@ -73235,6 +74668,18 @@
 "Explore our Early Career programs, job simulations, events and application process."
 ],
 "history": [
+{
+"added": [
+"🔗 Nouveau lien : South Africa Learnership Graduate Program - Market, South Africa - Johannesburg, 2026",
+"🔗 Nouveau lien : Services Program Analyst- Dubai (UAE Nationals ONLY)",
+"🔗 Nouveau lien : Services Program Analyst, Dubai, 2027"
+],
+"at": "2026-12-01T12:41:12+00:00",
+"removed": [
+"U.S. Consumer Cards Summer Leadership Associate, New York, NY - USA 2027",
+"U.S. Consumer Cards Summer Leadership Associate, Wilmington, DE - USA 2027"
+]
+},
 {
 "added": [
 "🔗 Nouveau lien : Technology - Application Development, Summer Analyst, Bahrain 2027"
@@ -73298,22 +74743,11 @@
 ],
 "at": "2026-11-26T02:52:03+00:00",
 "removed": []
-},
-{
-"added": [
-"Technology, Application Development, Full Time Analyst, Mississauga, Canada, 2027",
-"🔗 Nouveau lien : Technology, Application Development, Summer Analyst, Mississauga, Canada, 2027",
-"🔗 Nouveau lien : Technology, Application Development, Full Time Analyst, Mississauga, Canada, 2027"
-],
-"at": "2026-11-25T20:14:14+00:00",
-"removed": []
 }
 ],
-"last_change": "2026-11-30T14:35:16+00:00",
+"last_change": "2026-12-01T12:41:12+00:00",
 "lines": [
 "Technology, Application Development, Full Time Analyst, Mississauga, Canada, 2027",
-"U.S. Consumer Cards Summer Leadership Associate, New York, NY - USA 2027",
-"U.S. Consumer Cards Summer Leadership Associate, Wilmington, DE - USA 2027",
 "Explore our Early Career programs, job simulations, events and application process."
 ],
 "links": {
@@ -73325,14 +74759,15 @@
 "https://jobs.citi.com/early-career-programs-internships": "Internships",
 "https://jobs.citi.com/early-career-programs-pre-internships": "Pre-Internships",
 "https://jobs.citi.com/early-careers": "Learn About Early Careers",
+"https://jobs.citi.com/job/dubai/services-program-analyst-dubai-2027/287/104025764960": "Services Program Analyst, Dubai, 2027",
+"https://jobs.citi.com/job/dubai/services-program-analyst-dubai-uae-nationals-only/287/104025765024": "Services Program Analyst- Dubai (UAE Nationals ONLY)",
 "https://jobs.citi.com/job/dublin/services-summer-analyst-ireland-dublin-2027/287/102161057280": "Services - Summer Analyst, Ireland - Dublin, 2027",
+"https://jobs.citi.com/job/johannesburg/south-africa-learnership-graduate-program-market-south-africa-johannesburg-2026/287/100661738576": "South Africa Learnership Graduate Program - Market, South Africa - Johannesburg, 2026",
 "https://jobs.citi.com/job/mississauga/technology-application-development-full-time-analyst-mississauga-canada-2027/287/102340905408": "Technology, Application Development, Full Time Analyst, Mississauga, Canada, 2027",
 "https://jobs.citi.com/job/mississauga/technology-application-development-summer-analyst-mississauga-canada-2027/287/102340905504": "Technology, Application Development, Summer Analyst, Mississauga, Canada, 2027",
 "https://jobs.citi.com/job/mississauga/technology-production-support-summer-analyst-mississauga-canada-2027/287/102340919088": "Technology, Production Support, Summer Analyst, Mississauga, Canada, 2027",
-"https://jobs.citi.com/job/new-york/u-s-consumer-cards-summer-leadership-associate-new-york-ny-usa-2027/287/103579439040": "U.S. Consumer Cards Summer Leadership Associate, New York, NY - USA 2027",
 "https://jobs.citi.com/job/seef/technology-application-development-summer-analyst-bahrain-2027/287/103067104592": "Technology - Application Development, Summer Analyst, Bahrain 2027",
-"https://jobs.citi.com/job/warsaw/technology-application-development-summer-analyst-warsaw-2027/287/103737493264": "Technology - Application Development, Summer Analyst, Warsaw 2027",
-"https://jobs.citi.com/job/wilmington/u-s-consumer-cards-summer-leadership-associate-wilmington-de-usa-2027/287/103579438592": "U.S. Consumer Cards Summer Leadership Associate, Wilmington, DE - USA 2027"
+"https://jobs.citi.com/job/warsaw/technology-application-development-summer-analyst-warsaw-2027/287/103737493264": "Technology - Application Development, Summer Analyst, Warsaw 2027"
 },
 "since": "2026-10-09T14:00:25+00:00",
 "status": ""
@@ -73359,7 +74794,7 @@
 "https://pwpartners.com/careers/intern-graduate-recruitment/": {
 "ats": [],
 "error": "HTTPError: HTTP Error 403: Forbidden",
-"fails": 89,
+"fails": 90,
 "highlights": [
 "We screen each application and provide a highly communicative and detailed process that ensures we hire the most talented, diverse individuals. Here’s what to expect :",
 "Submit your Application: Apply via the PWP PORTAL .",
@@ -73495,13 +74930,6 @@
 "https://search.jobs.barclays/graduates": "Find out more",
 "https://search.jobs.barclays/internship-graduate-application ": "Find out more",
 "https://search.jobs.barclays/internships": "Find out more",
-"https://search.jobs.barclays/job/glasgow/2027-compliance-analyst-higher-apprenticeship-programme-glasgow/13015/100411086160": "2027 Compliance Analyst Higher Apprenticeship Programme Glasgow",
-"https://search.jobs.barclays/job/greater-manchester/2027-business-banking-apprenticeship-programme-manchester/13015/100411086496": "2027 Business Banking Apprenticeship Programme Manchester",
-"https://search.jobs.barclays/job/greater-manchester/2027-retail-business-and-customer-banking-summer-internship-programme-manchester/13015/100411085920": "2027 Retail, Business and Customer Banking Summer Internship Programme Manchester",
-"https://search.jobs.barclays/job/knutsford/2027-retail-business-and-customer-banking-summer-internship-programme-knutsford/13015/100411085744": "2027 Retail, Business and Customer Banking Summer Internship Programme Knutsford",
-"https://search.jobs.barclays/job/knutsford/2027-technology-developer-summer-internship-programme-knutsford/13015/100411086320": "2027 Technology Developer Summer Internship Programme Knutsford",
-"https://search.jobs.barclays/job/luxembourg/international-corporate-banking-relationship-manager-europe-avp/13015/104013323024": "International Corporate Banking Relationship Manager - Europe - AVP",
-"https://search.jobs.barclays/job/northampton/2027-retail-business-and-customer-banking-summer-internship-programme-northampton/13015/100411084960": "2027 Retail, Business and Customer Banking Summer Internship Programme Northampton",
 "https://yourresourcingsupport.com/Barclays-candidate-support/?utm_source=jobs.barclays.co.uk&utm_campaign=barclays-helpdesk&utm_medium=career_site&utm_content=display&ss=paid": "? Helpdesk Click here to connect with our resourcing helpdesk team"
 },
 "since": "2026-10-09T14:00:25+00:00",
@@ -73514,22 +74942,30 @@
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Private-Credit-Intern---April-2026---London_JR1002279-1",
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Milan/Buyout-Intern---December-2026I-Milan--M-F-_JR1002317",
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Montreal/Secondaries---Primaries-Intern---January-2026-I-Montreal_JR1002253",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---September-2026-I-NYC_JR1001891",
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---September-2027-I-NYC_JR1002354",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---Summer-2027-I-New-York_JR1001760",
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Affaires-Publiques-et-Gouvernementales-Stage---Mars-2027---Paris--H-F-_JR1002137",
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Fund-Finance-Infrastructure-Stage---Mars-2027-I-Paris--H-F-_JR1002108",
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Legal-Structuration-Stage---Juillet-2027-I-Paris--H-F-_JR1002170",
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Private-Equity-Co-investment-Stage---Juillet-2027---Paris--M-F-_JR1002339",
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Relations-Investisseurs-Europ-du-Sud-Moyen-orient---Janvier-2027-I-Paris--M-F-_JR1002159",
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Sustainability-Direct-Private-Equity-Stage---Mars-2027-I-Paris--M-F-_JR1002139",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/San-Francisco/Secondaries---Primaries-Intern---Summer-2027---SF_JR1001962",
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/San-Francisco/Secondaries---Primaries-Intern---Summer-2028---SF_JR1002268",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Tokyo/Investor-Relations-Intern---October-2025--I-Tokyo--M-F-_JR1001528",
 "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/login"
 ],
 "error": null,
 "fails": 0,
 "highlights": [],
 "history": [
+{
+"added": [
+"🔗 Nouveau lien : Secondaries & Primaries Intern – September 2026 I NYC",
+"🔗 Nouveau lien : Meet the Architects of Ardian: Alexandra Goltsova, Head of Corporate Development"
+],
+"at": "2026-12-01T12:41:12+00:00",
+"removed": []
+},
 {
 "added": [
 "🔗 Nouveau lien : Secondaries & Primaries Intern – Summer 2027 I NYC",
@@ -73596,17 +75032,9 @@
 ],
 "at": "2026-11-26T20:29:20+00:00",
 "removed": []
-},
-{
-"added": [
-"🔗 Nouveau lien : Real Estate Intern - Fall 2026 | NYC",
-"🔗 Nouveau lien : Meet the Architects of Ardian: Janine Paustian, Investment Manager"
-],
-"at": "2026-11-26T11:33:36+00:00",
-"removed": []
 }
 ],
-"last_change": "2026-12-01T04:58:45+00:00",
+"last_change": "2026-12-01T12:41:12+00:00",
 "lines": [
 "Follow Ardian Jobs & Internships",
 "Manage or create my candidate space",
@@ -73616,9 +75044,8 @@
 "links": {
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Private-Credit-Intern---April-2026---London_JR1002279-1": "Private Credit Intern - December 2026 | London",
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Montreal/Secondaries---Primaries-Intern---January-2026-I-Montreal_JR1002253": "Secondaries & Primaries Intern – January 2026 I Montreal",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---September-2026-I-NYC_JR1001891": "Secondaries & Primaries Intern – September 2026 I NYC",
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---September-2027-I-NYC_JR1002354": "Secondaries & Primaries Intern – September 2027 I NYC",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---Summer-2027-I-New-York_JR1001760": "Secondaries & Primaries Intern – Summer 2027 I NYC",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/San-Francisco/Secondaries---Primaries-Intern---Summer-2027---SF_JR1001962": "Secondaries & Primaries Intern - Summer 2027 | SF",
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/San-Francisco/Secondaries---Primaries-Intern---Summer-2028---SF_JR1002268": "Secondaries & Primaries Intern - Summer 2028 | SF",
 "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/login": "My Candidate Space",
 "https://www.ardian.com/expertise": "Discover",
@@ -73627,7 +75054,6 @@
 "https://www.ardian.com/news-insights": "Discover",
 "https://www.ardian.com/news-insights/all": "All news & insights",
 "https://www.ardian.com/news-insights/article/how-serve-business-efficiency-hr": "How to serve business efficiency in HR",
-"https://www.ardian.com/news-insights/article/meet-architects-ardian-elimane-ndoye-compliance-managing-director": "Meet the Architects of Ardian: Elimane Ndoye, Compliance Managing Director",
 "https://www.ardian.com/news-insights/article/our-practices-are-evolving-reflect-our-scale": "Our practices are evolving to reflect our scale",
 "https://www.ardian.com/news-insights/article/women-private-equity-accelerating-movement": "Women in private equity: accelerating the movement",
 "https://www.ardian.com/news-insights/articles": "ARTICLES",
@@ -73636,6 +75062,7 @@
 "https://www.ardian.com/news-insights/podcasts-all": "PODCASTS",
 "https://www.ardian.com/news-insights/publications": "PUBLICATIONS",
 "https://www.ardian.com/news-insights/video/meet-architects-ardian-ada-wen-managing-director-secondaries-primaries": "Meet the Architects of Ardian | Ada Wen, Managing Director, Secondaries & Primaries",
+"https://www.ardian.com/news-insights/video/meet-architects-ardian-alexandra-goltsova-head-corporate-development": "Meet the Architects of Ardian: Alexandra Goltsova, Head of Corporate Development",
 "https://www.ardian.com/news-insights/video/meet-architects-ardian-alexis-manet-managing-director-buyout": "Meet the Architects of Ardian | Alexis Manet, Managing Director, Buyout",
 "https://www.ardian.com/news-insights/video/meet-architects-ardian-audrey-detavernier-senior-managing-director-co": "Meet the Architects of Ardian | Audrey Detavernier, Senior Managing Director, Co-Investment",
 "https://www.ardian.com/news-insights/video/meet-architects-ardian-elisabetta-bozzoni-pantaleoni-director-expansion": "Meet the Architects of Ardian | Elisabetta Bozzoni Pantaleoni, Director, Expansion",
@@ -74530,7 +75957,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -74538,7 +75965,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -74546,7 +75973,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -74554,7 +75981,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -74562,7 +75989,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 23,
 "raw": 12
 },
@@ -74571,7 +75998,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-30T12:46:00+00:00"
@@ -74580,7 +76007,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 53,
 "raw": 49
 },
@@ -74588,7 +76015,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -74596,7 +76023,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -74604,7 +76031,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 19,
 "raw": 18
 },
@@ -74612,7 +76039,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -74621,7 +76048,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -74630,7 +76057,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 64,
 "raw": 51
 },
@@ -74638,31 +76065,31 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 75,
-"raw": 61
+"raw": 60
 },
 "Ares Management#workday#aresmgmt.wd1/External": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 251,
-"raw": 222
+"raw": 223
 },
 "BBVA CIB#workday#bbva.wd3/BBVA": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 730,
-"raw": 497
+"raw": 453
 },
 "BMO Capital Markets#workday#bmo.wd3/Campus": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 47,
 "raw": 33
 },
@@ -74670,7 +76097,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 36,
 "raw": 34
 },
@@ -74678,7 +76105,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 125,
 "raw": 34
 },
@@ -74686,15 +76113,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 2088,
-"raw": 2049
+"raw": 2044
 },
 "Barclays#workday#barclays.wd3/External_Career_Site_Barclays": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 784,
 "raw": 551
 },
@@ -74702,7 +76129,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 48,
 "raw": 46
 },
@@ -74710,7 +76137,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -74718,7 +76145,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 39,
 "raw": 37
 },
@@ -74726,15 +76153,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 203,
-"raw": 153
+"raw": 154
 },
 "Blue Owl#workday#blueowl.wd1/blueowl": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 55,
 "raw": 53
 },
@@ -74742,15 +76169,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 146,
-"raw": 128
+"raw": 129
 },
 "Bryan Garnier & Co#watch#https://stifelinstitutional.com/global-coverage/europe/": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -74758,15 +76185,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 47,
-"raw": 31
+"raw": 29
 },
 "CPP Investments#workday#cppib.wd10/cppinvestments": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 55,
 "raw": 31
 },
@@ -74774,7 +76201,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 46,
 "raw": 40
 },
@@ -74782,7 +76209,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -74790,7 +76217,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -74798,7 +76225,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 77,
 "raw": 59
 },
@@ -74807,7 +76234,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T20:14:44+00:00"
@@ -74816,7 +76243,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -74824,7 +76251,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -74832,15 +76259,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 2000,
-"raw": 1974
+"raw": 1998
 },
 "Clipperton#workable#clipperton": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 5,
 "raw": 4
 },
@@ -74848,7 +76275,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -74856,7 +76283,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -74864,7 +76291,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -74872,7 +76299,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -74880,15 +76307,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 741,
-"raw": 708
+"raw": 712
 },
 "Deloitte#watch#https://www.deloitte.com/fr/fr.html": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -74896,23 +76323,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 572,
-"raw": 554
+"raw": 551
 },
 "Deutsche Bank#workday#db.wd3/DBWebsite": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1201,
-"raw": 1153
+"raw": 1151
 },
 "Ducera Partners#greenhouse#ducerapartners|ducerapartnerscampus": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 11,
 "raw": 8
 },
@@ -74920,15 +76347,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 17,
-"raw": 14
+"raw": 13
 },
 "EY#watch#https://www.ey.com/fr_fr": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -74936,7 +76363,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -74944,7 +76371,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -74952,7 +76379,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 29,
 "raw": 19
 },
@@ -74960,7 +76387,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 126,
 "raw": 53
 },
@@ -74968,7 +76395,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 9,
 "raw": 1
 },
@@ -74976,7 +76403,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -74984,7 +76411,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -74992,7 +76419,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 150,
 "raw": 90
 },
@@ -75000,7 +76427,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75008,7 +76435,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 14,
 "raw": 11
 },
@@ -75016,15 +76443,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 232,
-"raw": 179
+"raw": 176
 },
 "Golub Capital#workday#golubcapital.wd501/Golub_Capital_Careers": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 34,
 "raw": 33
 },
@@ -75032,15 +76459,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 62,
-"raw": 54
+"raw": 55
 },
 "Guggenheim Partners#workday#guggenheim.wd1/Guggenheim_Careers_Campus|Guggenheim_Undergraduate_Programs|Guggenheim_Careers": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 46,
 "raw": 38
 },
@@ -75048,15 +76475,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 40,
-"raw": 33
+"raw": 34
 },
 "HPS Investment Partners#greenhouse#hpsinvestmentpartners": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -75065,7 +76492,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 6,
 "raw": 0,
 "zero_since": "2026-11-10T10:52:10+00:00"
@@ -75074,15 +76501,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 52,
-"raw": 44
+"raw": 45
 },
 "HarbourVest#workday#harbourvest.wd5/HVP": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 77,
 "raw": 74
 },
@@ -75090,31 +76517,31 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 19,
-"raw": 9
+"raw": 11
 },
 "Houlihan Lokey#workday#hl.wd1/Campus|Corporate": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 86,
-"raw": 73
+"raw": 71
 },
 "ICG#workday#icg.wd3/external_careers": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 22,
-"raw": 20
+"raw": 19
 },
 "IK Partners#recruitee#ikpartners": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -75122,31 +76549,31 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 777,
-"raw": 608
+"raw": 613
 },
 "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 5000,
-"raw": 5000
+"raw": 4999
 },
 "Jefferies#oleeo#jefferies": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 84,
-"raw": 51
+"raw": 55
 },
 "KKR#greenhouse#staged": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 19,
 "raw": 9
 },
@@ -75154,15 +76581,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 202,
-"raw": 201
+"raw": 196
 },
 "KPMG#watch#https://kpmg.com/xx/en.html": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75170,7 +76597,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 9,
 "raw": 3
 },
@@ -75178,7 +76605,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75186,15 +76613,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 627,
-"raw": 573
+"raw": 563
 },
 "Kroll#watch#https://www.kroll.com/en": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75202,7 +76629,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75210,7 +76637,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 3,
 "raw": 3
 },
@@ -75218,7 +76645,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -75226,7 +76653,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75234,7 +76661,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 54,
 "raw": 39
 },
@@ -75242,7 +76669,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 85,
 "raw": 49
 },
@@ -75250,7 +76677,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 137,
 "raw": 88
 },
@@ -75258,7 +76685,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 137,
 "raw": 88
 },
@@ -75266,7 +76693,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 43,
 "raw": 43
 },
@@ -75274,7 +76701,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -75282,31 +76709,31 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 71,
-"raw": 65
+"raw": 61
 },
 "MUFG#smartrecruiters#mufginvestorservices": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 116,
-"raw": 105
+"raw": 103
 },
 "MUFG#workday#mufgub.wd3/MUFG-Careers": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 707,
-"raw": 681
+"raw": 683
 },
 "Macquarie#watch#https://www.macquarie.com/fr/en.html": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -75314,7 +76741,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 12,
 "raw": 8
 },
@@ -75322,7 +76749,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75330,7 +76757,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75338,7 +76765,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 122,
 "raw": 114
 },
@@ -75346,7 +76773,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 37,
 "raw": 3
 },
@@ -75354,7 +76781,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 38,
 "raw": 27
 },
@@ -75362,7 +76789,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 138,
 "raw": 56
 },
@@ -75370,7 +76797,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75378,7 +76805,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -75386,7 +76813,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 94,
 "raw": 89
 },
@@ -75394,7 +76821,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 37,
 "raw": 22
 },
@@ -75402,7 +76829,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75410,7 +76837,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75418,7 +76845,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 61,
 "raw": 53
 },
@@ -75426,7 +76853,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75434,7 +76861,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 40,
 "raw": 35
 },
@@ -75442,7 +76869,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75450,7 +76877,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 10,
 "raw": 6
 },
@@ -75458,7 +76885,7 @@
 "error": "HTTPError: HTTP Error 403: Forbidden",
 "ever_ok": true,
 "fail_since": "2026-12-01T04:58:45+00:00",
-"fails": 1,
+"fails": 2,
 "last_ok": "2026-11-30T14:35:16+00:00",
 "max_raw": 0,
 "raw": 0
@@ -75467,7 +76894,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 56,
 "raw": 43
 },
@@ -75475,7 +76902,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 54,
 "raw": 51
 },
@@ -75483,7 +76910,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75491,7 +76918,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -75499,7 +76926,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 15,
 "raw": 4
 },
@@ -75507,7 +76934,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 8,
 "raw": 3
 },
@@ -75515,7 +76942,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -75523,7 +76950,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75531,23 +76958,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
-"max_raw": 55,
-"raw": 45
+"last_ok": "2026-12-01T12:41:12+00:00",
+"max_raw": 57,
+"raw": 57
 },
 "PwC#workday#pwc.wd3/Global_Campus_Careers": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1374,
-"raw": 1204
+"raw": 1220
 },
 "PwC#workday#pwc.wd3/US_Entry_Level_Careers": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 71,
 "raw": 13
 },
@@ -75555,7 +76982,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 3,
 "raw": 3
 },
@@ -75563,7 +76990,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75571,7 +76998,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 42,
 "raw": 39
 },
@@ -75579,15 +77006,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 872,
-"raw": 746
+"raw": 723
 },
 "Raine Group#lever#raine": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -75595,7 +77022,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 11,
 "raw": 6
 },
@@ -75603,7 +77030,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 33,
 "raw": 16
 },
@@ -75611,7 +77038,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 122,
 "raw": 109
 },
@@ -75619,7 +77046,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -75627,15 +77054,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1177,
-"raw": 865
+"raw": 866
 },
 "Scotiabank#rss#https://jobs.scotiabank.com/services/rss/job/?locale=en_US&keywords=intern": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -75643,7 +77070,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75651,7 +77078,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 19,
 "raw": 19
 },
@@ -75659,7 +77086,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75667,7 +77094,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -75675,7 +77102,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -75683,23 +77110,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 65,
-"raw": 61
+"raw": 63
 },
 "StepStone Group#smartrecruiters#stepstonegroup": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 126,
-"raw": 109
+"raw": 106
 },
 "Stifel#html#/jobs/\\d+/[^/\\\"']+/job": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 68,
 "raw": 10
 },
@@ -75707,15 +77134,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1901,
-"raw": 1443
+"raw": 1498
 },
 "TPG#greenhouse#tpgcareers": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 21,
 "raw": 11
 },
@@ -75723,7 +77150,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -75731,15 +77158,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 76,
-"raw": 72
+"raw": 69
 },
 "Triton Partners#workday#tritonpartners.wd3/External": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 6,
 "raw": 6
 },
@@ -75747,7 +77174,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -75755,7 +77182,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75763,7 +77190,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 12,
 "raw": 10
 },
@@ -75771,7 +77198,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 39,
 "raw": 29
 },
@@ -75779,15 +77206,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 441,
-"raw": 425
+"raw": 423
 },
 "Warburg Pincus#greenhouse#warburgpincusllc": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -75795,7 +77222,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -75803,15 +77230,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1728,
-"raw": 1128
+"raw": 1084
 },
 "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T04:58:45+00:00",
+"last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1662,
 "raw": 1657
 }
