@@ -237,9 +237,21 @@ def recruitee(src):
 
 
 def workable(src):
-    d = get_json(f"https://apply.workable.com/api/v1/widget/accounts/{src['source_id']}")
-    return [{"key": j["shortcode"], "title": j["title"], "location": ", ".join(x for x in [j.get("city"), j.get("country")] if x),
-             "url": j.get("url") or j.get("shortlink"), "posted": _date(j.get("published_on"))} for j in d["jobs"]]
+    """apply.workable.com v3 (the API its own careers pages use), paginated with nextPage tokens."""
+    slug, out, token = src["source_id"], [], None
+    for _ in range(20):
+        body = {"query": "", "location": [], "department": [], "worktype": [], "remote": []}
+        if token:
+            body["token"] = token
+        d = post_json(f"https://apply.workable.com/api/v3/accounts/{slug}/jobs", body)
+        for j in d.get("results", []):
+            loc = j.get("location") or {}
+            out.append({"key": j["shortcode"], "title": j["title"], "location": loc.get("display") or loc.get("city") or "",
+                        "url": f"https://apply.workable.com/{slug}/j/{j['shortcode']}/", "posted": _date(j.get("published"))})
+        token = d.get("nextPage")
+        if not token or not d.get("results"):
+            return out
+    return out
 
 
 def pinpoint(src):

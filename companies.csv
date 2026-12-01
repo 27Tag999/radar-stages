@@ -1,19 +1,16 @@
 name,category,tier,hq,cible,label,source,source_id,source_url,careers_url
 Qonto,Fintech & Assurance,1,Paris,,French Tech,ashby,qonto,,https://jobs.ashbyhq.com/qonto
 Pennylane,Fintech & Assurance,1,Paris,,French Tech,ashby,pennylane,,https://jobs.ashbyhq.com/pennylane
-Swile,Fintech & Assurance,1,Montpellier,,French Tech,lever,swile,,https://jobs.lever.co/swile
+Swile,Paiement,1,Montpellier,,French Tech,lever,swile,,https://jobs.lever.co/swile
 Spendesk,Fintech & Assurance,1,Paris,,French Tech,ashby,spendesk,,https://jobs.ashbyhq.com/spendesk
-Alma,Fintech & Assurance,1,Paris,,French Tech,ashby,alma,,https://jobs.ashbyhq.com/alma
+Alma,Paiement,1,Paris,,French Tech,ashby,alma,,https://jobs.ashbyhq.com/alma
 Ledger,Fintech & Assurance,1,Paris,,French Tech,ashby,ledger,,https://jobs.ashbyhq.com/ledger
-Mangopay,Fintech & Assurance,2,Paris,,French Tech,teamtailor,mangopay,,https://mangopay.teamtailor.com/jobs
-Payplug,Fintech & Assurance,2,Paris,,French Tech,teamtailor,payplug,,https://payplug.teamtailor.com/jobs
+Mangopay,Paiement,2,Paris,,French Tech,teamtailor,mangopay,,https://mangopay.teamtailor.com/jobs
+Payplug,Paiement,2,Paris,,French Tech,teamtailor,payplug,,https://payplug.teamtailor.com/jobs
 Indy,Fintech & Assurance,2,Lyon,,French Tech,teamtailor,indy,,https://indy.teamtailor.com/jobs
 Upflow,Fintech & Assurance,2,Paris,,French Tech,ashby,upflow,,https://jobs.ashbyhq.com/upflow
-Sunday,Fintech & Assurance,2,Paris,,French Tech,teamtailor,sunday,,https://sunday.teamtailor.com/jobs
+Sunday,Paiement,2,Paris,,French Tech,teamtailor,sunday,,https://sunday.teamtailor.com/jobs
 Wakam,Fintech & Assurance,2,Paris,,French Tech,teamtailor,wakam,,https://wakam.teamtailor.com/jobs
-Agicap,Fintech & Assurance,1,Lyon,,French Tech,manuel,,,https://agicap.com/fr/carrieres/
-Sumeria (Lydia),Fintech & Assurance,1,Paris,,French Tech,manuel,,,https://www.sumeria.eu/
-Younited,Fintech & Assurance,2,Paris,,French Tech,manuel,,,https://www.younited-credit.com/
 PayFit,SaaS B2B,1,Paris,,French Tech,teamtailor,payfit,,https://payfit.teamtailor.com/jobs
 Contentsquare,SaaS B2B,1,Paris,,French Tech,lever,contentsquare,,https://jobs.lever.co/contentsquare
 Mirakl,SaaS B2B,1,Paris,,French Tech,greenhouse,mirakl,,https://job-boards.greenhouse.io/mirakl
@@ -32,22 +29,17 @@ Matera,SaaS B2B,2,Paris,,French Tech,recruitee,matera,,https://matera.recruitee.
 Gorgias,SaaS B2B,2,San Francisco,,French Tech,ashby,gorgias,,https://jobs.ashbyhq.com/gorgias
 Sweep,SaaS B2B,2,Montpellier,,French Tech,teamtailor,sweep,,https://sweep.teamtailor.com/jobs
 Aircall,SaaS B2B,1,Paris,,French Tech,manuel,,,https://aircall.io/careers/
-Pigment,SaaS B2B,1,Paris,,French Tech,manuel,,,https://www.pigment.com/careers
-Brevo,SaaS B2B,1,Paris,,French Tech,manuel,,,https://www.brevo.com/careers/
 Lucca,SaaS B2B,2,Paris,,French Tech,manuel,,,https://www.lucca.fr/
 Dataiku,IA & Data,1,Paris,,French Tech,greenhouse,dataiku,,https://job-boards.greenhouse.io/dataiku
 Shift Technology,IA & Data,2,Paris,,French Tech,greenhouse,shifttechnology,,https://job-boards.greenhouse.io/shifttechnology
 Photoroom,IA & Data,1,Paris,,French Tech,ashby,photoroom,,https://jobs.ashbyhq.com/photoroom
 H Company,IA & Data,1,Paris,,French Tech,ashby,hcompany,,https://jobs.ashbyhq.com/hcompany
 Dust,IA & Data,1,Paris,,French Tech,ashby,dust,,https://jobs.ashbyhq.com/dust
-Mistral AI,IA & Data,1,Paris,,French Tech,manuel,,,https://mistral.ai/careers
-Hugging Face,IA & Data,1,Paris,,French Tech,manuel,,,https://apply.workable.com/huggingface/
 Doctolib,HealthTech,1,Paris,,French Tech,ashby,doctolib,,https://jobs.ashbyhq.com/doctolib
 Alan,HealthTech,1,Paris,,French Tech,ashby,alan,,https://jobs.ashbyhq.com/alan
 Owkin,HealthTech,2,Paris,,French Tech,ashby,owkin,,https://jobs.ashbyhq.com/owkin
 Nabla,HealthTech,2,Paris,,French Tech,ashby,nabla,,https://jobs.ashbyhq.com/nabla
 Hublo,HealthTech,2,Paris,,French Tech,teamtailor,hublo,,https://hublo.teamtailor.com/jobs
-Withings,HealthTech,2,Issy-les-Moulineaux,,French Tech,manuel,,,https://www.withings.com/
 Back Market,Marketplace & E-commerce,1,Paris,,French Tech,ashby,backmarket,,https://jobs.ashbyhq.com/backmarket
 Vestiaire Collective,Marketplace & E-commerce,1,Paris,,French Tech,lever,vestiairecollective,,https://jobs.lever.co/vestiairecollective
 Ankorstore,Marketplace & E-commerce,1,Paris,,French Tech,ashby,ankorstore,,https://jobs.ashbyhq.com/ankorstore
@@ -70,17 +62,16 @@ Believe,"Gaming, Média & Conso",1,Paris,,French Tech,smartrecruiters,believe,,h
 Ubisoft,"Gaming, Média & Conso",1,Paris,,French Tech,smartrecruiters,ubisoft2,,https://jobs.smartrecruiters.com/Ubisoft2
 Pasqal,Deeptech & Hardware,2,Paris,,French Tech,teamtailor,pasqal,,https://pasqal.teamtailor.com/jobs
 Alice & Bob,Deeptech & Hardware,2,Paris,,French Tech,lever,alice-bob,,https://jobs.lever.co/alice-bob
-Exotec,Deeptech & Hardware,1,Lille,,French Tech,manuel,,,https://www.exotec.com/
 Amazon,Marketplace & E-commerce,1,Seattle,1,Big Tech,amazon,,,https://www.amazon.jobs/fr/
 Salesforce,SaaS B2B,1,San Francisco,1,Big Tech,workday,salesforce.wd12/External_Career_Site,,https://careers.salesforce.com
 Adobe,SaaS B2B,1,San Jose,1,Big Tech,workday,adobe.wd5/external_experienced,,https://careers.adobe.com
 Workday,SaaS B2B,2,Pleasanton,1,Big Tech,workday,workday.wd5/Workday,,https://www.workday.com/en-us/company/careers/overview.html
-PayPal,Fintech & Assurance,2,San Jose,1,Big Tech,workday,paypal.wd1/jobs,,https://careers.pypl.com
+PayPal,Paiement,2,San Jose,1,Big Tech,workday,paypal.wd1/jobs,,https://careers.pypl.com
 Cisco,SaaS B2B,2,San Jose,1,Big Tech,workday,cisco.wd5/Cisco_Careers,,https://jobs.cisco.com
 NVIDIA,IA & Data,1,Santa Clara,1,Big Tech,workday,nvidia.wd5/NVIDIAExternalCareerSite,,https://www.nvidia.com/en-us/about-nvidia/careers/
 ServiceNow,SaaS B2B,1,Santa Clara,1,Big Tech,smartrecruiters,servicenow,,https://careers.servicenow.com
 Datadog,SaaS B2B,1,New York,1,Licorne internationale,greenhouse,datadog,,https://careers.datadoghq.com
-Stripe,Fintech & Assurance,1,San Francisco,1,Licorne internationale,greenhouse,stripe,,https://stripe.com/jobs
+Stripe,Paiement,1,San Francisco,1,Licorne internationale,greenhouse,stripe,,https://stripe.com/jobs
 Airbnb,Marketplace & E-commerce,1,San Francisco,1,Big Tech,greenhouse,airbnb,,https://careers.airbnb.com
 Databricks,IA & Data,1,San Francisco,1,Licorne internationale,greenhouse,databricks,,https://www.databricks.com/company/careers
 Snowflake,IA & Data,1,Bozeman,1,Big Tech,ashby,snowflake,,https://careers.snowflake.com
@@ -99,8 +90,8 @@ Twilio,SaaS B2B,2,San Francisco,1,Big Tech,greenhouse,twilio,,https://www.twilio
 Okta,SaaS B2B,2,San Francisco,1,Big Tech,greenhouse,okta,,https://www.okta.com/company/careers/
 Cloudflare,SaaS B2B,2,San Francisco,1,Big Tech,greenhouse,cloudflare,,https://www.cloudflare.com/careers/
 Intercom,SaaS B2B,2,Dublin,1,Licorne internationale,greenhouse,intercom,,https://www.intercom.com/careers
-Adyen,Fintech & Assurance,1,Amsterdam,1,Licorne internationale,greenhouse,adyen,,https://careers.adyen.com
-Mollie,Fintech & Assurance,2,Amsterdam,1,Licorne internationale,ashby,mollie,,https://www.mollie.com/careers
+Adyen,Paiement,1,Amsterdam,1,Licorne internationale,greenhouse,adyen,,https://careers.adyen.com
+Mollie,Paiement,2,Amsterdam,1,Licorne internationale,ashby,mollie,,https://www.mollie.com/careers
 Wise,Fintech & Assurance,2,London,1,Licorne internationale,smartrecruiters,wise,,https://wise.jobs
 Monzo,Fintech & Assurance,2,London,1,Licorne internationale,greenhouse,monzo,,https://monzo.com/careers
 N26,Fintech & Assurance,2,Berlin,1,Licorne internationale,greenhouse,n26,,https://n26.com/en/careers
@@ -111,10 +102,59 @@ Meta,"Gaming, Média & Conso",1,Menlo Park,1,Big Tech,manuel,,,https://www.metac
 Apple,Deeptech & Hardware,1,Cupertino,1,Big Tech,manuel,,,https://jobs.apple.com/fr-fr/search?location=france-FRAN
 LinkedIn,SaaS B2B,1,Sunnyvale,1,Big Tech,manuel,,,https://careers.linkedin.com
 TikTok,"Gaming, Média & Conso",1,Singapore,1,Big Tech,manuel,,,https://lifeattiktok.com/search?keyword=intern
-Spotify,"Gaming, Média & Conso",1,Stockholm,1,Big Tech,manuel,,,https://www.lifeatspotify.com/jobs
 Booking.com,Marketplace & E-commerce,1,Amsterdam,1,Big Tech,manuel,,,https://jobs.booking.com
 Uber,"Mobilité, Énergie & Climat",1,San Francisco,1,Big Tech,manuel,,,https://www.uber.com/fr/fr/careers/
 HubSpot,SaaS B2B,2,Cambridge,1,Big Tech,manuel,,,https://www.hubspot.com/careers
 Revolut,Fintech & Assurance,1,London,1,Licorne internationale,manuel,,,https://www.revolut.com/careers/
 Criteo,SaaS B2B,2,Paris,1,Big Tech,manuel,,,https://careers.criteo.com
 SAP,SaaS B2B,2,Walldorf,1,Big Tech,manuel,,,https://jobs.sap.com
+Mistral AI,IA & Data,1,Paris,,French Tech,manuel,,,https://mistral.ai/careers
+Hugging Face,IA & Data,1,Paris,,French Tech,workable,huggingface,,https://apply.workable.com/huggingface/
+Poolside,IA & Data,1,Paris,,French Tech,ashby,poolside,,https://jobs.ashbyhq.com/poolside
+Giskard,IA & Data,2,Paris,,French Tech,workable,giskard,,https://apply.workable.com/giskard/
+Doctrine,IA & Data,1,Paris,,French Tech,lever,doctrine,,https://jobs.lever.co/doctrine
+Pigment,SaaS B2B,1,Paris,,French Tech,lever,pigment,,https://jobs.lever.co/pigment
+Agicap,Fintech & Assurance,1,Lyon,,French Tech,lever,agicap,,https://jobs.lever.co/agicap
+Brevo,SaaS B2B,1,Paris,,French Tech,lever,brevo,,https://jobs.lever.co/brevo
+Didomi,SaaS B2B,2,Paris,,French Tech,lever,didomi,,https://jobs.lever.co/didomi
+Exotec,Deeptech & Hardware,1,Lille,,French Tech,workable,exotec,,https://apply.workable.com/exotec/
+Withings,HealthTech,2,Issy-les-Moulineaux,,French Tech,workable,withings,,https://apply.workable.com/withings/
+Sumeria (Lydia),Paiement,1,Paris,,French Tech,teamtailor,lydiasolutions,,https://lydiasolutions.teamtailor.com/jobs
+Swan,Paiement,1,Paris,,French Tech,teamtailor,swanio,,https://swanio.teamtailor.com/jobs
+Bridge,Paiement,2,Paris,,French Tech,teamtailor,bridge,,https://bridge.teamtailor.com/jobs
+Powens,Paiement,2,Paris,,French Tech,teamtailor,powens,,https://powens.teamtailor.com/jobs
+Younited,Fintech & Assurance,2,Paris,,French Tech,lever,younited,,https://jobs.lever.co/younited
+Shine,Fintech & Assurance,2,Paris,,French Tech,teamtailor,shine,,https://shine.teamtailor.com/jobs
+Lyra,Paiement,2,Toulouse,,French Tech,manuel,,,https://www.lyra.com/
+Lemonway,Paiement,2,Paris,,French Tech,manuel,,,https://www.lemonway.com/
+Treezor,Paiement,2,Paris,,French Tech,manuel,,,https://www.treezor.com/
+HiPay,Paiement,2,Paris,,French Tech,manuel,,,https://hipay.com/
+Worldline,Paiement,1,Paris,1,Big Tech,manuel,,,https://jobs.worldline.com/
+Checkout.com,Paiement,1,London,1,Licorne internationale,manuel,,,https://www.checkout.com/careers
+SumUp,Paiement,1,London,1,Licorne internationale,greenhouse,sumup,,https://www.sumup.com/careers/
+GoCardless,Paiement,2,London,1,Licorne internationale,greenhouse,gocardless,,https://gocardless.com/about/careers/
+Satispay,Paiement,2,Milan,1,Licorne internationale,ashby,satispay,,https://www.satispay.com/en-it/work-at-satispay/
+Airwallex,Paiement,2,Melbourne,1,Licorne internationale,ashby,airwallex,,https://www.airwallex.com/careers
+TrueLayer,Paiement,2,London,1,Licorne internationale,ashby,truelayer,,https://truelayer.com/careers/
+Ebury,Paiement,2,London,1,Licorne internationale,greenhouse,ebury,,https://careers.ebury.com/
+Pleo,Fintech & Assurance,2,Copenhagen,1,Licorne internationale,ashby,pleo,,https://www.pleo.io/careers
+Bitpanda,Fintech & Assurance,2,Vienna,1,Licorne internationale,greenhouse,bitpanda,,https://www.bitpanda.com/careers
+ElevenLabs,IA & Data,1,London,1,Licorne IA,ashby,elevenlabs,,https://elevenlabs.io/careers
+Synthesia,IA & Data,1,London,1,Licorne IA,ashby,synthesia,,https://www.synthesia.io/careers
+Lovable,IA & Data,1,Stockholm,1,Licorne IA,ashby,lovable,,https://lovable.dev/careers
+Legora,IA & Data,1,Stockholm,1,Licorne IA,ashby,legora,,https://legora.com/careers
+DeepL,IA & Data,1,Cologne,1,Licorne IA,ashby,deepl,,https://jobs.deepl.com
+n8n,IA & Data,1,Berlin,1,Licorne IA,ashby,n8n,,https://n8n.io/careers/
+Helsing,IA & Data,1,Munich,1,Licorne IA,greenhouse,helsing,,https://helsing.ai/careers
+Wayve,IA & Data,2,London,1,Licorne IA,ashby,wayve,,https://wayve.ai/careers/
+Black Forest Labs,IA & Data,2,Freiburg,1,Licorne IA,ashby,black-forest-labs,,https://bfl.ai/careers
+Aleph Alpha,IA & Data,2,Heidelberg,1,Licorne IA,ashby,alephalpha,,https://aleph-alpha.com/careers/
+Cohere,IA & Data,1,Toronto,1,Licorne IA,ashby,cohere,,https://cohere.com/careers
+Perplexity,IA & Data,1,San Francisco,1,Licorne IA,ashby,perplexity,,https://www.perplexity.ai/hub/careers
+Harvey,IA & Data,1,San Francisco,1,Licorne IA,ashby,harvey,,https://www.harvey.ai/careers
+Glean,IA & Data,1,Palo Alto,1,Licorne IA,greenhouse,gleanwork,,https://www.glean.com/careers
+Scale AI,IA & Data,1,San Francisco,1,Licorne IA,greenhouse,scaleai,,https://scale.com/careers
+Attio,SaaS B2B,2,London,1,Licorne internationale,ashby,attio,,https://attio.com/careers
+Gong,SaaS B2B,2,San Francisco,1,Licorne internationale,greenhouse,gongio,,https://www.gong.io/careers/
+Contentful,SaaS B2B,2,Berlin,1,Licorne internationale,greenhouse,contentful,,https://www.contentful.com/careers/
+Spotify,"Gaming, Média & Conso",1,Stockholm,1,Big Tech,lever,spotify,,https://www.lifeatspotify.com/jobs

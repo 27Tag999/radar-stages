@@ -1,6 +1,6 @@
 # 📡 Radar Stages Tech
 
-Surveille toutes les 15 minutes les sites carrières d'environ 110 start-ups / scale-ups de la French Tech et de Big Tech (Amazon, Salesforce, Datadog, Stripe, OpenAI…). Pour chaque nouveau **stage business** en Europe (sales, bizdev, bizops/stratégie, product/projet, marketing/growth, finance, ops, data analyst), tu reçois une notification Telegram.
+Surveille toutes les 15 minutes les sites carrières d'environ 160 boîtes : start-ups / scale-ups de la French Tech, licornes IA (Mistral, Poolside, ElevenLabs, DeepL, Perplexity…), paiement (Lyra, SumUp, Adyen, Stripe…) et Big Tech (Amazon, Salesforce, Datadog, Spotify…). Pour chaque nouveau **stage business** en Europe (sales, bizdev, bizops/stratégie, product/projet, marketing/growth, finance, ops, data analyst), tu reçois une notification Telegram.
 
 Fork de [radar-stages](https://github.com/27Tag999/radar-stages), réorienté de la finance vers la tech pour une césure EDHEC (P1 en start-up, P2 en Big Tech).
 
