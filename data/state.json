@@ -1,5 +1,5 @@
 {
-"details_v": 3,
+"details_v": 4,
 "initialized": true,
 "jobs": {
 "0011911d8a2d25bc": {
@@ -374,6 +374,7 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-01",
 "start_flexible": true,
 "start_window": [
@@ -839,6 +840,7 @@
 "CV"
 ],
 "duration": "24 sem.",
+"remote": "Hybride (rythme non précisé)",
 "start": "2026-12",
 "team": "Strategy & BizOps"
 },
@@ -870,6 +872,7 @@
 "Lettre de motivation"
 ],
 "duration": "6 mois",
+"remote": "Sur site",
 "start": "2027-03",
 "team": "People & RH"
 },
@@ -900,6 +903,7 @@
 2027,
 2028
 ],
+"remote": "Hybride (rythme non précisé)",
 "team": "Marketing & Growth"
 },
 "details_tried": true,
@@ -1296,6 +1300,7 @@
 "cycle": "Stage",
 "details": {
 "duration": "4 sem.",
+"remote": "Full remote",
 "team": "Product & Projet"
 },
 "details_tried": true,
@@ -1412,6 +1417,7 @@
 "details": {
 "duration": "6 mois",
 "no_sponsorship": true,
+"remote": "Hybride (rythme non précisé)",
 "team": "Marketing & Growth"
 },
 "details_tried": true,
@@ -1467,6 +1473,7 @@
 "cycle": "Stage",
 "details": {
 "duration": "3 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-03",
 "team": "Finance"
 },
@@ -1517,6 +1524,7 @@
 2028
 ],
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-07",
 "start_flexible": true,
 "start_window": [
@@ -1631,6 +1639,7 @@
 "details": {
 "country": "Allemagne",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "team": "Sales & BizDev"
 },
 "details_tried": true,
@@ -1796,6 +1805,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-03",
 "team": "Strategy & BizOps"
 },
@@ -2371,6 +2381,7 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-01",
 "start_flexible": true,
 "start_window": [
@@ -3151,6 +3162,7 @@
 "convention": true,
 "country": "France",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-01",
 "team": "Finance"
 },
@@ -3239,6 +3251,7 @@
 "company": "NVIDIA",
 "cycle": "Stage",
 "details": {
+"remote": "Hybride (rythme non précisé)",
 "team": "Marketing & Growth"
 },
 "details_tried": true,
@@ -3264,6 +3277,7 @@
 "company": "Matera",
 "cycle": "Stage",
 "details": {
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-02",
 "team": "Sales & BizDev"
 },
@@ -3748,6 +3762,7 @@
 "details": {
 "country": "Allemagne",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "team": "Sales & BizDev"
 },
 "details_tried": true,
@@ -3795,6 +3810,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-03",
 "team": "Sales & BizDev"
 },
@@ -4034,6 +4050,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-01",
 "team": "Data & Analytics"
 },
@@ -4138,6 +4155,7 @@
 2027,
 2028
 ],
+"remote": "Hybride : 3 jours au bureau / semaine",
 "start": "2027-05",
 "team": "Marketing & Growth"
 },
@@ -4271,7 +4289,7 @@
 "source": "workday",
 "text_saved": true,
 "tier": "1",
-"title": "2027 Intern – Experience Design",
+"title": "2027 Intern – Product Design",
 "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804"
 },
 "325b82d9ae07bab6": {
@@ -4301,6 +4319,7 @@
 "cycle": "Stage",
 "details": {
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-03",
 "team": "Sales & BizDev"
 },
@@ -4433,6 +4452,7 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-01",
 "start_flexible": true,
 "start_window": [
@@ -4596,6 +4616,7 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-01",
 "start_flexible": true,
 "start_window": [
@@ -4655,6 +4676,7 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-01",
 "start_flexible": true,
 "start_window": [
@@ -4694,6 +4716,7 @@
 "Relevés de notes"
 ],
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-05",
 "team": "Strategy & BizOps"
 },
@@ -5531,6 +5554,7 @@
 2028
 ],
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-07",
 "start_flexible": true,
 "start_window": [
@@ -5695,6 +5719,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-03",
 "team": "Customer & Ops"
 },
@@ -5750,6 +5775,7 @@
 "Lettre de motivation"
 ],
 "duration": "6 mois",
+"remote": "Sur site",
 "start": "2027-03",
 "team": "Product & Projet"
 },
@@ -5933,6 +5959,7 @@
 2028
 ],
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-07",
 "start_flexible": true,
 "start_window": [
@@ -6099,6 +6126,7 @@
 "languages": [
 "italien"
 ],
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-01",
 "team": "Finance",
 "tests": [
@@ -6192,6 +6220,7 @@
 "CV"
 ],
 "no_sponsorship": true,
+"remote": "Hybride : 3 jours au bureau / semaine",
 "start": "2027-06",
 "team": "Marketing & Growth"
 },
@@ -6281,6 +6310,7 @@
 "grad_years": [
 2029
 ],
+"remote": "Hybride : 3 jours au bureau / semaine",
 "start": "2027-06",
 "study": [
 "année pénultième"
@@ -6443,6 +6473,7 @@
 "grad_years": [
 2029
 ],
+"remote": "2 jours de télétravail / semaine",
 "start": "2027-07",
 "study": [
 "année pénultième"
@@ -7162,6 +7193,7 @@
 "cycle": "Stage",
 "details": {
 "duration": "6 mois",
+"remote": "Sur site",
 "start": "2027-01",
 "team": "Sales & BizDev"
 },
@@ -7277,6 +7309,7 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-01",
 "start_flexible": true,
 "start_window": [
@@ -7357,6 +7390,7 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-01",
 "start_flexible": true,
 "start_window": [
@@ -8068,6 +8102,7 @@
 "country": "Espagne",
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"remote": "Sur site",
 "start_flexible": true,
 "start_window": [
 "2027-01",
@@ -8108,6 +8143,7 @@
 "languages": [
 "allemand"
 ],
+"remote": "Hybride (rythme non précisé)",
 "team": "Strategy & BizOps"
 },
 "details_tried": true,
@@ -8272,6 +8308,7 @@
 "cycle": "Stage",
 "details": {
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-01",
 "study": [
 "césure / gap year"
@@ -8473,6 +8510,7 @@
 "details": {
 "convention": true,
 "duration": "6 mois",
+"pay": "1000€ brut / mois",
 "start": "2027-01",
 "team": "Finance"
 },
@@ -8768,6 +8806,7 @@
 "details": {
 "country": "Royaume-Uni",
 "duration": "13 mois",
+"remote": "2 jours de télétravail / semaine",
 "start": "2027-07",
 "study": [
 "année pénultième"
@@ -8893,6 +8932,7 @@
 "cycle": "Stage",
 "details": {
 "duration": "3 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-01",
 "team": "Marketing & Growth"
 },
@@ -9014,6 +9054,7 @@
 "CV"
 ],
 "duration": "24 sem.",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-03",
 "team": "Strategy & BizOps"
 },
@@ -9066,6 +9107,7 @@
 "CV"
 ],
 "duration": "12 mois",
+"remote": "Hybride : 4 jours au bureau / semaine",
 "start": "2027-09",
 "study": [
 "dernière année"
@@ -9099,6 +9141,7 @@
 2027,
 2028
 ],
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-11"
 },
 "details_tried": true,
@@ -9382,6 +9425,7 @@
 "company": "Adobe",
 "cycle": "Stage",
 "details": {
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-06",
 "team": "Strategy & BizOps"
 },
@@ -9523,6 +9567,7 @@
 2027,
 2028
 ],
+"remote": "Hybride : 3 jours au bureau / semaine",
 "start": "2027-05",
 "team": "Marketing & Growth"
 },
@@ -9605,6 +9650,7 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-01",
 "start_flexible": true,
 "start_window": [
@@ -9663,6 +9709,7 @@
 2027,
 2028
 ],
+"remote": "Sur site",
 "start": "2027-06",
 "team": "Customer & Ops"
 },
@@ -9861,6 +9908,7 @@
 "documents": [
 "CV"
 ],
+"remote": "Sur site",
 "team": "Customer & Ops",
 "work_auth_mentioned": true
 },
@@ -9893,6 +9941,7 @@
 "grad_years": [
 2027
 ],
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-06",
 "team": "Marketing & Growth"
 },
@@ -9987,6 +10036,8 @@
 "CV"
 ],
 "duration": "6 mois",
+"pay": "€1,200 – €1,400 per month",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-01",
 "team": "Data & Analytics"
 },
@@ -10139,6 +10190,7 @@
 "company": "NVIDIA",
 "cycle": "Stage",
 "details": {
+"remote": "Hybride (rythme non précisé)",
 "team": "Sales & BizDev"
 },
 "details_tried": true,
@@ -10538,6 +10590,7 @@
 "company": "Doctolib",
 "cycle": "Stage",
 "details": {
+"remote": "Hybride (rythme non précisé)",
 "start_asap": true,
 "team": "Sales & BizDev",
 "tests": [
@@ -10727,6 +10780,7 @@
 "company": "NVIDIA",
 "cycle": "Stage",
 "details": {
+"remote": "Hybride (rythme non précisé)",
 "team": "Marketing & Growth"
 },
 "details_tried": true,
@@ -10746,6 +10800,26 @@
 "tier": "1",
 "title": "Math Device Extension Libraries Intern - 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Math-Device-Extension-Libraries-Intern---2027_JR2028206"
+},
+"82da9ef8e84ed5da": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Summer",
+"first_seen": "2026-12-01T22:31:01+00:00",
+"hq": "Santa Clara",
+"id": "82da9ef8e84ed5da",
+"key": "/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214",
+"level": "B",
+"location": "Canada, Toronto",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Asie / Autre",
+"seed": false,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Deep Learning Applied Research Intern – Summer 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214"
 },
 "82f0eb9261700c4b": {
 "category": "IA & Data",
@@ -10774,6 +10848,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2026-01",
 "start_window": [
 "2026-01",
@@ -10932,6 +11007,7 @@
 2028
 ],
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-01",
 "start_flexible": true,
 "start_window": [
@@ -11307,6 +11383,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-03",
 "team": "Sales & BizDev"
 },
@@ -11502,6 +11579,7 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-01",
 "start_flexible": true,
 "start_window": [
@@ -11636,6 +11714,7 @@
 "details": {
 "country": "Allemagne",
 "duration": "12 mois",
+"remote": "Hybride (rythme non précisé)",
 "team": "Finance"
 },
 "details_tried": true,
@@ -11715,6 +11794,7 @@
 "company": "Voodoo",
 "cycle": "Stage",
 "details": {
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-01",
 "study": [
 "dernière année"
@@ -11748,6 +11828,7 @@
 "Lettre de motivation"
 ],
 "duration": "6 mois",
+"remote": "Sur site",
 "start": "2027-03",
 "team": "Product & Projet",
 "tests": [
@@ -11866,6 +11947,7 @@
 "company": "Skello",
 "cycle": "Stage",
 "details": {
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-05",
 "team": "Finance"
 },
@@ -11981,6 +12063,8 @@
 "languages": [
 "italien"
 ],
+"pay": "€1,000 per month",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-01",
 "start_asap": true,
 "team": "Marketing & Growth",
@@ -12176,6 +12260,7 @@
 2027,
 2028
 ],
+"remote": "Hybride (rythme non précisé)",
 "team": "Marketing & Growth"
 },
 "details_tried": true,
@@ -12233,6 +12318,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-01",
 "team": "Marketing & Growth"
 },
@@ -12474,6 +12560,7 @@
 "CV"
 ],
 "duration": "6 mois",
+"pay": "€1,200 – €1,400 per month",
 "start": "2027-01",
 "team": "Strategy & BizOps"
 },
@@ -12664,6 +12751,7 @@
 2028
 ],
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-07",
 "start_flexible": true,
 "start_window": [
@@ -12805,6 +12893,7 @@
 2028
 ],
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-07",
 "start_flexible": true,
 "start_window": [
@@ -13242,6 +13331,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-01",
 "study": [
 "dernière année",
@@ -13440,6 +13530,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-02",
 "team": "Finance"
 },
@@ -13635,6 +13726,7 @@
 "CV"
 ],
 "duration": "6 mois",
+"remote": "Sur site",
 "study": [
 "année pénultième",
 "dernière année"
@@ -13946,6 +14038,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-01",
 "team": "Marketing & Growth",
 "tests": [
@@ -14035,6 +14128,7 @@
 "cycle": "Stage",
 "details": {
 "duration": "10–12 sem.",
+"remote": "Hybride (rythme non précisé)",
 "team": "Marketing & Growth"
 },
 "details_tried": true,
@@ -14147,6 +14241,8 @@
 "grad_years": [
 2027
 ],
+"pay": "€ 2833 per month",
+"remote": "2 jours de télétravail / semaine",
 "start": "2027-05",
 "team": "Strategy & BizOps",
 "tests": [
@@ -14390,6 +14486,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-01",
 "team": "Marketing & Growth"
 },
@@ -14548,6 +14645,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-02",
 "team": "Marketing & Growth"
 },
@@ -14576,6 +14674,7 @@
 "documents": [
 "Relevés de notes"
 ],
+"remote": "Hybride (rythme non précisé)",
 "team": "Marketing & Growth",
 "work_auth_mentioned": true
 },
@@ -14926,6 +15025,7 @@
 "CV"
 ],
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-01",
 "study": [
 "césure / gap year"
@@ -15011,6 +15111,7 @@
 "company": "Brevo",
 "cycle": "Stage",
 "details": {
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-05",
 "team": "Sales & BizDev"
 },
@@ -15068,6 +15169,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-01",
 "team": "Marketing & Growth"
 },
@@ -15288,6 +15390,7 @@
 "norvégien",
 "néerlandais"
 ],
+"remote": "Hybride (rythme non précisé)",
 "team": "Sales & BizDev"
 },
 "details_tried": true,
@@ -15599,6 +15702,7 @@
 "cycle": "Stage",
 "details": {
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "team": "Customer & Ops"
 },
 "details_tried": true,
@@ -15876,6 +15980,7 @@
 "grad_years": [
 2029
 ],
+"remote": "2 jours de télétravail / semaine",
 "start": "2027-07",
 "study": [
 "année pénultième"
@@ -16622,6 +16727,7 @@
 "languages": [
 "italien"
 ],
+"remote": "Hybride (rythme non précisé)",
 "study": [
 "dernière année"
 ],
@@ -16671,6 +16777,7 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-01",
 "start_flexible": true,
 "start_window": [
@@ -16807,6 +16914,7 @@
 "company": "NVIDIA",
 "cycle": "Stage",
 "details": {
+"remote": "Hybride (rythme non précisé)",
 "team": "Marketing & Growth"
 },
 "details_tried": true,
@@ -16892,6 +17000,7 @@
 "CV"
 ],
 "duration": "24 sem.",
+"remote": "Hybride (rythme non précisé)",
 "team": "Strategy & BizOps"
 },
 "details_tried": true,
@@ -16939,6 +17048,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-01",
 "team": "Sales & BizDev"
 },
@@ -16965,6 +17075,7 @@
 "cycle": "Stage",
 "details": {
 "duration": "6 mois",
+"remote": "Sur site",
 "start": "2027-01",
 "team": "Marketing & Growth"
 },
@@ -16993,6 +17104,7 @@
 "convention": true,
 "country": "France",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-01",
 "team": "Marketing & Growth"
 },
@@ -17224,6 +17336,7 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-01",
 "start_flexible": true,
 "start_window": [
@@ -17478,6 +17591,7 @@
 "languages": [
 "suédois"
 ],
+"remote": "2 jours de télétravail / semaine",
 "start": "2027-05",
 "study": [
 "dernière année"
@@ -17595,6 +17709,7 @@
 2028
 ],
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-07",
 "start_flexible": true,
 "start_window": [
@@ -17693,6 +17808,8 @@
 "languages": [
 "italien"
 ],
+"pay": "€1,000 gross per month",
+"remote": "Hybride : 3 jours au bureau / semaine",
 "start": "2027-01",
 "start_asap": true,
 "team": "Marketing & Growth",
@@ -17762,6 +17879,7 @@
 2028
 ],
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-07",
 "start_flexible": true,
 "start_window": [
@@ -17800,6 +17918,7 @@
 2028
 ],
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-07",
 "start_flexible": true,
 "start_window": [
@@ -17837,6 +17956,7 @@
 "CV"
 ],
 "duration": "24 sem.",
+"remote": "Hybride (rythme non précisé)",
 "start": "2026-12",
 "team": "Strategy & BizOps"
 },
@@ -17947,6 +18067,7 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-01",
 "start_flexible": true,
 "start_window": [
@@ -17982,6 +18103,7 @@
 "cycle": "Stage",
 "details": {
 "duration": "6 mois",
+"remote": "Sur site",
 "study": [
 "année pénultième",
 "dernière année"
@@ -18149,6 +18271,7 @@
 "details": {
 "country": "Royaume-Uni",
 "duration": "13 mois",
+"remote": "2 jours de télétravail / semaine",
 "start": "2027-07",
 "study": [
 "année pénultième"
@@ -18276,6 +18399,7 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-01",
 "start_flexible": true,
 "start_window": [
@@ -18457,6 +18581,7 @@
 "country": "Allemagne",
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"remote": "Sur site",
 "start_flexible": true,
 "start_window": [
 "2027-01",
@@ -18574,6 +18699,7 @@
 "Lettre de motivation"
 ],
 "duration": "6 mois",
+"remote": "Sur site",
 "start": "2027-01",
 "team": "Marketing & Growth"
 },
@@ -18741,6 +18867,7 @@
 "CV"
 ],
 "duration": "6 mois",
+"remote": "Sur site",
 "study": [
 "année pénultième",
 "dernière année"
@@ -18771,6 +18898,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"remote": "Hybride (rythme non précisé)",
 "start": "2027-01",
 "team": "Marketing & Growth"
 },
@@ -18938,6 +19066,7 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"remote": "Sur site",
 "start": "2027-01",
 "start_flexible": true,
 "start_window": [
@@ -19426,6 +19555,7 @@
 2027,
 2028
 ],
+"remote": "Hybride (rythme non précisé)",
 "team": "People & RH"
 },
 "details_tried": true,
@@ -19883,6 +20013,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"remote": "Sur site",
 "start": "2027-02",
 "study": [
 "dernière année"
@@ -19990,15 +20121,16 @@
 "url": "https://www.amazon.jobs/en/jobs/10575484/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
 }
 },
-"last_deep": "2026-12-01T21:30:38+00:00",
-"last_full": "2026-12-01T22:15:39+00:00",
+"last_deep": "2026-12-01T22:31:01+00:00",
+"last_digest": "2026-12-01",
+"last_full": "2026-12-01T22:31:01+00:00",
 "schema": 1,
 "sources": {
 "Adobe#workday#adobe.wd5/external_experienced": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 269,
 "raw": 269
 },
@@ -20006,7 +20138,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 239,
 "raw": 239
 },
@@ -20014,7 +20146,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -20022,15 +20154,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 191,
-"raw": 191
+"raw": 190
 },
 "Airwallex#ashby#airwallex": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 513,
 "raw": 512
 },
@@ -20038,7 +20170,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 7,
 "raw": 7
 },
@@ -20046,7 +20178,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 143,
 "raw": 143
 },
@@ -20054,7 +20186,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 4,
 "raw": 4
 },
@@ -20062,7 +20194,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 27,
 "raw": 27
 },
@@ -20070,7 +20202,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 44,
 "raw": 44
 },
@@ -20078,7 +20210,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 30,
 "raw": 30
 },
@@ -20086,7 +20218,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 244,
 "raw": 244
 },
@@ -20094,7 +20226,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -20102,7 +20234,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 640,
 "raw": 638
 },
@@ -20110,7 +20242,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -20118,7 +20250,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 27,
 "raw": 27
 },
@@ -20126,7 +20258,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -20134,7 +20266,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 40,
 "raw": 40
 },
@@ -20142,7 +20274,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -20150,7 +20282,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 19,
 "raw": 19
 },
@@ -20158,7 +20290,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -20166,7 +20298,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -20174,7 +20306,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 3,
 "raw": 3
 },
@@ -20182,7 +20314,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 33,
 "raw": 33
 },
@@ -20190,7 +20322,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 256,
 "raw": 256
 },
@@ -20198,7 +20330,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -20206,24 +20338,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
-"max_raw": 1348,
-"raw": 1348,
-"suspect": 2
+"last_ok": "2026-12-01T22:31:01+00:00",
+"max_raw": 1355,
+"raw": 1355
 },
 "Cloudflare#greenhouse#cloudflare": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
-"max_raw": 534,
-"raw": 534
+"last_ok": "2026-12-01T22:31:01+00:00",
+"max_raw": 535,
+"raw": 535
 },
 "Cohere#ashby#cohere": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 119,
 "raw": 119
 },
@@ -20231,7 +20362,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 48,
 "raw": 48
 },
@@ -20239,7 +20370,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 26,
 "raw": 26
 },
@@ -20247,7 +20378,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 12,
 "raw": 12
 },
@@ -20255,7 +20386,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 886,
 "raw": 886
 },
@@ -20263,7 +20394,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 388,
 "raw": 388
 },
@@ -20271,7 +20402,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 15,
 "raw": 15
 },
@@ -20279,7 +20410,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -20287,7 +20418,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 15,
 "raw": 15
 },
@@ -20295,7 +20426,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 787,
 "raw": 787
 },
@@ -20303,7 +20434,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 4,
 "raw": 4
 },
@@ -20311,7 +20442,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 146,
 "raw": 146
 },
@@ -20319,7 +20450,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 42,
 "raw": 42
 },
@@ -20327,7 +20458,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 53,
 "raw": 53
 },
@@ -20335,7 +20466,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 34,
 "raw": 34
 },
@@ -20343,7 +20474,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 175,
 "raw": 175
 },
@@ -20351,7 +20482,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 364,
 "raw": 364
 },
@@ -20359,7 +20490,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 107,
 "raw": 107
 },
@@ -20367,7 +20498,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 65,
 "raw": 65
 },
@@ -20375,7 +20506,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 137,
 "raw": 137
 },
@@ -20383,7 +20514,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -20391,7 +20522,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 113,
 "raw": 113
 },
@@ -20399,7 +20530,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 21,
 "raw": 21
 },
@@ -20407,7 +20538,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 80,
 "raw": 80
 },
@@ -20415,7 +20546,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 15,
 "raw": 15
 },
@@ -20423,7 +20554,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 26,
 "raw": 26
 },
@@ -20431,15 +20562,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 378,
-"raw": 378
+"raw": 377
 },
 "Heetch#lever#heetch": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 31,
 "raw": 31
 },
@@ -20447,7 +20578,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 172,
 "raw": 172
 },
@@ -20455,7 +20586,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -20463,7 +20594,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -20471,7 +20602,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 26,
 "raw": 26
 },
@@ -20479,7 +20610,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 9,
 "raw": 9
 },
@@ -20487,7 +20618,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -20495,7 +20626,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 132,
 "raw": 132
 },
@@ -20503,7 +20634,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 33,
 "raw": 33
 },
@@ -20511,7 +20642,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 19,
 "raw": 19
 },
@@ -20519,7 +20650,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 336,
 "raw": 336
 },
@@ -20527,7 +20658,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -20535,7 +20666,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 77,
 "raw": 77
 },
@@ -20543,7 +20674,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 33,
 "raw": 33
 },
@@ -20551,7 +20682,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -20559,7 +20690,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -20567,7 +20698,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 23,
 "raw": 23
 },
@@ -20575,7 +20706,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 14,
 "raw": 14
 },
@@ -20583,7 +20714,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 48,
 "raw": 48
 },
@@ -20591,7 +20722,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 425,
 "raw": 424
 },
@@ -20599,7 +20730,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 61,
 "raw": 61
 },
@@ -20607,7 +20738,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -20615,16 +20746,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 2000,
-"raw": 2000,
-"suspect": 2
+"raw": 2000
 },
 "Nabla#ashby#nabla": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -20632,7 +20762,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 179,
 "raw": 179
 },
@@ -20640,7 +20770,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 367,
 "raw": 367
 },
@@ -20648,7 +20778,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 867,
 "raw": 865
 },
@@ -20656,7 +20786,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -20664,7 +20794,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -20672,7 +20802,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 34,
 "raw": 34
 },
@@ -20680,7 +20810,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 9,
 "raw": 9
 },
@@ -20688,15 +20818,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
-"max_raw": 393,
-"raw": 290
+"last_ok": "2026-12-01T22:31:01+00:00",
+"max_raw": 402,
+"raw": 402
 },
 "Payplug#teamtailor#payplug": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 12,
 "raw": 12
 },
@@ -20704,7 +20834,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 205,
 "raw": 205
 },
@@ -20712,15 +20842,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 148,
-"raw": 148
+"raw": 146
 },
 "Photoroom#ashby#photoroom": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 7,
 "raw": 7
 },
@@ -20728,15 +20858,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 124,
-"raw": 124
+"raw": 123
 },
 "Pinterest#greenhouse#pinterest": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 157,
 "raw": 156
 },
@@ -20744,7 +20874,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 24,
 "raw": 24
 },
@@ -20752,7 +20882,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 4,
 "raw": 4
 },
@@ -20760,7 +20890,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 3,
 "raw": 3
 },
@@ -20768,7 +20898,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 69,
 "raw": 69
 },
@@ -20776,16 +20906,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
-"max_raw": 1547,
-"raw": 1547,
-"suspect": 2
+"last_ok": "2026-12-01T22:31:01+00:00",
+"max_raw": 1549,
+"raw": 1549
 },
 "Satispay#ashby#satispay": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 79,
 "raw": 79
 },
@@ -20793,7 +20922,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 160,
 "raw": 160
 },
@@ -20801,15 +20930,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 956,
-"raw": 956
+"raw": 955
 },
 "Shift Technology#greenhouse#shifttechnology": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 12,
 "raw": 12
 },
@@ -20817,7 +20946,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 32,
 "raw": 32
 },
@@ -20825,7 +20954,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -20833,7 +20962,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 36,
 "raw": 36
 },
@@ -20841,7 +20970,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 385,
 "raw": 385
 },
@@ -20849,7 +20978,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -20857,7 +20986,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -20865,15 +20994,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 105,
-"raw": 105
+"raw": 104
 },
 "Stripe#greenhouse#stripe": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 765,
 "raw": 765
 },
@@ -20881,7 +21010,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 351,
 "raw": 351
 },
@@ -20889,7 +21018,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 9,
 "raw": 9
 },
@@ -20897,7 +21026,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 13,
 "raw": 13
 },
@@ -20905,7 +21034,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 32,
 "raw": 32
 },
@@ -20913,7 +21042,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -20921,7 +21050,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 23,
 "raw": 23
 },
@@ -20929,7 +21058,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -20937,7 +21066,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -20945,7 +21074,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -20953,7 +21082,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 114,
 "raw": 114
 },
@@ -20961,7 +21090,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 226,
 "raw": 226
 },
@@ -20969,7 +21098,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -20977,7 +21106,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 41,
 "raw": 41
 },
@@ -20985,7 +21114,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 12,
 "raw": 12
 },
@@ -20993,7 +21122,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 108,
 "raw": 108
 },
@@ -21001,7 +21130,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -21009,7 +21138,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 150,
 "raw": 150
 },
@@ -21017,7 +21146,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 409,
 "raw": 409
 },
@@ -21025,7 +21154,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 34,
 "raw": 34
 },
@@ -21033,7 +21162,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 333,
 "raw": 333
 },
@@ -21041,7 +21170,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -21049,7 +21178,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 21,
 "raw": 21
 },
@@ -21057,7 +21186,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -21065,7 +21194,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T22:15:39+00:00",
+"last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 87,
 "raw": 87
 }
