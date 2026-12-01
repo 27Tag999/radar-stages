@@ -240,3 +240,7 @@ dialog .grid2{gap:14px}
   .section-h h2{font-size:26px}
   .offer-hero .logo{width:48px;height:48px;font-size:19px}
 }
+.suivi{align-items:start;gap:18px}
+.suivi .paper{margin-top:22px}
+.suivi .notebook{min-height:58vh}
+@media (max-width:860px){.suivi .notebook{min-height:40vh}.suivi .paper-h .sub{display:none}}

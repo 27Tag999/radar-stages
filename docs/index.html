@@ -8,7 +8,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230e0d0b'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23ece7de' stroke-width='1.6'/><circle cx='16' cy='16' r='2.4' fill='%23ece7de'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612011437">
+<link rel="stylesheet" href="style.css?v=202612011442">
 </head>
 <body>
 <header>
@@ -41,7 +41,7 @@
 <dialog id="cdlg"></dialog>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
-<script src="common.js?v=202612011437"></script>
+<script src="common.js?v=202612011442"></script>
 <script>
 /* ============================================================ state */
 let VIEW = "home";
@@ -76,10 +76,11 @@ const Store = {
     local.set("radar-contacts", local.get("radar-contacts", []).filter(x => x.id !== id));
   },
   async notebook() {
-    if (this.synced()) { const {data} = await SB.from("notebook").select("*").maybeSingle(); return data ? data.content : ""; }
-    return local.get("radar-notebook", "");
+    if (this.synced()) { const {data} = await SB.from("notebook").select("*").maybeSingle(); return parseNote(data ? data.content : ""); }
+    return parseNote(local.get("radar-notebook", ""));
   },
-  async saveNotebook(text) {
+  async saveNotebook(note) {
+    const text = JSON.stringify({v: 2, springs: note.springs || "", stages: note.stages || ""});
     if (this.synced()) { const {error} = await SB.from("notebook").upsert({user_id: USER.id, content: text, updated_at: new Date().toISOString()}); if (error) throw error; return; }
     local.set("radar-notebook", text);
   },
@@ -92,7 +93,11 @@ const Store = {
     local.set("radar-prefs", p);
   }
 };
-let CONTACTS = [], NOTE = "", PREFS = {};
+let CONTACTS = [], NOTE = {springs: "", stages: ""}, PREFS = {};
+function parseNote(t) {  // {"v":2,"springs":…,"stages":…} — older plain text becomes "Candidatures"
+  if (typeof t === "string" && t.startsWith('{"v":2')) { try { const o = JSON.parse(t); return {springs: o.springs || "", stages: o.stages || ""}; } catch (e) {} }
+  return {springs: "", stages: t || ""};
+}
 async function initStore() {
   const cfg = DATA.supabase || {};
   if (cfg.url && cfg.anon_key && window.supabase) {
@@ -171,7 +176,8 @@ function vHome() {
     .sort((a, b) => a.deadline.localeCompare(b.deadline)).slice(0, 5);
   const h = new Date().getHours();
   const hello = h < 6 ? "Bonne nuit" : h < 18 ? "Bonjour" : "Bonsoir";
-  const excerpt = (NOTE || "").trim().split("\n").filter(Boolean).slice(0, 6);
+  const lines = t => (t || "").trim().split("\n").filter(Boolean);
+  const exc = [["Candidatures", lines(NOTE.stages).slice(0, 4)], ["Springs", lines(NOTE.springs).slice(0, 3)]].filter(([, l]) => l.length);
   const mini = (href, a, b, right) => `<li><a href="${esc(href)}" ${href.startsWith("http") ? 'target="_blank" rel="noopener"' : ""} style="flex:1;min-width:0">${a}<div class="sub">${b}</div></a>${right}</li>`;
   $("v-home").innerHTML = `
     <h1 class="display">${hello}, Adrien.</h1>
@@ -198,7 +204,7 @@ function vHome() {
         ${due.length ? `<ul class="list">${due.slice(0, 6).map(c => `<li style="cursor:pointer" data-c="${esc(c.id)}"><span class="mono sub" style="color:var(--urgent)">${fmt(c.next_followup)}</span><span>${esc(c.name)} <span class="sub">· ${esc(c.firm || "")}</span></span></li>`).join("")}</ul>`
           : `<p class="sub">Personne à relancer aujourd'hui.</p>`}</div>
       <div class="block"><div class="block-h"><h2>Mon suivi</h2><a data-go="suivi">Ouvrir →</a></div>
-        ${excerpt.length ? `<p style="font-family:var(--serif);font-size:17px;line-height:1.6;color:var(--ink-2);white-space:pre-line;margin:12px 0 16px">${esc(excerpt.join("\n"))}</p>` : `<p class="sub">Ton carnet est vide.</p>`}</div>
+        ${exc.length ? exc.map(([k, l]) => `<div class="eyebrow" style="margin-top:14px">${k}</div><p style="font-family:var(--serif);font-size:17px;line-height:1.6;color:var(--ink-2);white-space:pre-line;margin:6px 0 14px">${esc(l.join("\n"))}</p>`).join("") : `<p class="sub">Ton carnet est vide.</p>`}</div>
     </div>`;
 }
 
@@ -338,12 +344,17 @@ function contactForm(c) {
 }
 
 function vSuivi() {
+  const st = USER ? "synchronisé" : "dans ce navigateur";
+  const paper = (k, title, hint, ph) => `<div class="paper"><div class="paper-h"><span><span class="eyebrow">${title}</span><span class="sub" style="margin-left:10px">${hint}</span></span><span class="saved" id="saved-${k}">${st}</span></div>
+    <textarea class="notebook" data-note="${k}" placeholder="${ph}">${esc(NOTE[k])}</textarea></div>`;
   $("v-suivi").innerHTML = `
     <h1 class="title">Mon suivi</h1>
-    <p class="lede">Ton carnet : où tu as postulé, où tu en es, ce qu'il te reste à faire. Écris comme tu veux, c'est enregistré automatiquement.</p>
+    <p class="lede">Tes deux carnets : les springs d'un côté, les vraies candidatures de stage de l'autre. Écris comme tu veux, c'est enregistré automatiquement.</p>
     ${loginBox()}
-    <div class="paper"><div class="paper-h"><span class="eyebrow">Carnet de candidatures</span><span class="saved" id="saved">${USER ? "synchronisé" : "dans ce navigateur"}</span></div>
-    <textarea class="notebook" id="note" placeholder="Ex. 3 déc. — Lazard M&A Paris : candidature envoyée, test en ligne reçu…">${esc(NOTE)}</textarea></div>`;
+    <div class="grid2 suivi">
+      ${paper("springs", "Springs", "spring weeks, insight programmes", "Ex. 2 déc. — Goldman Sachs Spring Week : candidature envoyée, HireVue à faire avant le 10…")}
+      ${paper("stages", "Candidatures", "stages de césure, off-cycle", "Ex. 3 déc. — Lazard M&A Paris (juil. 2027) : candidature envoyée, test en ligne reçu…")}
+    </div>`;
 }
 
 function vStats() {
@@ -409,10 +420,11 @@ document.addEventListener("input", e => {
     const [v, f] = k.split("."); F[v][f] = e.target.value; EXPAND = {}; const pos = e.target.selectionStart; render();
     const el = document.querySelector(`[data-f="${k}"]`); if (el) { el.focus(); el.setSelectionRange(pos, pos); }
   }
-  if (e.target.id === "note") {
-    NOTE = e.target.value; $("saved").textContent = "…";
+  if (e.target.dataset && e.target.dataset.note) {
+    const k = e.target.dataset.note, el = $("saved-" + k);
+    NOTE = {...NOTE, [k]: e.target.value}; el.textContent = "…";
     clearTimeout(window._nt); window._nt = setTimeout(async () => {
-      try { await Store.saveNotebook(NOTE); $("saved").textContent = "enregistré à " + hhmm(new Date()); } catch (err) { $("saved").textContent = "erreur d'enregistrement"; }
+      try { await Store.saveNotebook(NOTE); el.textContent = "enregistré à " + hhmm(new Date()); } catch (err) { el.textContent = "erreur d'enregistrement"; }
     }, 800);
   }
 });
