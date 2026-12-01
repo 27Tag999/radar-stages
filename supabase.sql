@@ -33,3 +33,8 @@ drop policy if exists "own prefs"    on public.prefs;
 create policy "own contacts" on public.contacts for all to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
 create policy "own notebook" on public.notebook for all to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
 create policy "own prefs"    on public.prefs    for all to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
+
+-- Droits d'accès : seulement aux utilisateurs connectés (toi), jamais au public (anon).
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on public.contacts, public.notebook, public.prefs to authenticated;
+revoke all on public.contacts, public.notebook, public.prefs from anon;
