@@ -4,7 +4,7 @@
   "first_name": "",
   "tracker_sheet_url": "https://docs.google.com/spreadsheets/d/1xN3EZENl8wMhklrnlouDbDUslCT4CsCfEI1gBDYIXps/edit",
   "digest_hour": 8,
-  "cron_token_expires": "",
+  "cron_token_expires": "2027-03-01",
   "notify_regions": ["Paris / France", "London / UK", "Autre / NC"],
   "profile": {
     "graduation_year": 2029,
