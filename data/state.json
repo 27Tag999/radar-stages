@@ -1,4 +1,5 @@
 {
+"details_v": 2,
 "initialized": true,
 "jobs": {
 "0011911d8a2d25bc": {
@@ -53,7 +54,7 @@
 "url": "https://www.amazon.jobs/en/jobs/10571718/system-engineer-internship-2027-6-months-esc-managed-operations"
 },
 "0022f9e1b954dc50": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Stripe",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -82,6 +83,12 @@
 "italien"
 ],
 "no_sponsorship": true,
+"start": "2027-09",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -113,6 +120,12 @@
 "country": "Luxembourg",
 "duration": "6 mois",
 "no_sponsorship": true,
+"start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-03"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -251,12 +264,39 @@
 "title": "2027 Intern - Applied and Research Scientist/Engineer",
 "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064"
 },
+"028a9ae4e7261f53": {
+"category": "HealthTech",
+"company": "Withings",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Issy-les-Moulineaux",
+"id": "028a9ae4e7261f53",
+"key": "766EE66EB2",
+"level": "A",
+"location": "Issy-les-Moulineaux",
+"missing": 0,
+"posted": "2026-08-07",
+"region": "Paris / France",
+"seed": true,
+"skey": "Withings#workable#withings",
+"source": "workable",
+"tier": "2",
+"title": "Stage - Product Manager B2B (H/F)",
+"url": "https://apply.workable.com/withings/j/766EE66EB2/"
+},
 "03569a4ed0ad25d0": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
 "cycle": "Stage",
 "details": {
 "duration": "3–6 mois",
+"start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -335,6 +375,11 @@
 "duration": "3–6 mois",
 "no_sponsorship": true,
 "start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -472,6 +517,12 @@
 "country": "Allemagne",
 "duration": "12 mois",
 "no_sponsorship": true,
+"start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-03"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -575,6 +626,12 @@
 "cycle": "Stage",
 "details": {
 "duration": "3–6 mois",
+"start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -608,6 +665,12 @@
 "espagnol"
 ],
 "no_sponsorship": true,
+"start": "2027-09",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -738,6 +801,12 @@
 "allemand"
 ],
 "no_sponsorship": true,
+"start": "2027-09",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -770,6 +839,7 @@
 "CV"
 ],
 "duration": "24 sem.",
+"start": "2026-12",
 "team": "Strategy & BizOps"
 },
 "details_tried": true,
@@ -893,6 +963,48 @@
 "title": "Stage service client (2 mois) – Seetch (groupe Heetch)",
 "url": "https://jobs.lever.co/heetch/f56640bc-d802-4528-8ea2-de5691ed7817"
 },
+"0962be81517b9b6e": {
+"category": "Deeptech & Hardware",
+"company": "Exotec",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Lille",
+"id": "0962be81517b9b6e",
+"key": "EEFB37652E",
+"level": "B",
+"location": "Lille, Hauts-de-France, France",
+"missing": 0,
+"posted": "2026-10-09",
+"region": "Paris / France",
+"seed": true,
+"skey": "Exotec#workable#exotec",
+"source": "workable",
+"tier": "1",
+"title": "Stage Software Robotics - 2027",
+"url": "https://apply.workable.com/exotec/j/EEFB37652E/"
+},
+"09a45450331be126": {
+"category": "HealthTech",
+"company": "Withings",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Issy-les-Moulineaux",
+"id": "09a45450331be126",
+"key": "A242583A54",
+"level": "A",
+"location": "Issy-les-Moulineaux",
+"missing": 0,
+"posted": "2026-09-28",
+"region": "Paris / France",
+"seed": true,
+"skey": "Withings#workable#withings",
+"source": "workable",
+"tier": "2",
+"title": "Stage - Product Manager - Devices (H/F)",
+"url": "https://apply.workable.com/withings/j/A242583A54/"
+},
 "09db15d81572aca7": {
 "category": "IA & Data",
 "company": "NVIDIA",
@@ -945,7 +1057,11 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
-"start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -997,6 +1113,27 @@
 "tier": "2",
 "title": "Intern Key Accounts Italy",
 "url": "https://jobs.smartrecruiters.com/deliveryhero/744000140854105"
+},
+"0bdb739dd1ec35e7": {
+"category": "HealthTech",
+"company": "Withings",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Issy-les-Moulineaux",
+"id": "0bdb739dd1ec35e7",
+"key": "1D1CD628E8",
+"level": "A",
+"location": "Issy-les-Moulineaux",
+"missing": 0,
+"posted": "2026-11-16",
+"region": "Paris / France",
+"seed": true,
+"skey": "Withings#workable#withings",
+"source": "workable",
+"tier": "2",
+"title": "Stage - International Supply Chain Specialist (H/F)",
+"url": "https://apply.workable.com/withings/j/1D1CD628E8/"
 },
 "0be8aca7737d3b8d": {
 "category": "Marketplace & E-commerce",
@@ -1153,6 +1290,32 @@
 "title": "Stage - 6 mois - Level Artist (F/H/NB) [AAA Project] - Janvier 2027",
 "url": "https://jobs.smartrecruiters.com/ubisoft2/744000163854970"
 },
+"0ccc6ac3c8a40f3b": {
+"category": "IA & Data",
+"company": "Helsing",
+"cycle": "Stage",
+"details": {
+"duration": "4 sem.",
+"team": "Product & Projet"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Munich",
+"id": "0ccc6ac3c8a40f3b",
+"key": "helsing-4865788101",
+"level": "B",
+"location": "Munich",
+"missing": 0,
+"posted": "2026-05-13",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Helsing#greenhouse#helsing",
+"source": "greenhouse",
+"text_saved": true,
+"tier": "1",
+"title": "Helsing – Formula Student Programme ",
+"url": "https://helsing.ai/jobs/4865788101?gh_jid=4865788101"
+},
 "0d64a1222d7b61f9": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -1304,6 +1467,7 @@
 "cycle": "Stage",
 "details": {
 "duration": "3 mois",
+"start": "2027-03",
 "team": "Finance"
 },
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -1323,6 +1487,26 @@
 "title": "B2B Accounting - Intern (m/f/d)",
 "url": "https://deezer.teamtailor.com/jobs/8570633-b2b-accounting-intern-m-f-d"
 },
+"0eb366da076c8edd": {
+"category": "IA & Data",
+"company": "Scale AI",
+"cycle": "Summer",
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "San Francisco",
+"id": "0eb366da076c8edd",
+"key": "scaleai-4730845005",
+"level": "B",
+"location": "San Francisco, CA",
+"missing": 0,
+"posted": "2026-09-04",
+"region": "New York / US",
+"seed": true,
+"skey": "Scale AI#greenhouse#scaleai",
+"source": "greenhouse",
+"tier": "1",
+"title": "Software Engineering Intern (Summer 2027) ",
+"url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005"
+},
 "0f55434159ddb51f": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -1334,6 +1518,11 @@
 ],
 "no_sponsorship": true,
 "start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième"
 ],
@@ -1377,7 +1566,7 @@
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Performance-Engineering-Intern--Deep-Learning-and-HPC---2027_JR2028299"
 },
 "0fe50b291154f976": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Stripe",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -1406,6 +1595,12 @@
 "espagnol"
 ],
 "no_sponsorship": true,
+"start": "2027-09",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -1496,6 +1691,7 @@
 "cycle": "Stage",
 "details": {
 "duration": "6 mois",
+"start_flexible": true,
 "team": "Data & Analytics"
 },
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -1525,6 +1721,10 @@
 ],
 "duration": "6 mois",
 "start": "2027-01",
+"start_window": [
+"2027-01",
+"2027-03"
+],
 "team": "Customer & Ops"
 },
 "details_tried": true,
@@ -1690,6 +1890,26 @@
 "tier": "1",
 "title": "Software Engineer Intern (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c"
+},
+"130f062bbc2bfc1f": {
+"category": "Paiement",
+"company": "SumUp",
+"cycle": "Stage",
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "London",
+"id": "130f062bbc2bfc1f",
+"key": "sumup-8737288002",
+"level": "B",
+"location": "Paris, Paris, France",
+"missing": 0,
+"posted": "2026-08-26",
+"region": "Paris / France",
+"seed": true,
+"skey": "SumUp#greenhouse#sumup",
+"source": "greenhouse",
+"tier": "1",
+"title": "People Operations & Payroll (Working Student)",
+"url": "https://sumup.com/careers/positions/8737288002?gh_jid=8737288002"
 },
 "1316f3306a31085b": {
 "category": "Marketplace & E-commerce",
@@ -1892,6 +2112,12 @@
 "allemand"
 ],
 "no_sponsorship": true,
+"start": "2026-12",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième"
 ],
@@ -1924,6 +2150,12 @@
 ],
 "duration": "5–6 mois",
 "no_sponsorship": true,
+"start": "2027-09",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "dernière année"
 ],
@@ -1947,7 +2179,7 @@
 "url": "https://www.amazon.jobs/en/jobs/10557604/account-representative-intern-early-career-2027"
 },
 "15b8290a016bfd01": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "PayPal",
 "cycle": "Summer",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -2036,6 +2268,7 @@
 "cycle": "Stage",
 "details": {
 "duration": "6 mois",
+"start_flexible": true,
 "team": "Data & Analytics"
 },
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -2138,6 +2371,11 @@
 "duration": "3–6 mois",
 "no_sponsorship": true,
 "start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -2341,7 +2579,11 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
-"start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -2485,7 +2727,7 @@
 "company": "NVIDIA",
 "cycle": "Summer",
 "details": {
-"team": "Marketing & Growth"
+"team": "People & RH"
 },
 "details_tried": true,
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -2506,7 +2748,7 @@
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-Timing-Methodology-Intern---Summer-2027_JR2026798"
 },
 "1d48a90b831f7c34": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Stripe",
 "cycle": "Summer",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -2561,6 +2803,11 @@
 ],
 "duration": "6 mois",
 "no_sponsorship": true,
+"start": "2027-09",
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -2587,6 +2834,27 @@
 "tier": "1",
 "title": "Financial Analyst Intern 2027",
 "url": "https://www.amazon.jobs/en/jobs/10554530/financial-analyst-intern-2027"
+},
+"1dc8779c9106ccff": {
+"category": "IA & Data",
+"company": "Doctrine",
+"cycle": "Stage",
+"details": {},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Paris",
+"id": "1dc8779c9106ccff",
+"key": "5788d9c7-5980-4c39-9d90-e86fa6f2104e",
+"level": "B",
+"location": "Paris",
+"missing": 0,
+"posted": "2026-10-01",
+"region": "Paris / France",
+"seed": true,
+"skey": "Doctrine#lever#doctrine",
+"source": "lever",
+"tier": "1",
+"title": "STAGE - Junior Fullstack Engineer - International Team",
+"url": "https://jobs.lever.co/doctrine/5788d9c7-5980-4c39-9d90-e86fa6f2104e"
 },
 "1df5fc5e9e20bd38": {
 "category": "Marketplace & E-commerce",
@@ -2739,6 +3007,12 @@
 "italien"
 ],
 "no_sponsorship": true,
+"start": "2027-09",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -2807,8 +3081,28 @@
 "title": "Software Engineering Intern (BS/MS)",
 "url": "https://careers.airbnb.com/positions/8360478?gh_jid=8360478"
 },
+"207a379bad2c82c6": {
+"category": "HealthTech",
+"company": "Withings",
+"cycle": "Stage",
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Issy-les-Moulineaux",
+"id": "207a379bad2c82c6",
+"key": "113C8A2B5F",
+"level": "B",
+"location": "Issy-les-Moulineaux",
+"missing": 0,
+"posted": "2026-07-24",
+"region": "Paris / France",
+"seed": true,
+"skey": "Withings#workable#withings",
+"source": "workable",
+"tier": "2",
+"title": "Stage - Ingénieur Qualité Produit (H/F)",
+"url": "https://apply.workable.com/withings/j/113C8A2B5F/"
+},
 "20d1f41115ff7d26": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "PayPal",
 "cycle": "Summer",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -2906,6 +3200,11 @@
 ],
 "duration": "6 mois",
 "no_sponsorship": true,
+"start": "2027-09",
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -2963,6 +3262,7 @@
 "company": "Matera",
 "cycle": "Stage",
 "details": {
+"start": "2027-02",
 "team": "Sales & BizDev"
 },
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -3049,6 +3349,12 @@
 "country": "Italie",
 "duration": "6 mois",
 "no_sponsorship": true,
+"start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -3091,6 +3397,27 @@
 "tier": "1",
 "title": "AI Engineering - Software Engineer Internships - Summer 2027 (Masters)",
 "url": "https://jobs.smartrecruiters.com/servicenow/744000155345689"
+},
+"255c75b530f5f086": {
+"category": "HealthTech",
+"company": "Withings",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Issy-les-Moulineaux",
+"id": "255c75b530f5f086",
+"key": "E7311C477E",
+"level": "A",
+"location": "Issy-les-Moulineaux",
+"missing": 0,
+"posted": "2026-09-25",
+"region": "Paris / France",
+"seed": true,
+"skey": "Withings#workable#withings",
+"source": "workable",
+"tier": "2",
+"title": "Stage - Contrôle de Gestion & Data / Performance (H/F)",
+"url": "https://apply.workable.com/withings/j/E7311C477E/"
 },
 "267c8975d144b0ce": {
 "category": "Mobilité, Énergie & Climat",
@@ -3183,6 +3510,26 @@
 "title": "Field Marketing Intern",
 "url": "https://job-boards.greenhouse.io/celonis/jobs/7977884003?gh_jid=7977884003"
 },
+"2834a0a43d6f0573": {
+"category": "HealthTech",
+"company": "Withings",
+"cycle": "Stage",
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Issy-les-Moulineaux",
+"id": "2834a0a43d6f0573",
+"key": "A7F32BF119",
+"level": "B",
+"location": "Issy-les-Moulineaux",
+"missing": 0,
+"posted": "2026-06-16",
+"region": "Paris / France",
+"seed": true,
+"skey": "Withings#workable#withings",
+"source": "workable",
+"tier": "2",
+"title": "Stage - Android Engineer (H/F)",
+"url": "https://apply.workable.com/withings/j/A7F32BF119/"
+},
 "288179e3bb6b91b1": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -3219,6 +3566,12 @@
 "details": {
 "duration": "6 mois",
 "no_sponsorship": true,
+"start": "2026-12",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième"
 ],
@@ -3438,6 +3791,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"start": "2027-03",
 "team": "Sales & BizDev"
 },
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -3628,6 +3982,26 @@
 "title": "Data Engineer I (Intern) - United States",
 "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/RTP-North-Carolina-US/Data-Engineer-I--Intern----United-States_2030131"
 },
+"2dd01caa0dd828df": {
+"category": "HealthTech",
+"company": "Withings",
+"cycle": "Stage",
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Issy-les-Moulineaux",
+"id": "2dd01caa0dd828df",
+"key": "5066AF5680",
+"level": "B",
+"location": "Issy-les-Moulineaux",
+"missing": 0,
+"posted": "2026-02-18",
+"region": "Paris / France",
+"seed": true,
+"skey": "Withings#workable#withings",
+"source": "workable",
+"tier": "2",
+"title": "Internship - Software Engineering - ML (H/F)",
+"url": "https://apply.workable.com/withings/j/5066AF5680/"
+},
 "2dfd86807d11a53f": {
 "category": "SaaS B2B",
 "company": "Cisco",
@@ -3747,7 +4121,7 @@
 "url": "https://job-boards.greenhouse.io/celonis/jobs/7925721003?gh_jid=7925721003"
 },
 "3008d7cf46cc1abc": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "PayPal",
 "cycle": "Stage",
 "details": {
@@ -3791,6 +4165,11 @@
 ],
 "duration": "6 mois",
 "no_sponsorship": true,
+"start": "2027-09",
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -3819,7 +4198,7 @@
 "url": "https://www.amazon.jobs/en/jobs/10554485/financial-analyst-intern-2027"
 },
 "30b50b88655153d3": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Stripe",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -3890,6 +4269,27 @@
 "title": "2027 Intern – Experience Design",
 "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804"
 },
+"325b82d9ae07bab6": {
+"category": "IA & Data",
+"company": "Wayve",
+"cycle": "Stage",
+"details": {},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "London",
+"id": "325b82d9ae07bab6",
+"key": "ccae83b5-3a5e-45d6-8c6c-22b55577d3cb",
+"level": "B",
+"location": "Sunnyvale, California USA",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "New York / US",
+"seed": true,
+"skey": "Wayve#ashby#wayve",
+"source": "ashby",
+"tier": "2",
+"title": "Intern, MEGA",
+"url": "https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb"
+},
 "32c714b06d6e91cc": {
 "category": "Gaming, Média & Conso",
 "company": "Deezer",
@@ -3941,6 +4341,29 @@
 "title": "Software Engineer Intern - Berlin (2027)",
 "url": "https://jobs.ashbyhq.com/snowflake/ab028e3c-c1cf-4455-8915-8e4e6b0cc9e8"
 },
+"33a935514d4041c1": {
+"category": "IA & Data",
+"company": "Perplexity",
+"cycle": "Stage",
+"details": {
+"duration": "12–24 sem."
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "San Francisco",
+"id": "33a935514d4041c1",
+"key": "be94e89b-89d5-4f2a-a58b-7929c8d97f92",
+"level": "B",
+"location": "Belgrade",
+"missing": 0,
+"posted": "2026-07-01",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Perplexity#ashby#perplexity",
+"source": "ashby",
+"tier": "1",
+"title": "Internship - Search Backend Infra Engineer",
+"url": "https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92"
+},
 "342389e03a6e8efa": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -3948,6 +4371,11 @@
 "details": {
 "duration": "3–12 mois",
 "no_sponsorship": true,
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième"
 ],
@@ -4001,6 +4429,11 @@
 "duration": "3–6 mois",
 "no_sponsorship": true,
 "start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -4127,6 +4560,11 @@
 "details": {
 "duration": "6–12 mois",
 "start": "2027-03",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "team": "Marketing & Growth"
 },
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -4154,6 +4592,11 @@
 "duration": "3–6 mois",
 "no_sponsorship": true,
 "start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -4208,6 +4651,11 @@
 "duration": "3–6 mois",
 "no_sponsorship": true,
 "start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -4231,8 +4679,38 @@
 "title": "Operations Internship - Murcia - Start 2027",
 "url": "https://www.amazon.jobs/en/jobs/10512085/operations-internship-murcia-start-2027"
 },
+"383ebd5760088513": {
+"category": "SaaS B2B",
+"company": "Brevo",
+"cycle": "Stage",
+"details": {
+"convention": true,
+"documents": [
+"Relevés de notes"
+],
+"duration": "6 mois",
+"start": "2027-05",
+"team": "Strategy & BizOps"
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Paris",
+"id": "383ebd5760088513",
+"key": "3b67a6d7-a059-4906-a189-60225853c25f",
+"level": "A",
+"location": "Paris, France",
+"missing": 0,
+"posted": "2026-11-04",
+"region": "Paris / France",
+"seed": true,
+"skey": "Brevo#lever#brevo",
+"source": "lever",
+"text_saved": true,
+"tier": "1",
+"title": "AI RevOps Analyst Intern",
+"url": "https://jobs.lever.co/brevo/3b67a6d7-a059-4906-a189-60225853c25f"
+},
 "3918f4830f2da7d0": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "PayPal",
 "cycle": "Summer",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -4279,7 +4757,7 @@
 "url": "https://www.amazon.jobs/en/jobs/10576883/data-center-infra-engineer-2027-internship-logistics-team"
 },
 "39f5ccda49052dde": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "PayPal",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -4354,6 +4832,11 @@
 "details": {
 "duration": "6 mois",
 "start": "2027-03",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "team": "Marketing & Growth"
 },
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -4406,6 +4889,7 @@
 "company": "Delivery Hero",
 "cycle": "Stage",
 "details": {
+"start": "2027-10",
 "team": "Marketing & Growth"
 },
 "details_tried": true,
@@ -4523,6 +5007,11 @@
 ],
 "duration": "10–12 mois",
 "no_sponsorship": true,
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -4636,7 +5125,7 @@
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Memory-Silicon-Validation-Engineer--RDSS-Intern-_JR2029362"
 },
 "3fca69381a342a56": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Stripe",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -4696,6 +5185,10 @@
 2028
 ],
 "start": "2027-07",
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième"
 ],
@@ -4719,7 +5212,7 @@
 "url": "https://www.amazon.jobs/en/jobs/10572992/general-marketing-manager-intern-12m-2027"
 },
 "40bf58d986c084b7": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Sunday",
 "cycle": "Stage",
 "details": {
@@ -4743,6 +5236,27 @@
 "tier": "2",
 "title": "Debt Collection Internship",
 "url": "https://careers.sundayapp.com/jobs/8699818-debt-collection-internship"
+},
+"40c044c8e1764908": {
+"category": "Deeptech & Hardware",
+"company": "Exotec",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Lille",
+"id": "40c044c8e1764908",
+"key": "D7CB51D240",
+"level": "B",
+"location": "Lille, Hauts-de-France, France",
+"missing": 0,
+"posted": "2026-10-09",
+"region": "Paris / France",
+"seed": true,
+"skey": "Exotec#workable#exotec",
+"source": "workable",
+"tier": "1",
+"title": "Stage Data - 2027",
+"url": "https://apply.workable.com/exotec/j/D7CB51D240/"
 },
 "4135e98a728c7bb0": {
 "category": "SaaS B2B",
@@ -4783,6 +5297,34 @@
 "tier": "2",
 "title": "Strategy & Operations Intern 2027 (USA)",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334878"
+},
+"4183e87d330eb349": {
+"category": "IA & Data",
+"company": "Cohere",
+"cycle": "Stage",
+"details": {
+"documents": [
+"CV"
+],
+"duration": "4 mois",
+"team": "Strategy & BizOps",
+"work_auth_mentioned": true
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Toronto",
+"id": "4183e87d330eb349",
+"key": "73bd3e2b-6597-4124-b64b-1e5dbc32e785",
+"level": "B",
+"location": "Canada",
+"missing": 0,
+"posted": "2026-05-01",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "Cohere#ashby#cohere",
+"source": "ashby",
+"tier": "1",
+"title": "Research Internship (Winter 2027)",
+"url": "https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785"
 },
 "41b47a76b1ca5e80": {
 "category": "Marketplace & E-commerce",
@@ -4840,6 +5382,12 @@
 "country": "Royaume-Uni",
 "duration": "12 mois",
 "no_sponsorship": true,
+"start": "2027-03",
+"start_flexible": true,
+"start_window": [
+"2027-03",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -4900,7 +5448,11 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
-"start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -4975,6 +5527,11 @@
 ],
 "no_sponsorship": true,
 "start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième"
 ],
@@ -5107,7 +5664,7 @@
 "url": "https://jobs.smartrecruiters.com/servicenow/744000161209600"
 },
 "450cd126424c9f21": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "PayPal",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -5210,7 +5767,7 @@
 "url": "https://jobs.smartrecruiters.com/ubisoft2/744000163644910"
 },
 "457d3990ccb58431": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Stripe",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -5372,6 +5929,11 @@
 ],
 "no_sponsorship": true,
 "start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième"
 ],
@@ -5594,8 +6156,29 @@
 "title": "Mixed Signal Analog Circuit Designer (RDSS Intern)",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Mixed-Signal-Analog-Circuit-Designer--RDSS-Intern-_JR2030365"
 },
+"49264f8493d5bf72": {
+"category": "HealthTech",
+"company": "Withings",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Issy-les-Moulineaux",
+"id": "49264f8493d5bf72",
+"key": "4A5BE3C889",
+"level": "B",
+"location": "Issy-les-Moulineaux",
+"missing": 0,
+"posted": "2025-10-13",
+"region": "Paris / France",
+"seed": true,
+"skey": "Withings#workable#withings",
+"source": "workable",
+"tier": "2",
+"title": "Stage - Amélioration de la gestion des contenus d'aide des apps mobiles (H/F)",
+"url": "https://apply.workable.com/withings/j/4A5BE3C889/"
+},
 "49465dc1371a4e1a": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "PayPal",
 "cycle": "Summer",
 "details": {
@@ -5603,6 +6186,7 @@
 "CV"
 ],
 "no_sponsorship": true,
+"start": "2027-05",
 "team": "Marketing & Growth"
 },
 "details_tried": true,
@@ -5744,6 +6328,7 @@
 "cycle": "Stage",
 "details": {
 "duration": "12 mois",
+"start": "2027-03",
 "team": "Sales & BizDev"
 },
 "details_tried": true,
@@ -5958,7 +6543,7 @@
 "url": "https://skello.teamtailor.com/jobs/7876806-growth-intern"
 },
 "4c9d9d1c2ccb8c89": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Stripe",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -6024,7 +6609,7 @@
 "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8133715002"
 },
 "4d89d5694533e6bc": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Stripe",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -6128,6 +6713,11 @@
 "italien"
 ],
 "no_sponsorship": true,
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "dernière année"
 ],
@@ -6208,6 +6798,12 @@
 "allemand"
 ],
 "no_sponsorship": true,
+"start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-03"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -6321,6 +6917,12 @@
 "cycle": "Stage",
 "details": {
 "duration": "3–6 mois",
+"start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "dernière année"
 ],
@@ -6369,6 +6971,12 @@
 "cycle": "Stage",
 "details": {
 "no_sponsorship": true,
+"start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "team": "Customer & Ops"
 },
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -6387,6 +6995,26 @@
 "tier": "1",
 "title": "Supply Chain Manager Intern- 6M LUX",
 "url": "https://www.amazon.jobs/en/jobs/10579255/supply-chain-manager-intern-6m-lux"
+},
+"54c5f4e30a52da71": {
+"category": "HealthTech",
+"company": "Withings",
+"cycle": "Stage",
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Issy-les-Moulineaux",
+"id": "54c5f4e30a52da71",
+"key": "CD5E843E22",
+"level": "B",
+"location": "Issy-les-Moulineaux",
+"missing": 0,
+"posted": "2026-02-04",
+"region": "Paris / France",
+"seed": true,
+"skey": "Withings#workable#withings",
+"source": "workable",
+"tier": "2",
+"title": "Stage - iOS Developer (H/F)",
+"url": "https://apply.workable.com/withings/j/CD5E843E22/"
 },
 "54c85eefe3269867": {
 "category": "Deeptech & Hardware",
@@ -6522,7 +7150,7 @@
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607"
 },
 "57ae2ca8bdcfb444": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Payplug",
 "cycle": "Stage",
 "details": {
@@ -6581,6 +7209,10 @@
 "details": {
 "duration": "6 mois",
 "start": "2027-01",
+"start_window": [
+"2027-01",
+"2027-03"
+],
 "study": [
 "dernière année"
 ],
@@ -6639,6 +7271,11 @@
 "duration": "3–6 mois",
 "no_sponsorship": true,
 "start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -6687,7 +7324,7 @@
 "url": "https://jobs.lever.co/heetch/52d182bd-0564-4538-8122-5f1e638d98b0"
 },
 "591b0a4533befe09": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Stripe",
 "cycle": "Summer",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -6714,6 +7351,11 @@
 "duration": "3–6 mois",
 "no_sponsorship": true,
 "start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -6948,7 +7590,11 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
-"start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -6971,6 +7617,31 @@
 "tier": "1",
 "title": "Operations & Logistics Internship, Amazon Logistics",
 "url": "https://www.amazon.jobs/en/jobs/10488185/operations-logistics-internship-amazon-logistics"
+},
+"5b26e01baf0d56a6": {
+"category": "Paiement",
+"company": "Sumeria (Lydia)",
+"cycle": "Stage",
+"details": {
+"duration": "6 mois",
+"start": "2027-01",
+"team": "Sales & BizDev"
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Paris",
+"id": "5b26e01baf0d56a6",
+"key": "931140b4-ebec-4a07-9fc4-b607b0a5a3e3",
+"level": "B",
+"location": "Paris, France",
+"missing": 0,
+"posted": "2026-07-03",
+"region": "Paris / France",
+"seed": true,
+"skey": "Sumeria (Lydia)#teamtailor#lydiasolutions",
+"source": "teamtailor",
+"tier": "1",
+"title": "Business Developer - Paris - Stage F/H",
+"url": "https://jobs.lydia-app.com/jobs/8018386-business-developer-paris-stage-f-h"
 },
 "5b3674be376eb014": {
 "category": "SaaS B2B",
@@ -7389,7 +8060,11 @@
 "country": "Espagne",
 "duration": "3–6 mois",
 "no_sponsorship": true,
-"start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -7700,6 +8375,12 @@
 "néerlandais"
 ],
 "no_sponsorship": true,
+"start": "2027-09",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -7750,6 +8431,11 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième"
 ],
@@ -7945,6 +8631,7 @@
 "company": "Skello",
 "cycle": "Stage",
 "details": {
+"start": "2027-05",
 "team": "Product & Projet"
 },
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -8016,6 +8703,11 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -8191,6 +8883,7 @@
 "cycle": "Stage",
 "details": {
 "duration": "3 mois",
+"start": "2027-01",
 "team": "Marketing & Growth"
 },
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -8274,6 +8967,11 @@
 "espagnol"
 ],
 "no_sponsorship": true,
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "dernière année"
 ],
@@ -8306,6 +9004,7 @@
 "CV"
 ],
 "duration": "24 sem.",
+"start": "2027-03",
 "team": "Strategy & BizOps"
 },
 "details_tried": true,
@@ -8357,6 +9056,7 @@
 "CV"
 ],
 "duration": "12 mois",
+"start": "2027-09",
 "study": [
 "dernière année"
 ],
@@ -8475,6 +9175,11 @@
 "allemand"
 ],
 "no_sponsorship": true,
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "dernière année"
 ],
@@ -8622,6 +9327,7 @@
 "cycle": "Stage 6 mois",
 "details": {
 "duration": "12 mois",
+"start_flexible": true,
 "team": "Data & Analytics"
 },
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -8640,6 +9346,26 @@
 "tier": "1",
 "title": "12 Month - Business Intelligence Intern ",
 "url": "https://www.amazon.jobs/en/jobs/10567687/12-month-business-intelligence-intern"
+},
+"703635c59aa3f2a5": {
+"category": "Fintech & Assurance",
+"company": "Bitpanda",
+"cycle": "Stage",
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Vienna",
+"id": "703635c59aa3f2a5",
+"key": "bitpanda-4999438101",
+"level": "B",
+"location": "Barcelona, Spain",
+"missing": 0,
+"posted": "2026-10-13",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Bitpanda#greenhouse#bitpanda",
+"source": "greenhouse",
+"tier": "2",
+"title": "Intern, Data Engineering",
+"url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/4999438101"
 },
 "7148e69d4a17e114": {
 "category": "SaaS B2B",
@@ -8774,7 +9500,7 @@
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Design-for-Test--DFT-_JR2023487-1"
 },
 "7378ba53628dba00": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "PayPal",
 "cycle": "Stage",
 "details": {
@@ -8869,6 +9595,11 @@
 "duration": "3–6 mois",
 "no_sponsorship": true,
 "start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -9052,7 +9783,7 @@
 "url": "https://www.amazon.jobs/en/jobs/10571025/network-development-engineer-intern"
 },
 "76d1f3a3bde9b0c8": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Sunday",
 "cycle": "Stage",
 "details": {
@@ -9109,7 +9840,7 @@
 "url": "https://jobs.ashbyhq.com/voodoo/baf7d39d-d107-4d0b-baf5-3998e8ea2fd1"
 },
 "77ba55b2d5e1f0ca": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Mollie",
 "cycle": "Stage",
 "details": {
@@ -9148,6 +9879,7 @@
 "grad_years": [
 2027
 ],
+"start": "2027-06",
 "team": "Marketing & Growth"
 },
 "details_tried": true,
@@ -9174,6 +9906,12 @@
 "cycle": "Stage",
 "details": {
 "duration": "6 mois",
+"start": "2026-12",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -9284,6 +10022,47 @@
 "tier": "1",
 "title": "AI Quality & Evaluation Intern",
 "url": "https://jobs.ashbyhq.com/backmarket/ae0b69b8-4051-4a31-a11f-f624be54b4e8"
+},
+"782c537fbb1b3a09": {
+"category": "Deeptech & Hardware",
+"company": "Exotec",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Lille",
+"id": "782c537fbb1b3a09",
+"key": "85EBDA4D73",
+"level": "A",
+"location": "Lille, Hauts-de-France, France",
+"missing": 0,
+"posted": "2026-10-09",
+"region": "Paris / France",
+"seed": true,
+"skey": "Exotec#workable#exotec",
+"source": "workable",
+"tier": "1",
+"title": "Stage Quality, Methods and Industrials Operations - 2027",
+"url": "https://apply.workable.com/exotec/j/85EBDA4D73/"
+},
+"7831f5f3bc6a790a": {
+"category": "HealthTech",
+"company": "Withings",
+"cycle": "Stage",
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Issy-les-Moulineaux",
+"id": "7831f5f3bc6a790a",
+"key": "09230D933E",
+"level": "B",
+"location": "Issy-les-Moulineaux",
+"missing": 0,
+"posted": "2026-10-27",
+"region": "Paris / France",
+"seed": true,
+"skey": "Withings#workable#withings",
+"source": "workable",
+"tier": "2",
+"title": "Stage - Data Scientist - Machine Learning & Signaux physiologiques (H/F)",
+"url": "https://apply.workable.com/withings/j/09230D933E/"
 },
 "7854d9d7c51b83fd": {
 "category": "Marketplace & E-commerce",
@@ -9580,6 +10359,11 @@
 ],
 "duration": "10–12 mois",
 "no_sponsorship": true,
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -9782,6 +10566,32 @@
 "title": "Software Engineer Intern - France, Paris",
 "url": "https://job-boards.greenhouse.io/dataiku/jobs/5339585004"
 },
+"80da2995e91bbf81": {
+"category": "SaaS B2B",
+"company": "Brevo",
+"cycle": "Stage",
+"details": {
+"convention": true,
+"duration": "6 mois",
+"start": "2027-05",
+"team": "Strategy & BizOps"
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Paris",
+"id": "80da2995e91bbf81",
+"key": "68d1927e-c983-49e3-8f17-ac2576dcb5ae",
+"level": "B",
+"location": "Paris, France",
+"missing": 0,
+"posted": "2026-11-04",
+"region": "Paris / France",
+"seed": true,
+"skey": "Brevo#lever#brevo",
+"source": "lever",
+"tier": "1",
+"title": "Forward Deployed Engineer Intern",
+"url": "https://jobs.lever.co/brevo/68d1927e-c983-49e3-8f17-ac2576dcb5ae"
+},
 "8138057e99e56aeb": {
 "category": "IA & Data",
 "company": "NVIDIA",
@@ -9949,6 +10759,10 @@
 "country": "France",
 "duration": "6 mois",
 "start": "2026-01",
+"start_window": [
+"2026-01",
+"2026-03"
+],
 "team": "Customer & Ops"
 },
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -9967,6 +10781,27 @@
 "tier": "2",
 "title": "Stage - Analyste opérations et performance",
 "url": "https://jobs.indy.fr/jobs/7466838-stage-analyste-operations-et-performance"
+},
+"84623904db9f3ea0": {
+"category": "Deeptech & Hardware",
+"company": "Exotec",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Lille",
+"id": "84623904db9f3ea0",
+"key": "9AEFC4365D",
+"level": "A",
+"location": "Lille, Hauts-de-France, France",
+"missing": 0,
+"posted": "2026-10-08",
+"region": "Paris / France",
+"seed": true,
+"skey": "Exotec#workable#exotec",
+"source": "workable",
+"tier": "1",
+"title": "Stage Finance - 2027",
+"url": "https://apply.workable.com/exotec/j/9AEFC4365D/"
 },
 "85267c6eb849866a": {
 "category": "Marketplace & E-commerce",
@@ -10082,6 +10917,11 @@
 ],
 "no_sponsorship": true,
 "start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième"
 ],
@@ -10131,7 +10971,11 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
-"start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -10174,6 +11018,27 @@
 "tier": "1",
 "title": "2027 Intern - Digital Strategy Analyst, Strategic Advisory",
 "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/XMLNAME-2027-Intern---Digital-Strategy-Analyst_R171828"
+},
+"87f30e1bf5c92787": {
+"category": "IA & Data",
+"company": "Doctrine",
+"cycle": "Stage",
+"details": {},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Paris",
+"id": "87f30e1bf5c92787",
+"key": "4ff91b6f-511d-47d9-8bcd-f7554213827d",
+"level": "B",
+"location": "Paris",
+"missing": 0,
+"posted": "2026-10-02",
+"region": "Paris / France",
+"seed": true,
+"skey": "Doctrine#lever#doctrine",
+"source": "lever",
+"tier": "1",
+"title": "STAGE - Junior Fullstack Engineer - Productivity",
+"url": "https://jobs.lever.co/doctrine/4ff91b6f-511d-47d9-8bcd-f7554213827d"
 },
 "8808d443d2fb2298": {
 "category": "Marketplace & E-commerce",
@@ -10264,6 +11129,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"start": "2027-05",
 "team": "Strategy & BizOps"
 },
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -10365,6 +11231,11 @@
 ],
 "duration": "6 mois",
 "no_sponsorship": true,
+"start": "2027-09",
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -10547,7 +11418,11 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
-"start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -10611,6 +11486,11 @@
 "duration": "3–6 mois",
 "no_sponsorship": true,
 "start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -10968,6 +11848,7 @@
 "company": "Skello",
 "cycle": "Stage",
 "details": {
+"start": "2027-05",
 "team": "Finance"
 },
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -10994,6 +11875,12 @@
 "details": {
 "duration": "12 mois",
 "no_sponsorship": true,
+"start": "2026-12",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième"
 ],
@@ -11015,6 +11902,31 @@
 "tier": "1",
 "title": "Program Manager Intern (12 months) - FY27",
 "url": "https://www.amazon.jobs/en/jobs/10557414/program-manager-intern-12-months-fy27"
+},
+"9693fba7d38b25a2": {
+"category": "SaaS B2B",
+"company": "Pigment",
+"cycle": "Stage 6 mois",
+"details": {
+"duration": "6 mois",
+"team": "Sales & BizDev"
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Paris",
+"id": "9693fba7d38b25a2",
+"key": "d025a757-a3df-4ef7-8344-bcd0de83933f",
+"level": "A",
+"location": "Paris",
+"missing": 0,
+"posted": "2026-04-16",
+"region": "Paris / France",
+"seed": true,
+"skey": "Pigment#lever#pigment",
+"source": "lever",
+"text_saved": true,
+"tier": "1",
+"title": "Business Development/Sales & Growth Marketing North America (6-month Internship)",
+"url": "https://jobs.lever.co/pigment/d025a757-a3df-4ef7-8344-bcd0de83933f"
 },
 "96a539eef8b59600": {
 "category": "SaaS B2B",
@@ -11051,6 +11963,7 @@
 "languages": [
 "italien"
 ],
+"start": "2027-01",
 "team": "Marketing & Growth",
 "tests": [
 "Case study"
@@ -11271,6 +12184,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"start": "2027-01",
 "study": [
 "césure / gap year"
 ],
@@ -11391,7 +12305,7 @@
 "url": "https://jobs.ashbyhq.com/alan/22f1cd8e-0cff-4a31-8bf6-547c0dba45a7"
 },
 "9e4497b8d20d97cb": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Mangopay",
 "cycle": "Stage 6 mois",
 "details": {
@@ -11436,6 +12350,27 @@
 "title": "AI Engineering - Assoc Software Engineer Internships - Summer 2027 (Bachelors)",
 "url": "https://jobs.smartrecruiters.com/servicenow/744000155345889"
 },
+"9ecffe35217f8798": {
+"category": "Fintech & Assurance",
+"company": "Shine",
+"cycle": "Stage",
+"details": {},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Paris",
+"id": "9ecffe35217f8798",
+"key": "df1e37be-83fc-494f-853b-0b1ad974859c",
+"level": "B",
+"location": "Berlin, Germany, Remote Hub",
+"missing": 0,
+"posted": "2026-09-28",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Shine#teamtailor#shine",
+"source": "teamtailor",
+"tier": "2",
+"title": "Werkstudent (m/w/d) Buchhaltung & Steuern – Produktentwicklung",
+"url": "https://careers.shine.co/jobs/8464114-werkstudent-m-w-d-buchhaltung-steuern-produktentwicklung"
+},
 "9f18bd5d053f0c4e": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -11443,6 +12378,11 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -11612,6 +12552,11 @@
 ],
 "duration": "3–12 mois",
 "no_sponsorship": true,
+"start": "2027-09",
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -11701,6 +12646,11 @@
 ],
 "no_sponsorship": true,
 "start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième"
 ],
@@ -11728,6 +12678,7 @@
 "company": "Heetch",
 "cycle": "VIE",
 "details": {
+"start": "2026-12",
 "team": "Strategy & BizOps"
 },
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -11777,6 +12728,12 @@
 "cycle": "Stage",
 "details": {
 "duration": "3–6 mois",
+"start": "2027-09",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "dernière année"
 ],
@@ -11830,6 +12787,11 @@
 ],
 "no_sponsorship": true,
 "start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième"
 ],
@@ -12076,6 +13038,27 @@
 "title": "Operations Human Resources Partner Intern (3 Months) - 2027",
 "url": "https://www.amazon.jobs/en/jobs/10558955/operations-human-resources-partner-intern-3-months-2027"
 },
+"a75acd9cf260d00d": {
+"category": "HealthTech",
+"company": "Withings",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Issy-les-Moulineaux",
+"id": "a75acd9cf260d00d",
+"key": "1AC44A84E1",
+"level": "A",
+"location": "Issy-les-Moulineaux",
+"missing": 0,
+"posted": "2026-11-13",
+"region": "Paris / France",
+"seed": true,
+"skey": "Withings#workable#withings",
+"source": "workable",
+"tier": "2",
+"title": "Business Development Intern - Cardio Program (H/F)",
+"url": "https://apply.workable.com/withings/j/1AC44A84E1/"
+},
 "a761bed2a7dcd74a": {
 "category": "SaaS B2B",
 "company": "Adobe",
@@ -12115,6 +13098,36 @@
 "tier": "1",
 "title": "Software Engineering Intern, Simulation Technology - Summer 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531"
+},
+"a8ea9d2c45d8eff7": {
+"category": "Paiement",
+"company": "Swan",
+"cycle": "Stage 6 mois",
+"details": {
+"duration": "6 mois",
+"study": [
+"dernière année"
+],
+"team": "Sales & BizDev",
+"tests": [
+"Case study"
+]
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Paris",
+"id": "a8ea9d2c45d8eff7",
+"key": "7fecb516-e8f5-49ef-8ac4-951165093eca",
+"level": "B",
+"location": "Paris, France",
+"missing": 0,
+"posted": "2026-11-16",
+"region": "Paris / France",
+"seed": true,
+"skey": "Swan#teamtailor#swanio",
+"source": "teamtailor",
+"tier": "1",
+"title": "Internal Controller Intern (6 months)",
+"url": "https://swanio.teamtailor.com/jobs/8745967-internal-controller-intern-6-months"
 },
 "a8fcb5f31c4ac383": {
 "category": "SaaS B2B",
@@ -12240,6 +13253,12 @@
 "cycle": "Stage",
 "details": {
 "duration": "3–6 mois",
+"start": "2026-07",
+"start_flexible": true,
+"start_window": [
+"2026-01",
+"2026-07"
+],
 "study": [
 "dernière année"
 ],
@@ -12372,6 +13391,29 @@
 "title": "System Level Product Engineer (RDSS Intern)",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/System-Level-Product-Engineer--RDSS-Intern-_JR2024119"
 },
+"ac2da64181d81628": {
+"category": "IA & Data",
+"company": "Wayve",
+"cycle": "Stage",
+"details": {
+"team": "Strategy & BizOps"
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "London",
+"id": "ac2da64181d81628",
+"key": "4647155f-9251-4dd8-90e7-66acf43da25d",
+"level": "B",
+"location": "Vancouver, Canada",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "Wayve#ashby#wayve",
+"source": "ashby",
+"tier": "2",
+"title": "Intern, Spatial AI",
+"url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d"
+},
 "ac2e50e457e4f7f3": {
 "category": "Gaming, Média & Conso",
 "company": "Deezer",
@@ -12398,6 +13440,34 @@
 "tier": "1",
 "title": "General Accounting - Intern (m/f/d)",
 "url": "https://deezer.teamtailor.com/jobs/8611383-general-accounting-intern-m-f-d"
+},
+"ac594e36ce6f6d64": {
+"category": "SaaS B2B",
+"company": "Pigment",
+"cycle": "Stage",
+"details": {
+"documents": [
+"CV",
+"Relevés de notes"
+],
+"duration": "6 mois",
+"team": "People & RH"
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Paris",
+"id": "ac594e36ce6f6d64",
+"key": "3401c965-2e1a-426d-8d58-9ca56c5054bf",
+"level": "B",
+"location": "Paris",
+"missing": 0,
+"posted": "2025-10-16",
+"region": "Paris / France",
+"seed": true,
+"skey": "Pigment#lever#pigment",
+"source": "lever",
+"tier": "1",
+"title": "Data Scientist Internship",
+"url": "https://jobs.lever.co/pigment/3401c965-2e1a-426d-8d58-9ca56c5054bf"
 },
 "ac7ff8e253427444": {
 "category": "IA & Data",
@@ -12489,6 +13559,11 @@
 "allemand"
 ],
 "no_sponsorship": true,
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "dernière année"
 ],
@@ -12510,6 +13585,26 @@
 "tier": "1",
 "title": "Account Representative Intern, Early Career - 2027 ",
 "url": "https://www.amazon.jobs/en/jobs/10557513/account-representative-intern-early-career-2027"
+},
+"ad8f7b4d5e5b8933": {
+"category": "IA & Data",
+"company": "Scale AI",
+"cycle": "Summer",
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "San Francisco",
+"id": "ad8f7b4d5e5b8933",
+"key": "scaleai-4735665005",
+"level": "B",
+"location": "New York, NY; San Francisco, CA",
+"missing": 0,
+"posted": "2026-10-19",
+"region": "New York / US",
+"seed": true,
+"skey": "Scale AI#greenhouse#scaleai",
+"source": "greenhouse",
+"tier": "1",
+"title": "Machine Learning Research Intern (Summer 2027)",
+"url": "https://job-boards.greenhouse.io/scaleai/jobs/4735665005"
 },
 "add83e51e5ee7d01": {
 "category": "Marketplace & E-commerce",
@@ -12610,6 +13705,11 @@
 "CV"
 ],
 "duration": "6 mois",
+"start": "2027-09",
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "team": "Finance",
 "tests": [
 "Case study"
@@ -12743,7 +13843,7 @@
 "url": "https://jobs.smartrecruiters.com/deliveryhero/744000164583750"
 },
 "af4505d25afe4108": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Stripe",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -12969,7 +14069,11 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
-"start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -13137,6 +14241,12 @@
 "cycle": "Stage",
 "details": {
 "no_sponsorship": true,
+"start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -13303,6 +14413,26 @@
 "title": "System Dev Engineer Internship 2027",
 "url": "https://www.amazon.jobs/en/jobs/10535149/system-dev-engineer-internship-2027"
 },
+"b4695fd95e51bef2": {
+"category": "HealthTech",
+"company": "Withings",
+"cycle": "Stage",
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Issy-les-Moulineaux",
+"id": "b4695fd95e51bef2",
+"key": "98B082B561",
+"level": "B",
+"location": "Issy-les-Moulineaux",
+"missing": 0,
+"posted": "2026-11-10",
+"region": "Paris / France",
+"seed": true,
+"skey": "Withings#workable#withings",
+"source": "workable",
+"tier": "2",
+"title": "Stage - Ingénieur Développement Mécanique (H/F)",
+"url": "https://apply.workable.com/withings/j/98B082B561/"
+},
 "b47cfdd993a2046b": {
 "category": "IA & Data",
 "company": "NVIDIA",
@@ -13322,6 +14452,26 @@
 "tier": "1",
 "title": "Software Engineering Intern",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Software-Engineering-Intern_JR2030226"
+},
+"b49ceb4075bec270": {
+"category": "Fintech & Assurance",
+"company": "Bitpanda",
+"cycle": "Stage",
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Vienna",
+"id": "b49ceb4075bec270",
+"key": "bitpanda-5055922101",
+"level": "B",
+"location": "Vienna, Vienna, Austria",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Bitpanda#greenhouse#bitpanda",
+"source": "greenhouse",
+"tier": "2",
+"title": "Intern, Engineering",
+"url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5055922101"
 },
 "b4d8b4cfdca97e33": {
 "category": "Mobilité, Énergie & Climat",
@@ -13428,7 +14578,7 @@
 "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Prague-Czech-Republic/Technical-Intern-I_2028373"
 },
 "b75cada6ab3e83fe": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Stripe",
 "cycle": "Summer",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -13639,7 +14789,7 @@
 "url": "https://www.amazon.jobs/en/jobs/10589659/aws-commercial-sales-internship"
 },
 "bd9eccf1629e4288": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Stripe",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -13665,7 +14815,11 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
-"start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -13832,6 +14986,31 @@
 "title": "Data Center Technician - 2027 Internship ",
 "url": "https://www.amazon.jobs/en/jobs/10567770/data-center-technician-2027-internship"
 },
+"bee27d49f72167d4": {
+"category": "SaaS B2B",
+"company": "Brevo",
+"cycle": "Stage",
+"details": {
+"start": "2027-05",
+"team": "Sales & BizDev"
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Paris",
+"id": "bee27d49f72167d4",
+"key": "cf2edccc-5591-4a09-aa9a-61d61e58b594",
+"level": "A",
+"location": "Paris, France",
+"missing": 0,
+"posted": "2026-11-19",
+"region": "Paris / France",
+"seed": true,
+"skey": "Brevo#lever#brevo",
+"source": "lever",
+"text_saved": true,
+"tier": "1",
+"title": "Inbound SDR Intern",
+"url": "https://jobs.lever.co/brevo/cf2edccc-5591-4a09-aa9a-61d61e58b594"
+},
 "bf0426beb691bd8c": {
 "category": "SaaS B2B",
 "company": "Salesforce",
@@ -13887,6 +15066,33 @@
 "tier": "1",
 "title": "Stage - Chargé de Communication Globale (x/f/m) - janvier 2027",
 "url": "https://jobs.ashbyhq.com/doctolib/0051914f-d7bf-4ceb-8c1f-d382560454b0"
+},
+"bf9393b81e281d9b": {
+"category": "IA & Data",
+"company": "Cohere",
+"cycle": "Stage",
+"details": {
+"documents": [
+"CV"
+],
+"duration": "4 mois",
+"team": "People & RH"
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Toronto",
+"id": "bf9393b81e281d9b",
+"key": "36d1f52f-8270-4652-adf5-5303a0ff341b",
+"level": "B",
+"location": "Canada",
+"missing": 0,
+"posted": "2026-05-13",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "Cohere#ashby#cohere",
+"source": "ashby",
+"tier": "1",
+"title": "Machine Learning Intern/Co-op  (Winter 2027)",
+"url": "https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b"
 },
 "bf9b09f74b9f137d": {
 "category": "SaaS B2B",
@@ -14229,6 +15435,29 @@
 "tier": "2",
 "title": "Intern Retail Global HQ",
 "url": "https://jobs.smartrecruiters.com/deliveryhero/744000155970319"
+},
+"c3b1a19311f9d1c6": {
+"category": "SaaS B2B",
+"company": "Pigment",
+"cycle": "Stage",
+"details": {
+"team": "People & RH"
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Paris",
+"id": "c3b1a19311f9d1c6",
+"key": "d29b429b-81a5-43f1-abe3-344b8defea7a",
+"level": "B",
+"location": "Paris",
+"missing": 0,
+"posted": "2025-09-19",
+"region": "Paris / France",
+"seed": true,
+"skey": "Pigment#lever#pigment",
+"source": "lever",
+"tier": "1",
+"title": "Internship - Software Engineer (Back, Fullstack)",
+"url": "https://jobs.lever.co/pigment/d29b429b-81a5-43f1-abe3-344b8defea7a"
 },
 "c54fb8834dab535d": {
 "category": "SaaS B2B",
@@ -14673,11 +15902,32 @@
 "title": "Software Engineering Intern (2027 Start) - Aarhus",
 "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8133710002"
 },
+"cc50bfc7b294f660": {
+"category": "HealthTech",
+"company": "Withings",
+"cycle": "Stage",
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Issy-les-Moulineaux",
+"id": "cc50bfc7b294f660",
+"key": "5F42029A85",
+"level": "B",
+"location": "Issy-les-Moulineaux",
+"missing": 0,
+"posted": "2026-02-27",
+"region": "Paris / France",
+"seed": true,
+"skey": "Withings#workable#withings",
+"source": "workable",
+"tier": "2",
+"title": "Stage - Ingénieur Mécatronique/Industrialisation (H/F)",
+"url": "https://apply.workable.com/withings/j/5F42029A85/"
+},
 "cd54d4e7f0db030b": {
 "category": "Gaming, Média & Conso",
 "company": "Believe",
 "cycle": "Stage",
 "details": {
+"start": "2027-01",
 "team": "Sales & BizDev"
 },
 "details_tried": true,
@@ -14697,6 +15947,33 @@
 "tier": "1",
 "title": "Werkstudent Editorial & Marketing Partnerships (W/M/D)",
 "url": "https://jobs.smartrecruiters.com/believe/744000159671650"
+},
+"cddc25d32fe893be": {
+"category": "SaaS B2B",
+"company": "Didomi",
+"cycle": "Stage",
+"details": {
+"team": "Marketing & Growth",
+"tests": [
+"Case study"
+]
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Paris",
+"id": "cddc25d32fe893be",
+"key": "004ce640-13e4-41d2-850d-bd4581a956e8",
+"level": "A",
+"location": "Paris,France",
+"missing": 0,
+"posted": "2026-11-23",
+"region": "Paris / France",
+"seed": true,
+"skey": "Didomi#lever#didomi",
+"source": "lever",
+"text_saved": true,
+"tier": "2",
+"title": "Marketing Coordinator Intern",
+"url": "https://jobs.lever.co/didomi/004ce640-13e4-41d2-850d-bd4581a956e8"
 },
 "ce75a1360f1c49c5": {
 "category": "Marketplace & E-commerce",
@@ -14731,7 +16008,11 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
-"start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -14895,6 +16176,33 @@
 "title": "Manufacturing Automation Solution Intern - 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shenzhen/Manufacturing-Automation-Solution-Intern---2027_JR2028280"
 },
+"d0326d9692e851b2": {
+"category": "Fintech & Assurance",
+"company": "Shine",
+"cycle": "Stage",
+"details": {
+"documents": [
+"CV"
+],
+"start": "2027-08",
+"team": "Marketing & Growth"
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Paris",
+"id": "d0326d9692e851b2",
+"key": "ca19abe9-af09-48ea-9344-17edfb09563c",
+"level": "B",
+"location": "Copenhagen, Denmark",
+"missing": 0,
+"posted": "2025-05-15",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Shine#teamtailor#shine",
+"source": "teamtailor",
+"tier": "2",
+"title": "Regnskabspraktikant 2027",
+"url": "https://careers.shine.co/jobs/5935508-regnskabspraktikant-2027"
+},
 "d1338e8111c7392c": {
 "category": "Gaming, Média & Conso",
 "company": "Pinterest",
@@ -14949,6 +16257,11 @@
 ],
 "duration": "6 mois",
 "no_sponsorship": true,
+"start": "2027-09",
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -15142,7 +16455,7 @@
 "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Mclean/Summer-2027-Intern---Sales-Development--Public-Sector_JR360458-1"
 },
 "d71db18fd9f88b36": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Mollie",
 "cycle": "Stage",
 "details": {
@@ -15231,6 +16544,12 @@
 "cycle": "Stage",
 "details": {
 "duration": "12 mois",
+"start": "2027-09",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -15253,6 +16572,56 @@
 "tier": "1",
 "title": "Program Manager Working Student 2027",
 "url": "https://www.amazon.jobs/en/jobs/10562381/program-manager-working-student-2027"
+},
+"d7d2cb56a59a29f1": {
+"category": "IA & Data",
+"company": "Scale AI",
+"cycle": "Summer",
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "San Francisco",
+"id": "d7d2cb56a59a29f1",
+"key": "scaleai-4730834005",
+"level": "B",
+"location": "Doha, Qatar ",
+"missing": 0,
+"posted": "2026-09-14",
+"region": "Autre / NC",
+"seed": true,
+"skey": "Scale AI#greenhouse#scaleai",
+"source": "greenhouse",
+"tier": "1",
+"title": "Software Engineering Intern (Summer 2027) ",
+"url": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005"
+},
+"d8153f4eea624965": {
+"category": "Paiement",
+"company": "Satispay",
+"cycle": "Stage",
+"details": {
+"languages": [
+"italien"
+],
+"study": [
+"dernière année"
+],
+"team": "Strategy & BizOps"
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Milan",
+"id": "d8153f4eea624965",
+"key": "5c4290cf-9588-4cd5-a7b3-f379376b35c2",
+"level": "A",
+"location": "Milan, Italy",
+"missing": 0,
+"posted": "2026-11-30",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Satispay#ashby#satispay",
+"source": "ashby",
+"text_saved": true,
+"tier": "2",
+"title": "Revenue Operations Intern",
+"url": "https://jobs.ashbyhq.com/satispay/5c4290cf-9588-4cd5-a7b3-f379376b35c2"
 },
 "d828a2a575a35830": {
 "category": "IA & Data",
@@ -15282,6 +16651,11 @@
 "duration": "3–6 mois",
 "no_sponsorship": true,
 "start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -15565,7 +16939,7 @@
 "url": "https://jobs.ashbyhq.com/doctolib/450e24c0-03c4-4ab3-b0a7-030c0ced94d4"
 },
 "dd98b3f03f4642eb": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Payplug",
 "cycle": "Stage",
 "details": {
@@ -15802,6 +17176,26 @@
 "title": "Operations Performance - Internship",
 "url": "https://careers.wakam.com/jobs/8807484-operations-performance-internship"
 },
+"e09e44e34bf62b35": {
+"category": "HealthTech",
+"company": "Withings",
+"cycle": "Stage",
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Issy-les-Moulineaux",
+"id": "e09e44e34bf62b35",
+"key": "9DA2AC12DB",
+"level": "B",
+"location": "Issy-les-Moulineaux",
+"missing": 0,
+"posted": "2026-10-28",
+"region": "Paris / France",
+"seed": true,
+"skey": "Withings#workable#withings",
+"source": "workable",
+"tier": "2",
+"title": "Stage - Ingénieur.e SQA Python, banc de test physique - H/F",
+"url": "https://apply.workable.com/withings/j/9DA2AC12DB/"
+},
 "e0a633851de83638": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -15810,6 +17204,11 @@
 "duration": "3–6 mois",
 "no_sponsorship": true,
 "start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -15867,7 +17266,11 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
-"start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -16020,6 +17423,27 @@
 "title": "Software Engineer Intern 2027 (USA)",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7838577"
 },
+"e348d88c52d66bf0": {
+"category": "Deeptech & Hardware",
+"company": "Exotec",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Lille",
+"id": "e348d88c52d66bf0",
+"key": "0F2FD59603",
+"level": "B",
+"location": "Lille, Hauts-de-France, France",
+"missing": 0,
+"posted": "2026-10-09",
+"region": "Paris / France",
+"seed": true,
+"skey": "Exotec#workable#exotec",
+"source": "workable",
+"tier": "1",
+"title": "Stage - Hardware Robotics - 2027",
+"url": "https://apply.workable.com/exotec/j/0F2FD59603/"
+},
 "e38f054a8271a218": {
 "category": "SaaS B2B",
 "company": "Adobe",
@@ -16150,6 +17574,11 @@
 ],
 "no_sponsorship": true,
 "start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième"
 ],
@@ -16311,6 +17740,11 @@
 ],
 "no_sponsorship": true,
 "start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième"
 ],
@@ -16344,6 +17778,11 @@
 ],
 "no_sponsorship": true,
 "start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième"
 ],
@@ -16375,6 +17814,7 @@
 "CV"
 ],
 "duration": "24 sem.",
+"start": "2026-12",
 "team": "Strategy & BizOps"
 },
 "details_tried": true,
@@ -16401,6 +17841,7 @@
 "cycle": "Stage",
 "details": {
 "duration": "6 mois",
+"start": "2026-04",
 "study": [
 "césure / gap year"
 ],
@@ -16455,6 +17896,27 @@
 "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
 "url": "https://www.amazon.jobs/en/jobs/10575610/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
 },
+"e980b608e4a55548": {
+"category": "Deeptech & Hardware",
+"company": "Exotec",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Lille",
+"id": "e980b608e4a55548",
+"key": "BFF98D9B17",
+"level": "B",
+"location": "Lille, Hauts-de-France, France",
+"missing": 0,
+"posted": "2026-11-09",
+"region": "Paris / France",
+"seed": true,
+"skey": "Exotec#workable#exotec",
+"source": "workable",
+"tier": "1",
+"title": "Stage Achat - 2027",
+"url": "https://apply.workable.com/exotec/j/BFF98D9B17/"
+},
 "e9fc37644e04c415": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -16463,6 +17925,11 @@
 "duration": "3–6 mois",
 "no_sponsorship": true,
 "start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -16544,6 +18011,12 @@
 "cycle": "Stage",
 "details": {
 "duration": "3–6 mois",
+"start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "dernière année"
 ],
@@ -16781,6 +18254,11 @@
 "duration": "3–6 mois",
 "no_sponsorship": true,
 "start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -16955,7 +18433,11 @@
 "country": "Allemagne",
 "duration": "3–6 mois",
 "no_sponsorship": true,
-"start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -17139,7 +18621,7 @@
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211"
 },
 "f167d8474fdb453a": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "PayPal",
 "cycle": "Summer",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -17337,6 +18819,7 @@
 "cycle": "Stage",
 "details": {
 "duration": "6 mois",
+"start_flexible": true,
 "team": "Data & Analytics"
 },
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -17403,6 +18886,27 @@
 "title": "R&D Partnerships & Funded Projects Intern M/F",
 "url": "https://jobs.lever.co/alice-bob/9ffcdef9-df77-43f2-b46f-ebfb5a6066ca"
 },
+"f4505d72074c9a1d": {
+"category": "HealthTech",
+"company": "Withings",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Issy-les-Moulineaux",
+"id": "f4505d72074c9a1d",
+"key": "CD9C1E1B0B",
+"level": "A",
+"location": "Issy-les-Moulineaux",
+"missing": 0,
+"posted": "2026-11-04",
+"region": "Paris / France",
+"seed": true,
+"skey": "Withings#workable#withings",
+"source": "workable",
+"tier": "2",
+"title": "Stage - Brand Marketing & Communications (H/F)",
+"url": "https://apply.workable.com/withings/j/CD9C1E1B0B/"
+},
 "f4bb622857f8bec4": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -17411,6 +18915,11 @@
 "duration": "3–6 mois",
 "no_sponsorship": true,
 "start": "2027-01",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -17507,7 +19016,7 @@
 "url": "https://job-boards.greenhouse.io/shifttechnology/jobs/8014553003"
 },
 "f63a46d709fa2a35": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Stripe",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -17552,7 +19061,7 @@
 "url": "https://jobs.smartrecruiters.com/deliveryhero/744000151793969"
 },
 "f6e638368b6403a3": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Stripe",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -17598,7 +19107,11 @@
 "details": {
 "duration": "3–6 mois",
 "no_sponsorship": true,
-"start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "année pénultième",
 "dernière année"
@@ -17623,7 +19136,7 @@
 "url": "https://www.amazon.jobs/en/jobs/10488163/operations-logistics-internship-amazon-logistics"
 },
 "f7ed1cbfae833331": {
-"category": "Fintech & Assurance",
+"category": "Paiement",
 "company": "Sunday",
 "cycle": "Stage",
 "details": {
@@ -17797,6 +19310,12 @@
 "allemand"
 ],
 "no_sponsorship": true,
+"start": "2026-12",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "année pénultième"
 ],
@@ -17850,6 +19369,29 @@
 "tier": "1",
 "title": "Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027",
 "url": "https://www.amazon.jobs/en/jobs/10575606/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
+},
+"f98ba96dd5ec139a": {
+"category": "IA & Data",
+"company": "Perplexity",
+"cycle": "Stage",
+"details": {
+"duration": "12–24 sem."
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "San Francisco",
+"id": "f98ba96dd5ec139a",
+"key": "9246cf02-26fd-4ae8-90c5-639c6e85e9e2",
+"level": "B",
+"location": "Belgrade",
+"missing": 0,
+"posted": "2026-01-13",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Perplexity#ashby#perplexity",
+"source": "ashby",
+"tier": "1",
+"title": "Internship - Search Machine Learning Engineer",
+"url": "https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2"
 },
 "f9993dfcf710b87f": {
 "category": "SaaS B2B",
@@ -17920,6 +19462,27 @@
 "title": "Research Intern, World Models and Synthetic Data for Autonomous Driving - Summer 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--World-Models-and-Synthetic-Data-for-Autonomous-Driving---Summer-2027_JR2026839-1"
 },
+"fb182ae54cca11d0": {
+"category": "IA & Data",
+"company": "Doctrine",
+"cycle": "Stage",
+"details": {},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Paris",
+"id": "fb182ae54cca11d0",
+"key": "97e22df3-40b3-4aa9-b1d5-9225db256e45",
+"level": "B",
+"location": "Paris",
+"missing": 0,
+"posted": "2026-09-29",
+"region": "Paris / France",
+"seed": true,
+"skey": "Doctrine#lever#doctrine",
+"source": "lever",
+"tier": "1",
+"title": "STAGE - Junior SRE (Foundation squad)",
+"url": "https://jobs.lever.co/doctrine/97e22df3-40b3-4aa9-b1d5-9225db256e45"
+},
 "fb701a5ffa312f0c": {
 "category": "SaaS B2B",
 "company": "Cisco",
@@ -17960,6 +19523,32 @@
 "title": "System Software Engineer Intern - Autonomous Vehicles – 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/System-Software-Engineer-Intern---Autonomous-Vehicles---2027_JR2028135"
 },
+"fb9ca54e93b24278": {
+"category": "Paiement",
+"company": "Satispay",
+"cycle": "Stage",
+"details": {
+"languages": [
+"italien"
+],
+"team": "People & RH"
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "Milan",
+"id": "fb9ca54e93b24278",
+"key": "dfa1807b-5dd2-47c1-a83c-8316c2082e29",
+"level": "B",
+"location": "Milan, Italy",
+"missing": 0,
+"posted": "2026-11-26",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Satispay#ashby#satispay",
+"source": "ashby",
+"tier": "2",
+"title": "People Experience & Development Intern",
+"url": "https://jobs.ashbyhq.com/satispay/dfa1807b-5dd2-47c1-a83c-8316c2082e29"
+},
 "fba79502e7934148": {
 "category": "Mobilité, Énergie & Climat",
 "company": "Heetch",
@@ -17997,6 +19586,11 @@
 "allemand"
 ],
 "no_sponsorship": true,
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-09"
+],
 "study": [
 "dernière année"
 ],
@@ -18092,6 +19686,12 @@
 "cycle": "Stage",
 "details": {
 "duration": "3–6 mois",
+"start": "2027-07",
+"start_flexible": true,
+"start_window": [
+"2027-01",
+"2027-07"
+],
 "study": [
 "dernière année"
 ],
@@ -18113,6 +19713,29 @@
 "tier": "1",
 "title": "Operations Intern - Région Nord - Start Date 2027",
 "url": "https://www.amazon.jobs/en/jobs/10492799/operations-intern-region-nord-start-date-2027"
+},
+"fd87586ead88c9bd": {
+"category": "IA & Data",
+"company": "Perplexity",
+"cycle": "Stage",
+"details": {
+"duration": "12–24 sem."
+},
+"first_seen": "2026-12-01T22:00:16+00:00",
+"hq": "San Francisco",
+"id": "fd87586ead88c9bd",
+"key": "71168628-1998-47d3-87a9-be7bc56a430d",
+"level": "B",
+"location": "London",
+"missing": 0,
+"posted": "2026-04-08",
+"region": "London / UK",
+"seed": true,
+"skey": "Perplexity#ashby#perplexity",
+"source": "ashby",
+"tier": "1",
+"title": "Internship - Search Machine Learning Engineer",
+"url": "https://jobs.ashbyhq.com/Perplexity/71168628-1998-47d3-87a9-be7bc56a430d"
 },
 "fdaaddd5b12a4721": {
 "category": "SaaS B2B",
@@ -18236,6 +19859,7 @@
 "details": {
 "country": "France",
 "duration": "6 mois",
+"start": "2027-01",
 "study": [
 "dernière année"
 ],
@@ -18343,38 +19967,54 @@
 }
 },
 "last_deep": "2026-12-01T21:30:38+00:00",
-"last_full": "2026-12-01T21:30:38+00:00",
+"last_full": "2026-12-01T22:00:16+00:00",
 "schema": 1,
 "sources": {
 "Adobe#workday#adobe.wd5/external_experienced": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
-"max_raw": 268,
-"raw": 268
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 269,
+"raw": 269
 },
 "Adyen#greenhouse#adyen": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 239,
 "raw": 239
+},
+"Agicap#lever#agicap": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 22,
+"raw": 22
 },
 "Airbnb#greenhouse#airbnb": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 191,
 "raw": 191
+},
+"Airwallex#ashby#airwallex": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 513,
+"raw": 513
 },
 "Akeneo#teamtailor#akeneo": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 7,
 "raw": 7
 },
@@ -18382,15 +20022,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 143,
 "raw": 143
+},
+"Aleph Alpha#ashby#alephalpha": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 4,
+"raw": 4
 },
 "Algolia#greenhouse#algolia": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 27,
 "raw": 27
 },
@@ -18398,7 +20046,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 44,
 "raw": 44
 },
@@ -18406,7 +20054,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 30,
 "raw": 30
 },
@@ -18414,7 +20062,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 244,
 "raw": 244
 },
@@ -18422,7 +20070,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -18430,15 +20078,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 640,
 "raw": 640
+},
+"Attio#ashby#attio": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 22,
+"raw": 22
 },
 "Back Market#ashby#backmarket": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 27,
 "raw": 27
 },
@@ -18446,31 +20102,63 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 22,
 "raw": 22
+},
+"Bitpanda#greenhouse#bitpanda": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 40,
+"raw": 40
 },
 "BlaBlaCar#lever#blablacar": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 8,
 "raw": 8
+},
+"Black Forest Labs#ashby#black-forest-labs": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 19,
+"raw": 19
 },
 "Botify#teamtailor#botify": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 17,
 "raw": 17
+},
+"Brevo#lever#brevo": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 17,
+"raw": 17
+},
+"Bridge#teamtailor#bridge": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 3,
+"raw": 3
 },
 "Canva#smartrecruiters#canva": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 33,
 "raw": 33
 },
@@ -18478,7 +20166,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 256,
 "raw": 256
 },
@@ -18486,7 +20174,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -18496,21 +20184,38 @@
 "fails": 0,
 "last_ok": "2026-12-01T21:30:38+00:00",
 "max_raw": 1348,
-"raw": 1348
+"raw": 1348,
+"suspect": 1
 },
 "Cloudflare#greenhouse#cloudflare": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 534,
 "raw": 534
+},
+"Cohere#ashby#cohere": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 119,
+"raw": 119
+},
+"Contentful#greenhouse#contentful": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 48,
+"raw": 48
 },
 "Contentsquare#lever#contentsquare": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 26,
 "raw": 26
 },
@@ -18518,7 +20223,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 12,
 "raw": 12
 },
@@ -18526,31 +20231,39 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
-"max_raw": 885,
-"raw": 885
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 886,
+"raw": 886
 },
 "Datadog#greenhouse#datadog": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 388,
-"raw": 388
+"raw": 387
 },
 "Dataiku#greenhouse#dataiku": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 15,
 "raw": 15
+},
+"DeepL#ashby#deepl": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 10,
+"raw": 10
 },
 "Deezer#teamtailor#deezer": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 15,
 "raw": 15
 },
@@ -18558,23 +20271,39 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 787,
 "raw": 787
+},
+"Didomi#lever#didomi": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 4,
+"raw": 4
 },
 "Doctolib#ashby#doctolib": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 146,
 "raw": 146
+},
+"Doctrine#lever#doctrine": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 42,
+"raw": 42
 },
 "Dropbox#greenhouse#dropbox": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 53,
 "raw": 53
 },
@@ -18582,31 +20311,87 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 34,
 "raw": 34
+},
+"Ebury#greenhouse#ebury": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 175,
+"raw": 175
 },
 "Elastic#greenhouse#elastic": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 364,
 "raw": 364
+},
+"ElevenLabs#ashby#elevenlabs": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 107,
+"raw": 107
+},
+"Exotec#workable#exotec": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 65,
+"raw": 65
 },
 "Figma#greenhouse#figma": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 137,
 "raw": 137
+},
+"Giskard#workable#giskard": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 1,
+"raw": 1
+},
+"Glean#greenhouse#gleanwork": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 113,
+"raw": 113
+},
+"GoCardless#greenhouse#gocardless": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 21,
+"raw": 21
+},
+"Gong#greenhouse#gongio": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 80,
+"raw": 80
 },
 "Gorgias#ashby#gorgias": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 15,
 "raw": 15
 },
@@ -18614,23 +20399,39 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 26,
 "raw": 26
+},
+"Harvey#ashby#harvey": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 378,
+"raw": 378
 },
 "Heetch#lever#heetch": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 31,
 "raw": 31
+},
+"Helsing#greenhouse#helsing": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 172,
+"raw": 172
 },
 "Hiflow#recruitee#hiflow": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -18638,7 +20439,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -18646,15 +20447,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 26,
 "raw": 26
+},
+"Hugging Face#workable#huggingface": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 9,
+"raw": 9
 },
 "Indy#teamtailor#indy": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -18662,7 +20471,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 132,
 "raw": 132
 },
@@ -18670,7 +20479,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 33,
 "raw": 33
 },
@@ -18678,23 +20487,39 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 19,
 "raw": 19
+},
+"Legora#ashby#legora": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 336,
+"raw": 336
 },
 "Livestorm#recruitee#livestorm": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 2,
 "raw": 2
+},
+"Lovable#ashby#lovable": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 77,
+"raw": 77
 },
 "Malt#lever#malt": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 33,
 "raw": 33
 },
@@ -18702,7 +20527,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -18710,7 +20535,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -18718,7 +20543,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 23,
 "raw": 23
 },
@@ -18726,7 +20551,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 14,
 "raw": 14
 },
@@ -18734,7 +20559,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 48,
 "raw": 48
 },
@@ -18742,15 +20567,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 425,
-"raw": 425
+"raw": 424
 },
 "Monzo#greenhouse#monzo": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 61,
 "raw": 61
 },
@@ -18758,7 +20583,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -18768,13 +20593,14 @@
 "fails": 0,
 "last_ok": "2026-12-01T21:30:38+00:00",
 "max_raw": 2000,
-"raw": 2000
+"raw": 2000,
+"suspect": 1
 },
 "Nabla#ashby#nabla": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -18782,7 +20608,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 178,
 "raw": 178
 },
@@ -18790,7 +20616,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 367,
 "raw": 367
 },
@@ -18798,15 +20624,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 867,
-"raw": 867
+"raw": 865
 },
 "Ornikar#teamtailor#ornikar": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -18814,7 +20640,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -18822,7 +20648,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 34,
 "raw": 34
 },
@@ -18830,7 +20656,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 9,
 "raw": 9
 },
@@ -18838,15 +20664,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 393,
-"raw": 393
+"raw": 290
 },
 "Payplug#teamtailor#payplug": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 12,
 "raw": 12
 },
@@ -18854,31 +20680,71 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 205,
 "raw": 205
+},
+"Perplexity#ashby#perplexity": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 148,
+"raw": 148
 },
 "Photoroom#ashby#photoroom": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 7,
 "raw": 7
+},
+"Pigment#lever#pigment": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 124,
+"raw": 124
 },
 "Pinterest#greenhouse#pinterest": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 157,
-"raw": 157
+"raw": 156
+},
+"Pleo#ashby#pleo": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 24,
+"raw": 24
+},
+"Poolside#ashby#poolside": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 4,
+"raw": 4
+},
+"Powens#teamtailor#powens": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 3,
+"raw": 3
 },
 "Qonto#ashby#qonto": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 69,
 "raw": 69
 },
@@ -18888,13 +20754,30 @@
 "fails": 0,
 "last_ok": "2026-12-01T21:30:38+00:00",
 "max_raw": 1547,
-"raw": 1547
+"raw": 1547,
+"suspect": 1
+},
+"Satispay#ashby#satispay": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 79,
+"raw": 79
+},
+"Scale AI#greenhouse#scaleai": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 160,
+"raw": 160
 },
 "ServiceNow#smartrecruiters#servicenow": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 956,
 "raw": 956
 },
@@ -18902,15 +20785,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 11,
 "raw": 11
+},
+"Shine#teamtailor#shine": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 32,
+"raw": 32
 },
 "Shippeo#smartrecruiters#shippeo": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -18918,7 +20809,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 36,
 "raw": 36
 },
@@ -18926,15 +20817,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
-"max_raw": 383,
-"raw": 383
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 384,
+"raw": 384
 },
 "Sorare#ashby#sorare": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -18942,31 +20833,63 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 0,
 "raw": 0
+},
+"Spotify#lever#spotify": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 105,
+"raw": 105
 },
 "Stripe#greenhouse#stripe": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
-"max_raw": 764,
-"raw": 764
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 765,
+"raw": 765
+},
+"SumUp#greenhouse#sumup": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 351,
+"raw": 351
+},
+"Sumeria (Lydia)#teamtailor#lydiasolutions": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 9,
+"raw": 9
 },
 "Sunday#teamtailor#sunday": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 13,
 "raw": 13
+},
+"Swan#teamtailor#swanio": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 32,
+"raw": 32
 },
 "Sweep#teamtailor#sweep": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -18974,23 +20897,39 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 23,
 "raw": 23
+},
+"Synthesia#ashby#synthesia": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 22,
+"raw": 22
 },
 "Tomorro#teamtailor#tomorro": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 10,
 "raw": 10
+},
+"TrueLayer#ashby#truelayer": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 5,
+"raw": 5
 },
 "Twilio#greenhouse#twilio": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 114,
 "raw": 114
 },
@@ -18998,7 +20937,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 226,
 "raw": 226
 },
@@ -19006,7 +20945,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -19014,7 +20953,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 41,
 "raw": 41
 },
@@ -19022,7 +20961,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 12,
 "raw": 12
 },
@@ -19030,7 +20969,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 108,
 "raw": 108
 },
@@ -19038,31 +20977,55 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 5,
 "raw": 5
+},
+"Wayve#ashby#wayve": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 150,
+"raw": 150
 },
 "Wise#smartrecruiters#wise": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 409,
 "raw": 409
+},
+"Withings#workable#withings": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 34,
+"raw": 34
 },
 "Workday#workday#workday.wd5/Workday": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
-"max_raw": 331,
-"raw": 331
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 333,
+"raw": 333
+},
+"Younited#lever#younited": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 11,
+"raw": 11
 },
 "Yousign#teamtailor#yousign": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 21,
 "raw": 21
 },
@@ -19070,9 +21033,17 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T21:30:38+00:00",
+"last_ok": "2026-12-01T22:00:16+00:00",
 "max_raw": 22,
 "raw": 22
+},
+"n8n#ashby#n8n": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-01T22:00:16+00:00",
+"max_raw": 87,
+"raw": 87
 }
 }
 }
