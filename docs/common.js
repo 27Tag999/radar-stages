@@ -76,7 +76,7 @@ function offerRow(j, opts = {}) {
     ${logo(j.company)}
     <span><span class="firm">${esc(j.company)}</span>${isNew(j) ? '<span class="new">nouveau</span>' : ""}${app ? `<span class="st ${STATUS_CLS[app.status]}">${esc(app.status)}</span>` : ""}
       <span class="t">${esc(j.title)}</span>${opts.meta === false ? "" : `<span class="meta">${esc(meta)}</span>`}</span>
-    <span class="right"><span class="el ${eligOf(j)}">${ELIG[eligOf(j)]}</span>
+    <span class="right"><span class="el ${eligOf(j)}">${(j.elig || {}).early && eligOf(j) === "check" ? "Sans doute trop tôt" : ELIG[eligOf(j)]}</span>
       ${dl != null && dl >= 0 ? `<span class="dl ${dl <= 3 ? "urgent" : ""}">deadline ${dl === 0 ? "aujourd'hui" : "J-" + dl}</span>` : `<span class="when">${whenLabel(j)}</span>`}</span>
   </a>`;
 }

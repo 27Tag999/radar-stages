@@ -8,7 +8,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230e0d0b'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23ece7de' stroke-width='1.6'/><circle cx='16' cy='16' r='2.4' fill='%23ece7de'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612013">
+<link rel="stylesheet" href="style.css?v=202612014">
 </head>
 <body>
 <header>
@@ -41,7 +41,7 @@
 <dialog id="cdlg"></dialog>
 <input type="file" id="importfile" accept=".xlsx,.xls,.csv" hidden>
 
-<script src="common.js?v=202612013"></script>
+<script src="common.js?v=202612014"></script>
 <script>
 /* ============================================================ state */
 let VIEW = "home";
@@ -88,9 +88,11 @@ function list(key, jobs, opts = {}) {
     ${jobs.length > lim ? `<button class="more" data-more="${key}">Afficher les ${jobs.length - lim} autres</button>` : ""}</div>`
     : `<p class="empty">${opts.empty || "Aucune offre pour l'instant."}</p>`;
 }
-function eligSplit(key, jobs) {  // eligible + to check first, non-eligible folded away
-  const good = jobs.filter(j => eligOf(j) !== "no"), bad = jobs.filter(j => eligOf(j) === "no");
+const isEarly = j => eligOf(j) === "check" && (j.elig || {}).early;
+function eligSplit(key, jobs) {  // eligible + to check first; "probably too early" and non-eligible folded away
+  const good = jobs.filter(j => eligOf(j) !== "no" && !isEarly(j)), early = jobs.filter(isEarly), bad = jobs.filter(j => eligOf(j) === "no");
   return list(key, good, {empty: "Aucune offre éligible ou à vérifier avec ces filtres."})
+    + (early.length ? `<details class="fold"><summary>Probablement trop tôt (${early.length}) — aucune date écrite, publiées bien avant ta césure</summary>${list(key + "-early", early)}</details>` : "")
     + (bad.length ? `<details class="fold"><summary>Non éligibles (${bad.length})</summary>${list(key + "-no", bad)}</details>` : "");
 }
 const countries = jobs => [...new Set(jobs.map(j => j.country).filter(c => c && c !== "Plusieurs pays"))].sort();
@@ -113,7 +115,7 @@ function vHome() {
     .sort((a, b) => a.deadline.localeCompare(b.deadline)).slice(0, 5);
   const h = new Date().getHours(), name = (DATA.profile || {}).first_name;
   const hello = (h < 6 ? "Bonne nuit" : h < 18 ? "Bonjour" : "Bonsoir") + (name ? `, ${esc(name)}` : "");
-  const st = biz.filter(j => j.section === "startup" && eligOf(j) !== "no"), bt = biz.filter(j => j.section === "bigtech" && eligOf(j) !== "no");
+  const st = biz.filter(j => j.section === "startup" && eligOf(j) !== "no" && !isEarly(j)), bt = biz.filter(j => j.section === "bigtech" && eligOf(j) !== "no" && !isEarly(j));
   const bySector = SECTORS.map(s => [s, st.filter(j => j.category === s).length]).filter(([, n]) => n).sort((a, b) => b[1] - a[1]);
   const mini = (href, a, b, right) => `<li><a href="${esc(href)}" ${href.startsWith("http") ? 'target="_blank" rel="noopener"' : ""} style="flex:1;min-width:0">${a}<div class="sub">${b}</div></a>${right}</li>`;
   $("v-home").innerHTML = `

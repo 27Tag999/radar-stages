@@ -34,7 +34,7 @@ OFFERS_DIR = os.path.join(ROOT, "docs", "offers")
 MISSING_BEFORE_CLOSED = 3     # scans in a row without the posting before we call it closed
 KEEP_CLOSED_DAYS = 30
 SCHEMA = 1                    # bump when sources change a lot, to re-seed silently once
-DETAILS_V = 2                 # bump when details.analyze() improves, to re-read saved descriptions once
+DETAILS_V = 3                # bump when details.analyze() improves, to re-read saved descriptions once
 
 
 def load_config():
@@ -369,8 +369,9 @@ def notify_new(cfg, new, cibles):
         sec = section(jj, cibles)
         if sec == "autre" or j.get("region") not in cfg.get("notify_regions", ["Paris / France", "London / UK", "Autre / NC"]):
             continue  # rest of Europe: on the site, but no ping (e.g. Amazon ops internships in every EU warehouse)
-        e = evaluate(jj, prof)["status"]
-        if e == "no":
+        ev = evaluate(jj, prof)
+        e = ev["status"]
+        if e == "no" or ev.get("early"):
             continue  # wrong dates, language, graduation year...: on the site ("Non éligibles"), never on Telegram
         fam, _ = domain(jj)
         link = f"{base}offre.html?id={j['id']}" if base and j.get("text_saved") else j["url"]

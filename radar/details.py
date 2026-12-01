@@ -155,6 +155,12 @@ def analyze(text, title=""):
         spans.append(m.group(0))
         starts += _month_year(m.group(0))
     starts += _month_year(title)
+    for m in re.finditer(r"(internship|stage|praktikum|pr[áa]cticas)\s+(for|pour|en|in|f[üu]r|para)\s+[^.\n]{0,25}", t, I):
+        starts += _month_year(m.group(0))  # "end-of-study internship for January 2027"
+    if not starts and re.search(r"summer intern|summer program|summer 2027|stage d.[ée]t[ée]", t, I):
+        ys = sorted(set(re.findall(r"\b(202[7-9])\b", f"{title} {t[:3000]}")))
+        if ys:
+            starts.append((int(ys[0]), 6))  # "2027 Intern" + "join us for a summer internship"
     if not starts:  # "à partir de Mars", "Starte ab Februar": no year -> the next such month to come
         today = date.today()
         for sp in spans:
@@ -198,7 +204,8 @@ def analyze(text, title=""):
     if starts:
         y, mth = min(starts)
         d["start"] = f"{y}-{mth:02d}"
-    if re.search(r"starting (now|asap|immediately)|d[èe]s que possible|asap", low):
+    if re.search(r"starting (now|asap|immediately)|d[èe]s que possible|asap|as soon as possible|ab sofort|zum n[äa]chstm[öo]glichen"
+                 r"|incorporaci[óo]n inmediata|inmediata|immediate start|start immediately|d[ée]marrage imm[ée]diat", low):
         d["start_asap"] = True
     durs = [m for m in re.finditer(r"(\d{1,2})(?:\s*(?:to|à|-|–)\s*(\d{1,2}))?[\s-]*(month|mois|week|semaine)s?", low)
             if int(m.group(2) or m.group(1)) >= (2 if m.group(3) in ("month", "mois") else 3)]  # "1 mois" is rarely the duration
@@ -341,7 +348,7 @@ def evaluate(job, profile):
     d = job.get("details") or analyze("", job.get("title", ""))
     grad = profile.get("graduation_year", 2029)
     is_spring = job.get("cycle") == "Spring / Insight"
-    checks = []
+    checks, early = [], False
 
     def add(label, status, detail):
         checks.append({"label": label, "status": status, "detail": detail})
@@ -391,7 +398,16 @@ def evaluate(job, profile):
         else:
             add("Dates", "ok", f"Début {_fmt_month(st)}{' · ' + d['duration'] if d.get('duration') else ''} : pendant ta césure.")
     else:
-        add("Dates", "check", "Date de début non précisée." + (f" Durée : {d['duration']}." if d.get("duration") else ""))
+        dur = f" Durée : {d['duration']}." if d.get("duration") else ""
+        pub = (job.get("posted") or job.get("published") or (job.get("first_seen") or "")[:10] or "")[:7]
+        gap = (int(avail_from[:4]) * 12 + int(avail_from[5:7])) - (int(pub[:4]) * 12 + int(pub[5:7])) if len(pub) == 7 else 0
+        named_year = re.search(r"\b20(2[7-9])\b", job.get("title", ""))  # "Intern (2027)": a programme recruited well ahead
+        if gap > 4 and not named_year:  # no date written; such internships usually start 1-3 months after being posted
+            early = True
+            add("Dates", "check", f"Aucune date écrite. Publiée en {_fmt_month(pub)} : ces stages démarrent en général 1 à 3 mois après, "
+                                  f"donc probablement avant ta césure. Demande si un début en {_fmt_month(avail_from)} est possible.{dur}")
+        else:
+            add("Dates", "check", "Date de début non précisée." + dur)
 
     # 3. Languages
     spoken = {k for k, v in profile.get("languages", {}).items() if v in ("native", "fluent")}
@@ -426,14 +442,16 @@ def evaluate(job, profile):
     by = {c["label"]: c["status"] for c in checks}
     if "no" in by.values():
         status = "no"
-    elif by["Dates"] == "ok" and (by["Année de diplôme"] == "ok" or (by["Année de diplôme"] == "check" and not is_spring
-                                                                     and job.get("cycle") != "Summer")):
-        status = "eligible"  # off-cycle / 6-month internship during the gap year: the dates are what matter
+    elif by["Dates"] == "ok" and (by["Année de diplôme"] == "ok" or (by["Année de diplôme"] == "check" and not is_spring)):
+        status = "eligible"  # internship during the gap year: in tech, the dates are what matter
     else:
         status = "check"
     want = {"no": "no", "check": "check", "eligible": "ok"}[status]
     reasons = [c["detail"] for c in checks if c["status"] == want][:2]
-    return {"status": status, "reasons": reasons, "flags": flags, "checks": checks}
+    out = {"status": status, "reasons": reasons, "flags": flags, "checks": checks}
+    if early and status == "check":
+        out["early"] = True  # "probablement trop tôt": folded on the site, not sent on Telegram
+    return out
 
 
 def _fmt_month(ym):
