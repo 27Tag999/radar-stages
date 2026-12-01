@@ -6748,30 +6748,6 @@
 "title": "2027 Markets Quantitative Trading & Research Associate Program – Off-Cycle Internship - Singapore",
 "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784061"
 },
-"1690864892f9d7ef": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-11-01T16:10:34+00:00",
-"company": "Scotiabank",
-"cycle": "Stage",
-"details": {},
-"details_tried": true,
-"first_seen": "2026-10-31T02:50:15+00:00",
-"hq": "Toronto",
-"id": "1690864892f9d7ef",
-"key": "https://jobs.scotiabank.com/JFL/job/Montreal-Directeur_trice-principal_e%2C-Gestion-de-la-distribution-des-produits-de-placement-QC-H3B4G7/602007017/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"level": "B",
-"location": "",
-"missing": 3,
-"posted": null,
-"region": "Autre / NC",
-"seed": false,
-"skey": "Scotiabank#rss#https://jobs.scotiabank.com/services/rss/job/?locale=en_US&keywords=intern",
-"source": "rss",
-"tier": "3",
-"title": "Directeur.trice principal.e, Gestion de la distribution des produits de placement (Montreal, QC, CA, H3B4G7)",
-"url": "https://jobs.scotiabank.com/JFL/job/Montreal-Directeur_trice-principal_e%2C-Gestion-de-la-distribution-des-produits-de-placement-QC-H3B4G7/602007017/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS"
-},
 "16986771de04187a": {
 "category": "Banque BB",
 "company": "Nomura",
@@ -11780,6 +11756,7 @@
 },
 "27a35423722571de": {
 "category": "Banque BB",
+"close_checked": true,
 "company": "Nomura",
 "cycle": "Stage",
 "first_seen": "2026-10-05T22:24:54+00:00",
@@ -11788,7 +11765,7 @@
 "key": "1521",
 "level": "B",
 "location": "",
-"missing": 0,
+"missing": 1,
 "posted": null,
 "region": "London / UK",
 "seed": true,
@@ -18713,27 +18690,6 @@
 "title": "Insurance Summer Intern",
 "url": "https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Schaumburg---Martingale/Insurance-Summer-Intern_R_370027",
 "via": "YourFinanceJob · Summer internships"
-},
-"3f00d344a3bb0394": {
-"category": "Banque BB",
-"closed": "2026-11-01T16:10:34+00:00",
-"company": "Barclays",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "London",
-"id": "3f00d344a3bb0394",
-"key": "/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Marketing-Analyst-Summer-Internship-Programme-London_JR-0000129579",
-"level": "B",
-"location": "Canary Wharf, 1 Churchill Place",
-"missing": 3,
-"posted": "2026-09-25",
-"region": "London / UK",
-"seed": true,
-"skey": "Barclays#workday#barclays.wd3/External_Career_Site_Barclays",
-"source": "workday",
-"tier": "1",
-"title": "2027 Marketing Analyst Summer Internship Programme London",
-"url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Marketing-Analyst-Summer-Internship-Programme-London_JR-0000129579"
 },
 "3f17231fdfc18e01": {
 "category": "Autre (agrégateur)",
@@ -27705,39 +27661,6 @@
 "upgraded": true,
 "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Singapore/Intern--Sectors---SL-Transaction-Management_REQ-10122855"
 },
-"5faf013ffd440d2f": {
-"category": "Banque BB",
-"closed": "2026-11-01T16:10:34+00:00",
-"company": "Wells Fargo",
-"cycle": "Summer",
-"details": {
-"duration": "10 sem.",
-"grad_years": [
-2028
-],
-"start": "2027-06",
-"study": [
-"année pénultième"
-],
-"team": "Real Estate"
-},
-"details_tried": true,
-"first_seen": "2026-10-09T14:20:19+00:00",
-"hq": "New York",
-"id": "5faf013ffd440d2f",
-"key": "/job/CITY-OF-LONDON/EMEA-Commercial-Real-Estate-Analyst_R-571086-1",
-"level": "A",
-"location": "CITY OF LONDON,",
-"missing": 3,
-"posted": "2026-09-09",
-"region": "London / UK",
-"seed": true,
-"skey": "Wells Fargo#workday#wf.wd1/WellsFargoJobs",
-"source": "workday",
-"tier": "2",
-"title": "EMEA Commercial Real Estate Summer Analyst",
-"url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/CITY-OF-LONDON/EMEA-Commercial-Real-Estate-Analyst_R-571086-1"
-},
 "5fb896fa54c8ddcd": {
 "category": "Banque BB",
 "company": "Jefferies",
@@ -32502,27 +32425,6 @@
 "url": "https://jobs.lever.co/raine/e07652af-67ae-4d64-a2ad-6ba4b203c132",
 "via": "YourFinanceJob · Boutique advisory"
 },
-"6f31da7258fa6fa2": {
-"category": "Banque BB",
-"closed": "2026-11-01T16:10:34+00:00",
-"company": "Barclays",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "London",
-"id": "6f31da7258fa6fa2",
-"key": "/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Internal-Audit-Analyst-Summer-Internship-Programme-London_JR-0000129548",
-"level": "B",
-"location": "Canary Wharf, 1 Churchill Place",
-"missing": 3,
-"posted": "2026-09-25",
-"region": "London / UK",
-"seed": true,
-"skey": "Barclays#workday#barclays.wd3/External_Career_Site_Barclays",
-"source": "workday",
-"tier": "1",
-"title": "2027 Internal Audit Analyst Summer Internship Programme London",
-"url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Internal-Audit-Analyst-Summer-Internship-Programme-London_JR-0000129548"
-},
 "6f39a126bd5a18bc": {
 "category": "Banque BB",
 "close_checked": true,
@@ -33382,40 +33284,6 @@
 "title": "Internship, Local Corporate Banking Department",
 "url": "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/Indonesia---Jakarta/Internship--Local-Corporate-Banking-Department_10081109-WD"
 },
-"71f2a275e2c351f9": {
-"category": "Banque BB",
-"closed": "2026-11-01T16:10:34+00:00",
-"company": "Wells Fargo",
-"cycle": "Summer",
-"details": {
-"duration": "10 sem.",
-"grad_years": [
-2028
-],
-"start": "2027-06",
-"study": [
-"année pénultième"
-],
-"team": "Real Estate"
-},
-"details_tried": true,
-"first_seen": "2026-10-09T14:20:19+00:00",
-"hq": "New York",
-"id": "71f2a275e2c351f9",
-"key": "/job/CITY-OF-LONDON/EMEA-Markets-Summer-Analyst_R-570663",
-"level": "A",
-"location": "CITY OF LONDON,",
-"missing": 3,
-"posted": "2026-09-09",
-"region": "London / UK",
-"seed": true,
-"skey": "Wells Fargo#workday#wf.wd1/WellsFargoJobs",
-"source": "workday",
-"tier": "2",
-"title": "EMEA Markets Summer Analyst",
-"upgraded": true,
-"url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/CITY-OF-LONDON/EMEA-Markets-Summer-Analyst_R-570663"
-},
 "720b7ffb2de76241": {
 "category": "Boutique M&A",
 "company": "Rothschild & Co",
@@ -33555,27 +33423,6 @@
 "title": "SAP Internship | Roma [ADV]",
 "upgraded": true,
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Rome/SAP-Internship---Roma--ADV-_675808WD"
-},
-"72501734e27339b4": {
-"category": "Banque BB",
-"closed": "2026-11-01T16:10:34+00:00",
-"company": "Barclays",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "London",
-"id": "72501734e27339b4",
-"key": "/job/Knutsford-Radbroke-Hall/XMLNAME-2027-Internal-Audit-Analyst-Summer-Internship-Programme-Knutsford_JR-0000129570",
-"level": "B",
-"location": "Knutsford, Radbroke Hall",
-"missing": 3,
-"posted": "2026-09-25",
-"region": "Autre / NC",
-"seed": true,
-"skey": "Barclays#workday#barclays.wd3/External_Career_Site_Barclays",
-"source": "workday",
-"tier": "1",
-"title": "2027 Internal Audit Analyst Summer Internship Programme Knutsford",
-"url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Knutsford-Radbroke-Hall/XMLNAME-2027-Internal-Audit-Analyst-Summer-Internship-Programme-Knutsford_JR-0000129570"
 },
 "7258732673725b12": {
 "category": "Autre (agrégateur)",
@@ -37333,40 +37180,6 @@
 "title": "Off-Cycle Intern, Ecosperity (Jan - Jun 2027)",
 "url": "https://jobs.temasek.com.sg/job/Off-Cycle-Intern%2C-Ecosperity-%28Jan-Jun-2027%29-238891/1368997557/",
 "via": "YourFinanceJob · Private equity"
-},
-"7eb1225e1c6f46ff": {
-"category": "Banque BB",
-"closed": "2026-11-01T16:10:34+00:00",
-"company": "Barclays",
-"cycle": "Summer",
-"details": {
-"deadline": "2026-10-31",
-"duration": "10 sem.",
-"grad_years": [
-2028
-],
-"start": "2027-06",
-"study": [
-"année pénultième"
-],
-"work_auth_mentioned": true
-},
-"details_tried": true,
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "London",
-"id": "7eb1225e1c6f46ff",
-"key": "/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Finance-Analyst-Summer-Internship-Programme-London_JR-0000129135",
-"level": "B",
-"location": "Canary Wharf, 1 Churchill Place",
-"missing": 3,
-"posted": "2026-09-25",
-"region": "London / UK",
-"seed": true,
-"skey": "Barclays#workday#barclays.wd3/External_Career_Site_Barclays",
-"source": "workday",
-"tier": "1",
-"title": "2027 Finance Analyst Summer Internship Programme London",
-"url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Finance-Analyst-Summer-Internship-Programme-London_JR-0000129135"
 },
 "7eb94548ef1c8520": {
 "category": "Transaction Services",
@@ -41582,29 +41395,6 @@
 "tier": "1",
 "title": "Client – Credit, Internship, São Paulo - Brazil, 2026",
 "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Sao-Paulo-Sao-Paulo-Brazil/Client---Credit--Internship--So-Paulo---Brazil--2026_26999554"
-},
-"8cd62f054b88dada": {
-"category": "Boutique M&A",
-"close_checked": true,
-"closed": "2026-11-01T16:10:34+00:00",
-"company": "Moelis & Company",
-"cycle": "Summer",
-"event": "2026-10-26",
-"first_seen": "2026-10-23T10:56:36+00:00",
-"hq": "New York",
-"id": "8cd62f054b88dada",
-"key": "463",
-"level": "B",
-"location": "",
-"missing": 3,
-"posted": null,
-"region": "Autre / NC",
-"seed": false,
-"skey": "Moelis & Company#oleeo#moelis-careers",
-"source": "oleeo",
-"tier": "1",
-"title": "Moelis x INSEAD MIM28 Trek Summer Analyst Event",
-"url": "https://moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/463-Moelis-x-INSEAD-MIM28-Trek-Summer-Analyst-Event/en-GB"
 },
 "8cd944efa6a14994": {
 "category": "Banque BB",
@@ -47451,6 +47241,7 @@
 },
 "9e37e2956bbbee56": {
 "category": "Banque BB",
+"close_checked": true,
 "company": "Nomura",
 "cycle": "Stage",
 "first_seen": "2026-10-05T22:24:54+00:00",
@@ -47459,7 +47250,7 @@
 "key": "1522",
 "level": "B",
 "location": "",
-"missing": 0,
+"missing": 1,
 "posted": null,
 "region": "London / UK",
 "seed": true,
@@ -58785,27 +58576,6 @@
 "title": "Stage Audit - Enschede / Groningen / Zwolle",
 "url": "https://jobs.smartrecruiters.com/KPMGNederland/744000156775309"
 },
-"c4c575cadfe294fb": {
-"category": "Banque BB",
-"closed": "2026-11-01T16:10:34+00:00",
-"company": "Barclays",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "London",
-"id": "c4c575cadfe294fb",
-"key": "/job/Glasgow-Campus/XMLNAME-2027-Technology-Analyst-Summer-Internship-Programme-Glasgow_JR-0000129503",
-"level": "B",
-"location": "Glasgow Campus",
-"missing": 3,
-"posted": "2026-09-25",
-"region": "London / UK",
-"seed": true,
-"skey": "Barclays#workday#barclays.wd3/External_Career_Site_Barclays",
-"source": "workday",
-"tier": "1",
-"title": "2027 Technology Analyst Summer Internship Programme Glasgow",
-"url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Technology-Analyst-Summer-Internship-Programme-Glasgow_JR-0000129503"
-},
 "c4d2f95fbdbeb48b": {
 "category": "Banque BB",
 "close_checked": true,
@@ -59983,27 +59753,6 @@
 "tier": "3",
 "title": "INTERNSHIP - Fund & Portfolio Oversight",
 "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Luxembourg-Sige-Lux-House/INTERNSHIP---Fund---Portfolio-Oversight_REQ-10120994"
-},
-"c85f9e2311db536e": {
-"category": "Banque BB",
-"closed": "2026-11-01T16:10:34+00:00",
-"company": "Barclays",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "London",
-"id": "c85f9e2311db536e",
-"key": "/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Human-Resources-Analyst-Summer-Internship-Programme-London_JR-0000129142",
-"level": "B",
-"location": "Canary Wharf, 1 Churchill Place",
-"missing": 3,
-"posted": "2026-09-25",
-"region": "London / UK",
-"seed": true,
-"skey": "Barclays#workday#barclays.wd3/External_Career_Site_Barclays",
-"source": "workday",
-"tier": "1",
-"title": "2027 Human Resources Analyst Summer Internship Programme London",
-"url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Human-Resources-Analyst-Summer-Internship-Programme-London_JR-0000129142"
 },
 "c862fe90f611f4fe": {
 "category": "Autre (agrégateur)",
@@ -64299,27 +64048,6 @@
 "title": "Werkstudent Indirect Tax",
 "url": "https://jobs.smartrecruiters.com/deloittenetherlands/744000125322659"
 },
-"d6f9853908892113": {
-"category": "Banque BB",
-"closed": "2026-11-01T16:10:34+00:00",
-"company": "Barclays",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "London",
-"id": "d6f9853908892113",
-"key": "/job/Glasgow-Campus/XMLNAME-2027-Risk-Analyst-Summer-Internship-Programme-Glasgow_JR-0000129109",
-"level": "B",
-"location": "Glasgow Campus",
-"missing": 3,
-"posted": "2026-09-25",
-"region": "London / UK",
-"seed": true,
-"skey": "Barclays#workday#barclays.wd3/External_Career_Site_Barclays",
-"source": "workday",
-"tier": "1",
-"title": "2027 Risk Analyst Summer Internship Programme Glasgow",
-"url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Risk-Analyst-Summer-Internship-Programme-Glasgow_JR-0000129109"
-},
 "d6fbfee6bab3d93c": {
 "category": "Autre (agrégateur)",
 "company": "Experian",
@@ -68031,40 +67759,6 @@
 "tier": "3",
 "title": "STAGE - PRODUITS STRUCTURÉS - SALES & MARKETING - PARIS",
 "url": "https://keplercheuvreux.teamtailor.com/jobs/8773678-stage-produits-structures-sales-marketing-paris"
-},
-"e242476c81d0f7c8": {
-"category": "Banque BB",
-"closed": "2026-11-01T16:10:34+00:00",
-"company": "Wells Fargo",
-"cycle": "Summer",
-"details": {
-"duration": "10 sem.",
-"grad_years": [
-2028
-],
-"start": "2027-06",
-"study": [
-"année pénultième"
-],
-"team": "DCM"
-},
-"details_tried": true,
-"first_seen": "2026-10-09T14:20:19+00:00",
-"hq": "New York",
-"id": "e242476c81d0f7c8",
-"key": "/job/CITY-OF-LONDON/EMEA-Banking-Summer-Analyst_R-570654-1",
-"level": "A",
-"location": "CITY OF LONDON,",
-"missing": 3,
-"posted": "2026-09-09",
-"region": "London / UK",
-"seed": true,
-"skey": "Wells Fargo#workday#wf.wd1/WellsFargoJobs",
-"source": "workday",
-"tier": "2",
-"title": "EMEA Banking Summer Analyst",
-"upgraded": true,
-"url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/CITY-OF-LONDON/EMEA-Banking-Summer-Analyst_R-570654-1"
 },
 "e243c2feca3fb1b1": {
 "category": "Autre (agrégateur)",
@@ -72294,27 +71988,6 @@
 "tier": "1",
 "title": "Technology - Infrastructure, Summer Analyst, Hungary - Budapest, 2027",
 "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Budapest--Hungary/Technology---Infrastructure--Summer-Analyst--Hungary---Budapest--2027_261006351"
-},
-"eec9e4fe28d0ecef": {
-"category": "Banque BB",
-"closed": "2026-11-01T16:10:34+00:00",
-"company": "Barclays",
-"cycle": "Summer",
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "London",
-"id": "eec9e4fe28d0ecef",
-"key": "/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Retail--Business-and-Customer-Banking-Summer-Internship-Programme-London_JR-0000129194",
-"level": "B",
-"location": "Canary Wharf, 1 Churchill Place",
-"missing": 3,
-"posted": "2026-09-25",
-"region": "London / UK",
-"seed": true,
-"skey": "Barclays#workday#barclays.wd3/External_Career_Site_Barclays",
-"source": "workday",
-"tier": "1",
-"title": "2027 Retail, Business and Customer Banking Summer Internship Programme London",
-"url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Retail--Business-and-Customer-Banking-Summer-Internship-Programme-London_JR-0000129194"
 },
 "eed1b2fe7232e711": {
 "category": "Transaction Services",
@@ -77173,7 +76846,7 @@
 },
 "last_deep": "2026-12-01T15:45:37+00:00",
 "last_digest": "2026-12-01",
-"last_full": "2026-12-01T16:01:04+00:00",
+"last_full": "2026-12-01T16:15:35+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
 "ats": [
@@ -77566,7 +77239,7 @@
 "https://hgcapital.com/join-us": {
 "ats": [],
 "error": "HTTPError: HTTP Error 404: Not Found",
-"fails": 61,
+"fails": 62,
 "highlights": [],
 "history": [],
 "lines": [
@@ -78880,7 +78553,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -78888,7 +78561,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -78896,7 +78569,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 23,
 "raw": 12
 },
@@ -78905,7 +78578,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-30T12:46:00+00:00"
@@ -78914,7 +78587,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 53,
 "raw": 49
 },
@@ -78922,7 +78595,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -78930,7 +78603,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 19,
 "raw": 18
 },
@@ -78938,7 +78611,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -78947,7 +78620,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -78956,7 +78629,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 64,
 "raw": 51
 },
@@ -78964,7 +78637,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 75,
 "raw": 57
 },
@@ -78972,31 +78645,31 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 251,
-"raw": 222
+"raw": 223
 },
 "BBVA CIB#workday#bbva.wd3/BBVA": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 730,
-"raw": 236
+"raw": 238
 },
 "BMO Capital Markets#workday#bmo.wd3/Campus": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 47,
-"raw": 33
+"raw": 32
 },
 "Bain Capital#workday#baincapital.wd1/External_Public": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 36,
 "raw": 34
 },
@@ -79004,7 +78677,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 125,
 "raw": 33
 },
@@ -79015,13 +78688,13 @@
 "last_ok": "2026-12-01T15:45:37+00:00",
 "max_raw": 2088,
 "raw": 2034,
-"suspect": 1
+"suspect": 2
 },
 "Barclays#workday#barclays.wd3/External_Career_Site_Barclays": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 784,
 "raw": 313
 },
@@ -79029,7 +78702,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 48,
 "raw": 46
 },
@@ -79037,7 +78710,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 39,
 "raw": 37
 },
@@ -79045,7 +78718,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 203,
 "raw": 155
 },
@@ -79053,7 +78726,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 55,
 "raw": 54
 },
@@ -79061,7 +78734,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 146,
 "raw": 129
 },
@@ -79069,7 +78742,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 47,
 "raw": 30
 },
@@ -79077,7 +78750,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 55,
 "raw": 31
 },
@@ -79085,7 +78758,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 46,
 "raw": 40
 },
@@ -79093,7 +78766,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79101,7 +78774,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 77,
 "raw": 58
 },
@@ -79109,7 +78782,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -79117,7 +78790,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79128,13 +78801,13 @@
 "last_ok": "2026-12-01T15:45:37+00:00",
 "max_raw": 2000,
 "raw": 1999,
-"suspect": 1
+"suspect": 2
 },
 "Clipperton#workable#clipperton": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 5,
 "raw": 4
 },
@@ -79142,7 +78815,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -79150,7 +78823,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -79158,7 +78831,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79166,7 +78839,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 741,
 "raw": 714
 },
@@ -79174,7 +78847,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 572,
 "raw": 556
 },
@@ -79182,7 +78855,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 1201,
 "raw": 612
 },
@@ -79190,7 +78863,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 11,
 "raw": 8
 },
@@ -79198,7 +78871,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 17,
 "raw": 15
 },
@@ -79206,7 +78879,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 29,
 "raw": 20
 },
@@ -79214,7 +78887,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 126,
 "raw": 53
 },
@@ -79222,7 +78895,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 9,
 "raw": 1
 },
@@ -79230,7 +78903,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -79238,7 +78911,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 150,
 "raw": 90
 },
@@ -79246,7 +78919,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 14,
 "raw": 12
 },
@@ -79254,7 +78927,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 232,
 "raw": 173
 },
@@ -79262,7 +78935,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 34,
 "raw": 33
 },
@@ -79270,7 +78943,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 62,
 "raw": 55
 },
@@ -79278,7 +78951,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 49,
 "raw": 49
 },
@@ -79286,7 +78959,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 40,
 "raw": 33
 },
@@ -79294,7 +78967,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79303,7 +78976,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 6,
 "raw": 0,
 "zero_since": "2026-11-10T10:52:10+00:00"
@@ -79312,7 +78985,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 52,
 "raw": 45
 },
@@ -79320,7 +78993,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 77,
 "raw": 74
 },
@@ -79328,7 +79001,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 19,
 "raw": 11
 },
@@ -79336,15 +79009,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 86,
-"raw": 79
+"raw": 78
 },
 "ICG#workday#icg.wd3/external_careers": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 22,
 "raw": 19
 },
@@ -79352,7 +79025,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -79360,9 +79033,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 777,
-"raw": 360
+"raw": 361
 },
 "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001": {
 "error": null,
@@ -79371,13 +79044,13 @@
 "last_ok": "2026-12-01T15:45:37+00:00",
 "max_raw": 5000,
 "raw": 4999,
-"suspect": 1
+"suspect": 2
 },
 "Jefferies#oleeo#jefferies": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 84,
 "raw": 55
 },
@@ -79385,7 +79058,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 19,
 "raw": 9
 },
@@ -79393,7 +79066,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 202,
 "raw": 196
 },
@@ -79401,7 +79074,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 9,
 "raw": 3
 },
@@ -79409,7 +79082,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79420,13 +79093,13 @@
 "last_ok": "2026-12-01T15:45:37+00:00",
 "max_raw": 627,
 "raw": 564,
-"suspect": 1
+"suspect": 2
 },
 "L Catterton#workday#lcatterton.wd501/External_Career_Site": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79434,7 +79107,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 54,
 "raw": 36
 },
@@ -79442,7 +79115,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 85,
 "raw": 49
 },
@@ -79450,7 +79123,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 137,
 "raw": 85
 },
@@ -79458,7 +79131,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 137,
 "raw": 85
 },
@@ -79466,7 +79139,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 43,
 "raw": 43
 },
@@ -79474,7 +79147,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -79482,7 +79155,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 71,
 "raw": 60
 },
@@ -79490,7 +79163,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 116,
 "raw": 104
 },
@@ -79498,7 +79171,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 707,
 "raw": 494
 },
@@ -79506,7 +79179,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 122,
 "raw": 114
 },
@@ -79514,7 +79187,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 37,
 "raw": 3
 },
@@ -79522,7 +79195,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 38,
 "raw": 27
 },
@@ -79530,7 +79203,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 138,
 "raw": 56
 },
@@ -79538,7 +79211,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79546,7 +79219,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 94,
 "raw": 90
 },
@@ -79554,15 +79227,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 37,
-"raw": 22
+"raw": 20
 },
 "Oaktree Capital#workday#oaktree.wd1/Oaktree": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 61,
 "raw": 53
 },
@@ -79570,7 +79243,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 40,
 "raw": 35
 },
@@ -79578,7 +79251,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 10,
 "raw": 6
 },
@@ -79586,7 +79259,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 56,
 "raw": 42
 },
@@ -79594,15 +79267,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 54,
-"raw": 52
+"raw": 53
 },
 "Pemberton Asset Management#ashby#Pemberton": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -79610,7 +79283,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 15,
 "raw": 4
 },
@@ -79618,7 +79291,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 8,
 "raw": 3
 },
@@ -79626,7 +79299,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -79634,7 +79307,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 57,
 "raw": 56
 },
@@ -79645,13 +79318,13 @@
 "last_ok": "2026-12-01T15:45:37+00:00",
 "max_raw": 1374,
 "raw": 1218,
-"suspect": 1
+"suspect": 2
 },
 "PwC#workday#pwc.wd3/US_Entry_Level_Careers": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 71,
 "raw": 14
 },
@@ -79659,7 +79332,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 3,
 "raw": 3
 },
@@ -79667,7 +79340,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 42,
 "raw": 39
 },
@@ -79675,15 +79348,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 872,
-"raw": 432
+"raw": 431
 },
 "Raine Group#lever#raine": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -79691,7 +79364,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 11,
 "raw": 6
 },
@@ -79699,7 +79372,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 33,
 "raw": 16
 },
@@ -79707,7 +79380,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 122,
 "raw": 110
 },
@@ -79718,13 +79391,13 @@
 "last_ok": "2026-12-01T15:45:37+00:00",
 "max_raw": 1177,
 "raw": 885,
-"suspect": 1
+"suspect": 2
 },
 "Scotiabank#rss#https://jobs.scotiabank.com/services/rss/job/?locale=en_US&keywords=intern": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -79732,7 +79405,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 19,
 "raw": 19
 },
@@ -79740,7 +79413,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -79748,7 +79421,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -79756,7 +79429,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 65,
 "raw": 63
 },
@@ -79764,7 +79437,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 126,
 "raw": 106
 },
@@ -79772,7 +79445,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 68,
 "raw": 10
 },
@@ -79780,7 +79453,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 1901,
 "raw": 798
 },
@@ -79788,7 +79461,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 21,
 "raw": 11
 },
@@ -79796,7 +79469,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 76,
 "raw": 69
 },
@@ -79804,7 +79477,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 6,
 "raw": 6
 },
@@ -79812,7 +79485,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 12,
 "raw": 10
 },
@@ -79820,7 +79493,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 39,
 "raw": 29
 },
@@ -79828,7 +79501,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 441,
 "raw": 278
 },
@@ -79836,7 +79509,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -79844,7 +79517,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79852,16 +79525,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T15:45:37+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 1728,
-"raw": 1120,
-"suspect": 1
+"raw": 561
 },
 "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T16:01:04+00:00",
+"last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 1662,
 "raw": 1657
 },
