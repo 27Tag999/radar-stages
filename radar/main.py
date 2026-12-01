@@ -339,7 +339,9 @@ def diverse(jobs, n, per_company=2):
 
 
 def welcome(cfg, jobs, cibles):
-    good = [j for j in jobs.values() if not j.get("closed") and section(j, cibles) != "autre"]
+    prof = cfg.get("profile", {})
+    good = [j for j in jobs.values() if not j.get("closed") and section(j, cibles) != "autre"
+            and evaluate(dict(j, country=country(j.get("location", ""), j["title"])), prof)["status"] != "no"]
     n_b = sum(1 for j in jobs.values() if not j.get("closed")) - len(good)
     msg = (f"📡 <b>Radar Stages Tech activé !</b>\n{len(good)} stages business (sales, bizops, product, marketing, finance…) "
            f"sont déjà ouverts en Europe (+{n_b} autres stages). À partir de maintenant, tu reçois chaque nouvelle offre dès sa publication.")
@@ -352,7 +354,7 @@ def notify_new(cfg, new, cibles):
     """One message per scan with the new business offers: start-ups first, then Big Tech. Other internships stay on the site."""
     prof = cfg.get("profile", {})
     base = cfg.get("dashboard_url", "")
-    mark = {"eligible": "✓ éligible", "check": "? à vérifier", "no": "✗ non éligible"}
+    mark = {"eligible": "✓ éligible", "check": "? à vérifier"}
     groups = {"startup": [], "bigtech": []}
     for j in sorted(new, key=sort_key):
         jj = dict(j, country=country(j.get("location", ""), j["title"]) or (j.get("details") or {}).get("country", ""))
@@ -360,6 +362,8 @@ def notify_new(cfg, new, cibles):
         if sec == "autre" or j.get("region") not in cfg.get("notify_regions", ["Paris / France", "London / UK", "Autre / NC"]):
             continue  # rest of Europe: on the site, but no ping (e.g. Amazon ops internships in every EU warehouse)
         e = evaluate(jj, prof)["status"]
+        if e == "no":
+            continue  # wrong dates, language, graduation year...: on the site ("Non éligibles"), never on Telegram
         fam, _ = domain(jj)
         link = f"{base}offre.html?id={j['id']}" if base and j.get("text_saved") else j["url"]
         line = (f'• <b>{notify.esc(j["company"])}</b> — <a href="{notify.esc(link)}">{notify.esc(j["title"])}</a>\n'
