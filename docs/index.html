@@ -8,7 +8,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230e0d0b'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23ece7de' stroke-width='1.6'/><circle cx='16' cy='16' r='2.4' fill='%23ece7de'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612014">
+<link rel="stylesheet" href="style.css?v=202612015">
 </head>
 <body>
 <header>
@@ -16,6 +16,7 @@
     <div class="bar"><span class="mark">Radar <i>stages tech</i></span><span class="live" id="live"></span></div>
     <nav class="tabs" id="tabs">
       <button class="tab on" data-v="home">Accueil</button>
+      <button class="tab" data-v="elig">Éligibles<sup id="n-elig"></sup></button>
       <button class="tab" data-v="startups">Start-ups<sup id="n-startups"></sup></button>
       <button class="tab" data-v="bigtech">Big Tech<sup id="n-bigtech"></sup></button>
       <button class="tab" data-v="toutes">Toutes les offres</button>
@@ -29,6 +30,7 @@
 
 <main class="wrap">
   <section class="view" id="v-home"></section>
+  <section class="view" id="v-elig" hidden></section>
   <section class="view" id="v-startups" hidden></section>
   <section class="view" id="v-bigtech" hidden></section>
   <section class="view" id="v-toutes" hidden></section>
@@ -41,11 +43,11 @@
 <dialog id="cdlg"></dialog>
 <input type="file" id="importfile" accept=".xlsx,.xls,.csv" hidden>
 
-<script src="common.js?v=202612014"></script>
+<script src="common.js?v=202612015"></script>
 <script>
 /* ============================================================ state */
 let VIEW = "home";
-const F = {startups: {sector: "", fam: "", country: "", q: ""}, bigtech: {firm: "", fam: "", country: "", q: ""},
+const F = {elig: {kind: "", sector: "", fam: "", country: "", q: "", other: false}, startups: {sector: "", fam: "", country: "", q: ""}, bigtech: {firm: "", fam: "", country: "", q: ""},
            toutes: {q: "", fam: ""}, apps: {st: "actives"}, firms: {sector: ""}};
 const PAGE = 60;
 let EXPAND = {};
@@ -145,6 +147,41 @@ function vHome() {
         <p class="sub" style="margin:0 0 10px">WTTJ interdit la lecture automatique : ces raccourcis ouvrent des recherches de stages déjà filtrées. Crée une alerte e-mail sur celles qui t'intéressent.</p>
         <div class="chips">${WTTJ_QUERIES.slice(0, 6).map(([l, q]) => `<a class="chip" href="${esc(wttjSearch(q))}" target="_blank" rel="noopener">${esc(l)} ↗</a>`).join("")}</div></div>
     </div>`;
+}
+
+async function vElig() {
+  const f = F.elig;
+  let pool = DATA.jobs;
+  if (f.other) {
+    if (!AUTRES) $("v-elig").innerHTML = `<h1 class="title">Éligibles</h1><p class="empty">Chargement…</p>`;
+    const autres = await loadAutres();
+    if (VIEW !== "elig") return;
+    pool = [...new Map([...DATA.jobs, ...autres].map(j => [j.id, j])).values()];
+  }
+  const all = pool.filter(j => open(j) && eligOf(j) === "eligible" && (f.other || j.section !== "autre"));
+  const base = all.filter(j => (!f.kind || j.section === f.kind) && (!f.sector || j.category === f.sector));
+  const jobs = base.filter(j => (!f.fam || j.domain === f.fam) && (!f.country || j.country === f.country) && matchQ(j, f.q)).sort(sortNew);
+  const tracked = all.filter(j => Apps.byJob(j.id)).length;
+  $("v-elig").innerHTML = `
+    <h1 class="title">Éligibles</h1>
+    <p class="lede">Toutes les offres où le radar a vérifié que tu coches tout : dates compatibles avec ta césure (${fmt(((DATA.profile || {}).available_from || "2027-05") + "-01", true)} – ${fmt(((DATA.profile || {}).available_to || "2028-08") + "-01", true)}), langues, niveau d'études. Mise à jour à chaque scan.</p>
+    <div class="figures">
+      ${fig("Éligibles", all.length, `offres · ${new Set(all.map(j => j.company)).size} boîtes`, "", "accent")}
+      ${fig("Start-ups", all.filter(j => j.section === "startup").length, "French Tech")}
+      ${fig("Big Tech", all.filter(j => j.section === "bigtech").length, "et licornes internationales")}
+      ${fig("Suivies", tracked, `dans tes candidatures · ${all.filter(isNew).length} nouvelle${all.filter(isNew).length > 1 ? "s" : ""} en 24 h`, "apps")}
+    </div>
+    <div class="toolbar">
+      <div class="seg">${[["", "Tout"], ["startup", "Start-ups"], ["bigtech", "Big Tech"]].concat(f.other ? [["autre", "Autres métiers"]] : [])
+        .map(([k, l]) => `<button data-ekind="${k}" class="${f.kind === k ? "on" : ""}">${l}<sup>${k ? all.filter(j => j.section === k).length : all.length}</sup></button>`).join("")}</div>
+      <span class="spacer"></span>
+      <select class="field" data-f="elig.sector"><option value="">Tous les secteurs</option>${SECTORS.map(s => opt(s, f.sector)).join("")}</select>
+      <select class="field" data-f="elig.fam"><option value="">Tous les métiers</option>${FAMS.map(m => opt(m, f.fam)).join("")}</select>
+      <select class="field" data-f="elig.country"><option value="">Tous les pays</option>${countries(base).map(c => opt(c, f.country)).join("")}</select>
+      <input class="field search" type="search" placeholder="Rechercher" value="${esc(f.q)}" data-f="elig.q">
+    </div>
+    <label class="sub" style="display:inline-flex;gap:8px;align-items:center;margin:0 0 14px;cursor:pointer"><input type="checkbox" data-eother ${f.other ? "checked" : ""}> Inclure aussi les autres métiers (tech, design, juridique…)</label>
+    ${list("elig", jobs, {empty: "Aucune offre éligible avec ces filtres pour l'instant. Les start-ups publient surtout leurs stages de mai entre janvier et mars : la liste va se remplir."})}`;
 }
 
 function vJobs(kind) {
@@ -372,12 +409,13 @@ function vStats() {
 }
 
 /* ============================================================ routing */
-const VIEWS = {home: vHome, startups: () => vJobs("startups"), bigtech: () => vJobs("bigtech"), toutes: vToutes, apps: vApps, contacts: vContacts, firms: vFirms, stats: vStats};
+const VIEWS = {home: vHome, elig: vElig, startups: () => vJobs("startups"), bigtech: () => vJobs("bigtech"), toutes: vToutes, apps: vApps, contacts: vContacts, firms: vFirms, stats: vStats};
 function render() {
   Object.keys(VIEWS).forEach(v => $("v-" + v).hidden = v !== VIEW);
   document.querySelectorAll(".tab").forEach(t => { t.classList.toggle("on", t.dataset.v === VIEW); if (t.dataset.v === VIEW) t.scrollIntoView({block: "nearest", inline: "center"}); });
   VIEWS[VIEW]();
   const J = DATA.jobs.filter(open);
+  $("n-elig").textContent = J.filter(j => j.section !== "autre" && eligOf(j) === "eligible" && isNew(j)).length || "";
   $("n-startups").textContent = J.filter(j => j.section === "startup" && isNew(j)).length || "";
   $("n-bigtech").textContent = J.filter(j => j.section === "bigtech" && isNew(j)).length || "";
   $("n-apps").textContent = Apps.all().filter(a => a.next && a.next <= todayISO() && !["Refus", "Abandonné"].includes(a.status)).length || "";
@@ -387,9 +425,10 @@ function go(v) { VIEW = v; EXPAND = {}; history.replaceState(null, "", "#" + v);
 
 /* ============================================================ events */
 document.addEventListener("click", async e => {
-  const t = e.target.closest("[data-v],[data-go],[data-sec],[data-sector],[data-fam],[data-fsec],[data-ast],[data-more],[data-check],[data-newc],[data-c],[data-delc],[data-newapp],[data-delapp],[data-export],[data-import]");
+  const t = e.target.closest("[data-ekind],[data-v],[data-go],[data-sec],[data-sector],[data-fam],[data-fsec],[data-ast],[data-more],[data-check],[data-newc],[data-c],[data-delc],[data-newapp],[data-delapp],[data-export],[data-import]");
   if (!t) return;
   const d = t.dataset;
+  if (d.ekind !== undefined) { F.elig.kind = d.ekind; EXPAND = {}; return render(); }
   if (d.v || d.go) return go(d.v || d.go);
   if (d.sector !== undefined) { F.startups.sector = d.sector; return go("startups"); }
   if (d.sec !== undefined) { F.startups.sector = d.sec; EXPAND = {}; return render(); }
@@ -420,6 +459,7 @@ document.addEventListener("input", e => {
   }
 });
 document.addEventListener("change", e => {
+  if (e.target.dataset && e.target.dataset.eother !== undefined) { F.elig.other = e.target.checked; if (!F.elig.other && F.elig.kind === "autre") F.elig.kind = ""; EXPAND = {}; return render(); }
   const k = e.target.dataset && e.target.dataset.f;
   if (k && e.target.tagName === "SELECT") { const [v, f] = k.split("."); F[v][f] = e.target.value; EXPAND = {}; return render(); }
   const tr = e.target.closest("tr[data-app]");
