@@ -3,25 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Radar</title>
+<title>Radar Stages Tech</title>
 <meta name="theme-color" content="#0e0d0b">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230e0d0b'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23ece7de' stroke-width='1.6'/><circle cx='16' cy='16' r='2.4' fill='%23ece7de'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612011442">
+<link rel="stylesheet" href="style.css?v=202612013">
 </head>
 <body>
 <header>
   <div class="wrap">
-    <div class="bar"><span class="mark">Radar <i>stages</i></span><span class="live" id="live"></span></div>
+    <div class="bar"><span class="mark">Radar <i>stages tech</i></span><span class="live" id="live"></span></div>
     <nav class="tabs" id="tabs">
       <button class="tab on" data-v="home">Accueil</button>
-      <button class="tab" data-v="cibles">Mes cibles<sup id="n-cibles"></sup></button>
-      <button class="tab" data-v="petites">Petites boîtes<sup id="n-petites"></sup></button>
+      <button class="tab" data-v="startups">Start-ups<sup id="n-startups"></sup></button>
+      <button class="tab" data-v="bigtech">Big Tech<sup id="n-bigtech"></sup></button>
       <button class="tab" data-v="toutes">Toutes les offres</button>
-      <button class="tab" data-v="springs">Springs<sup id="n-springs"></sup></button>
+      <button class="tab" data-v="apps">Candidatures<sup id="n-apps"></sup></button>
       <button class="tab" data-v="contacts">Contacts<sup id="n-contacts"></sup></button>
-      <button class="tab" data-v="suivi">Mon suivi</button>
+      <button class="tab" data-v="firms">Boîtes</button>
       <button class="tab" data-v="stats">Stats</button>
     </nav>
   </div>
@@ -29,98 +29,45 @@
 
 <main class="wrap">
   <section class="view" id="v-home"></section>
-  <section class="view" id="v-cibles" hidden></section>
-  <section class="view" id="v-petites" hidden></section>
+  <section class="view" id="v-startups" hidden></section>
+  <section class="view" id="v-bigtech" hidden></section>
   <section class="view" id="v-toutes" hidden></section>
-  <section class="view" id="v-springs" hidden></section>
+  <section class="view" id="v-apps" hidden></section>
   <section class="view" id="v-contacts" hidden></section>
-  <section class="view" id="v-suivi" hidden></section>
+  <section class="view" id="v-firms" hidden></section>
   <section class="view" id="v-stats" hidden></section>
 </main>
 
 <dialog id="cdlg"></dialog>
+<input type="file" id="importfile" accept=".xlsx,.xls,.csv" hidden>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
-<script src="common.js?v=202612011442"></script>
+<script src="common.js?v=202612013"></script>
 <script>
 /* ============================================================ state */
 let VIEW = "home";
-const F = {cibles: {dom: "IB", sub: "", q: "", country: ""}, petites: {dom: "", q: ""}, toutes: {q: ""}, springs: {st: "open", sector: ""}};
+const F = {startups: {sector: "", fam: "", country: "", q: ""}, bigtech: {firm: "", fam: "", country: "", q: ""},
+           toutes: {q: "", fam: ""}, apps: {st: "actives"}, firms: {sector: ""}};
 const PAGE = 60;
 let EXPAND = {};
+const SECTORS = ["SaaS B2B", "Fintech & Assurance", "IA & Data", "Marketplace & E-commerce", "HealthTech", "Mobilité, Énergie & Climat",
+                 "Gaming, Média & Conso", "Deeptech & Hardware"];
+const FAMS = ["Sales & BizDev", "Strategy & BizOps", "Product & Projet", "Marketing & Growth", "Finance", "Customer & Ops", "Data & Analytics"];
+const WTTJ_QUERIES = [["Business developer", "stage business developer"], ["Sales / Account executive", "stage sales"],
+  ["BizOps / Stratégie", "stage business operations"], ["Chief of Staff / bras droit", "stage bras droit CEO"],
+  ["Product manager", "stage product manager"], ["Chef de projet", "stage chef de projet"], ["Growth / Marketing", "stage growth marketing"],
+  ["Finance / FP&A", "stage FP&A"], ["Customer success", "stage customer success"], ["Partnerships", "stage partnerships"]];
 
-/* ============================================================ storage: Supabase when set up, else this browser */
-let SB = null, USER = null;
-const local = {
-  get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
-  set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
-};
-const Store = {
-  synced: () => !!(SB && USER),
-  async contacts() {
-    if (this.synced()) { const {data, error} = await SB.from("contacts").select("*").order("name"); if (error) throw error; return data; }
-    return local.get("radar-contacts", []);
-  },
-  async saveContact(c) {
-    c.updated_at = new Date().toISOString();
-    if (this.synced()) {
-      const row = {...c}; if (!row.id) delete row.id;
-      const {data, error} = await SB.from("contacts").upsert(row).select().single(); if (error) throw error; return data;
-    }
-    const all = local.get("radar-contacts", []);
-    if (!c.id) c.id = "c" + Date.now().toString(36);
-    local.set("radar-contacts", [...all.filter(x => x.id !== c.id), c]); return c;
-  },
-  async deleteContact(id) {
-    if (this.synced()) { await SB.from("contacts").delete().eq("id", id); return; }
-    local.set("radar-contacts", local.get("radar-contacts", []).filter(x => x.id !== id));
-  },
-  async notebook() {
-    if (this.synced()) { const {data} = await SB.from("notebook").select("*").maybeSingle(); return parseNote(data ? data.content : ""); }
-    return parseNote(local.get("radar-notebook", ""));
-  },
-  async saveNotebook(note) {
-    const text = JSON.stringify({v: 2, springs: note.springs || "", stages: note.stages || ""});
-    if (this.synced()) { const {error} = await SB.from("notebook").upsert({user_id: USER.id, content: text, updated_at: new Date().toISOString()}); if (error) throw error; return; }
-    local.set("radar-notebook", text);
-  },
-  async prefs() {
-    if (this.synced()) { const {data} = await SB.from("prefs").select("*").maybeSingle(); return data ? data.data : {}; }
-    return local.get("radar-prefs", {});
-  },
-  async savePrefs(p) {
-    if (this.synced()) { await SB.from("prefs").upsert({user_id: USER.id, data: p}); return; }
-    local.set("radar-prefs", p);
-  }
-};
-let CONTACTS = [], NOTE = {springs: "", stages: ""}, PREFS = {};
-function parseNote(t) {  // {"v":2,"springs":…,"stages":…} — older plain text becomes "Candidatures"
-  if (typeof t === "string" && t.startsWith('{"v":2')) { try { const o = JSON.parse(t); return {springs: o.springs || "", stages: o.stages || ""}; } catch (e) {} }
-  return {springs: "", stages: t || ""};
-}
-async function initStore() {
-  const cfg = DATA.supabase || {};
-  if (cfg.url && cfg.anon_key && window.supabase) {
-    SB = SB || window.supabase.createClient(cfg.url, cfg.anon_key);
-    const {data} = await SB.auth.getSession();
-    USER = data.session ? data.session.user : null;
-  }
-  try { [CONTACTS, NOTE, PREFS] = await Promise.all([Store.contacts(), Store.notebook(), Store.prefs()]); } catch (e) { console.error(e); }
-}
-function loginBox() {
-  if (!SB) return `<div class="notice">Pour l'instant, tout est enregistré <b>dans ce navigateur</b>.</div>`;
-  if (USER) return `<div class="notice"><span class="live" style="margin:0"><span class="dot"></span>synchronisé</span><span>Connecté (${esc(USER.email)}) : tes données sont privées et synchronisées entre tes appareils.</span><span class="spacer"></span><a class="link" data-logout>Se déconnecter</a></div>`;
-  return `<div class="notice"><span>Connecte-toi pour retrouver tes données (privées) sur tous tes appareils.</span>
-    <form id="login"><input class="field" name="email" type="email" placeholder="E-mail" required autocomplete="username">
-    <input class="field" name="pw" type="password" placeholder="Mot de passe" required autocomplete="current-password">
-    <button class="btn small">Se connecter</button><span class="sub" id="loginmsg"></span></form></div>`;
-}
+/* ============================================================ local data (this browser) */
+let CONTACTS = local.get("radar-contacts", []), PREFS = local.get("radar-prefs", {});
+const saveContacts = () => local.set("radar-contacts", CONTACTS);
+const savePrefs = () => local.set("radar-prefs", PREFS);
+const storageNote = `<div class="notice"><span>Enregistré <b>dans ce navigateur</b> (pas de compte, rien n'est public). Pense à <b>exporter en Excel</b> de temps en temps pour garder une sauvegarde ou passer sur un autre appareil.</span></div>`;
 
 /* ============================================================ helpers */
 const open = j => !j.closed;
 const sortNew = (a, b) => seenAt(b).localeCompare(seenAt(a)) || (b.score || 0) - (a.score || 0);
-function matchQ(j, q) { return !q || `${j.company} ${j.title} ${j.location} ${j.country} ${j.team || ""}`.toLowerCase().includes(q.toLowerCase()); }
-function collapse(jobs) {  // same offer posted in several cities → one row "Boston + 5 villes"
+function matchQ(j, q) { return !q || `${j.company} ${j.title} ${j.location} ${j.country} ${j.domain || ""} ${j.category || ""}`.toLowerCase().includes(q.toLowerCase()); }
+function collapse(jobs) {  // same offer posted in several cities → one row "Paris + 2 villes"
   const seen = new Map(), out = [];
   for (const j of jobs) {
     let t = j.title;
@@ -143,115 +90,85 @@ function list(key, jobs, opts = {}) {
 }
 function eligSplit(key, jobs) {  // eligible + to check first, non-eligible folded away
   const good = jobs.filter(j => eligOf(j) !== "no"), bad = jobs.filter(j => eligOf(j) === "no");
-  return list(key, good, {empty: "Aucune offre éligible ou à vérifier pour l'instant."})
+  return list(key, good, {empty: "Aucune offre éligible ou à vérifier avec ces filtres."})
     + (bad.length ? `<details class="fold"><summary>Non éligibles (${bad.length})</summary>${list(key + "-no", bad)}</details>` : "");
 }
 const countries = jobs => [...new Set(jobs.map(j => j.country).filter(c => c && c !== "Plusieurs pays"))].sort();
-const todayISO = () => new Date().toISOString().slice(0, 10);
+const opt = (v, cur, label) => `<option value="${esc(v)}" ${v === cur ? "selected" : ""}>${esc(label ?? v)}</option>`;
+const fig = (k, n, l, go, cls = "") => `<div class="fig ${cls}" ${go ? `data-go="${go}"` : ""}><div class="k">${k}</div><div class="n">${n}</div><div class="l">${l}</div></div>`;
+const firmLinks = f => `<a class="lk" href="${esc(f.url)}" target="_blank" rel="noopener">Site ↗</a>
+  <a class="lk" href="${esc(wttjSearch(f.name.replace(/\s*\(.*\)/, "")))}" target="_blank" rel="noopener">WTTJ ↗</a>
+  <a class="lk" href="${esc(linkedinSearch(f.name.replace(/\s*\(.*\)/, "") + " stage"))}" target="_blank" rel="noopener">LinkedIn ↗</a>`;
 
 /* ============================================================ views */
-const fig = (k, n, l, go, cls = "") => `<div class="fig ${cls}" ${go ? `data-go="${go}"` : ""}><div class="k">${k}</div><div class="n">${n}</div><div class="l">${l}</div></div>`;
-
-function shortlistHTML() {  // firms the radar can't read, grouped by category, with "checked" memory
-  const checks = PREFS.checked || {};
-  const groups = {};
-  for (const s of DATA.shortlist || []) (groups[s.category || "Autres"] = groups[s.category || "Autres"] || []).push(s);
-  const cats = Object.keys(groups).sort((a, b) => groups[b].length - groups[a].length || a.localeCompare(b));
-  return `<div class="firms">${cats.map(c => `<div class="firmcat"><h3><span>${esc(c)}</span><span class="mono">${groups[c].length}</span></h3>
-    ${groups[c].sort((a, b) => a.name.localeCompare(b.name)).map(s => `<div class="firm-i">${logo(s.name)}
-      <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}<span>↗</span>${checks[s.name] ? `<div class="seen">vu ${ago(checks[s.name])}</div>` : ""}</a>
-      <button class="btn ghost small ${checks[s.name] && Date.now() - new Date(checks[s.name]) < 7 * 864e5 ? "done" : ""}" data-check="${esc(s.name)}">${checks[s.name] && Date.now() - new Date(checks[s.name]) < 7 * 864e5 ? "✓ Vu" : "Vérifié"}</button></div>`).join("")}
-  </div>`).join("")}</div>`;
-}
-
 function vHome() {
   const J = DATA.jobs.filter(open);
-  const cib = J.filter(j => j.section === "cible");
+  const biz = J.filter(j => j.section !== "autre");
   const day = J.filter(j => !j.seed && Date.now() - new Date(j.first_seen) < 864e5);
-  const P = DATA.programmes || [];
-  const springsOpen = P.filter(p => p.status === "ouverte");
-  const due = CONTACTS.filter(c => c.next_followup && c.next_followup <= todayISO());
-  const per = {}, latest = collapse(J.filter(j => j.section !== "autre").sort(sortNew)).filter(j => (per[j.company] = (per[j.company] || 0) + 1) <= 2).slice(0, 9);
-  const soon = J.filter(j => j.section !== "autre" && eligOf(j) !== "no" && j.deadline && daysFrom(j.deadline) >= 0 && daysFrom(j.deadline) <= 21)
+  const apps = Apps.all(), active = apps.filter(a => !["Refus", "Abandonné", "Offre"].includes(a.status));
+  const due = apps.filter(a => a.next && a.next <= todayISO() && !["Refus", "Abandonné"].includes(a.status));
+  const cdue = CONTACTS.filter(c => c.next_followup && c.next_followup <= todayISO());
+  const per = {}, latest = collapse(biz.sort(sortNew)).filter(j => (per[j.company] = (per[j.company] || 0) + 1) <= 2).slice(0, 9);
+  const soon = biz.filter(j => eligOf(j) !== "no" && j.deadline && daysFrom(j.deadline) >= 0 && daysFrom(j.deadline) <= 21)
     .sort((a, b) => a.deadline.localeCompare(b.deadline)).slice(0, 5);
-  const h = new Date().getHours();
-  const hello = h < 6 ? "Bonne nuit" : h < 18 ? "Bonjour" : "Bonsoir";
-  const lines = t => (t || "").trim().split("\n").filter(Boolean);
-  const exc = [["Candidatures", lines(NOTE.stages).slice(0, 4)], ["Springs", lines(NOTE.springs).slice(0, 3)]].filter(([, l]) => l.length);
+  const h = new Date().getHours(), name = (DATA.profile || {}).first_name;
+  const hello = (h < 6 ? "Bonne nuit" : h < 18 ? "Bonjour" : "Bonsoir") + (name ? `, ${esc(name)}` : "");
+  const st = biz.filter(j => j.section === "startup" && eligOf(j) !== "no"), bt = biz.filter(j => j.section === "bigtech" && eligOf(j) !== "no");
+  const bySector = SECTORS.map(s => [s, st.filter(j => j.category === s).length]).filter(([, n]) => n).sort((a, b) => b[1] - a[1]);
   const mini = (href, a, b, right) => `<li><a href="${esc(href)}" ${href.startsWith("http") ? 'target="_blank" rel="noopener"' : ""} style="flex:1;min-width:0">${a}<div class="sub">${b}</div></a>${right}</li>`;
   $("v-home").innerHTML = `
-    <h1 class="display">${hello}, Adrien.</h1>
-    <p class="lede">${new Date().toLocaleDateString("fr-FR", {weekday: "long", day: "numeric", month: "long"})} — ${day.length} nouvelle${day.length > 1 ? "s" : ""} offre${day.length > 1 ? "s" : ""} en 24 h, dont ${day.filter(j => j.section === "cible").length} dans tes cibles.</p>
+    <h1 class="display">${hello}.</h1>
+    <p class="lede">${new Date().toLocaleDateString("fr-FR", {weekday: "long", day: "numeric", month: "long"})} — ${day.filter(j => j.section !== "autre").length} nouveau${day.filter(j => j.section !== "autre").length > 1 ? "x" : ""} stage${day.filter(j => j.section !== "autre").length > 1 ? "s" : ""} business en 24 h.</p>
     <div class="figures">
-      ${fig("Mes cibles", cib.filter(j => eligOf(j) === "eligible").length, `offres éligibles · ${cib.filter(j => eligOf(j) === "check").length} à vérifier`, "cibles", "accent")}
-      ${fig("Petites boîtes", J.filter(j => j.section === "petite" && eligOf(j) !== "no").length, "offres pour t'entraîner", "petites")}
-      ${fig("Springs", springsOpen.length, `ouvertes · ${P.filter(p => p.status === "à venir" && p.days <= 30).length} attendues sous 30 j`, "springs")}
-      ${fig("Contacts", due.length, `relance${due.length > 1 ? "s" : ""} à faire · ${CONTACTS.length} contact${CONTACTS.length > 1 ? "s" : ""}`, "contacts")}
+      ${fig("Start-ups", st.length, `stages business · ${new Set(st.map(j => j.company)).size} boîtes`, "startups", "accent")}
+      ${fig("Big Tech", bt.length, `stages business · ${new Set(bt.map(j => j.company)).size} boîtes`, "bigtech")}
+      ${fig("Candidatures", active.length, `en cours · ${due.length} relance${due.length > 1 ? "s" : ""} à faire`, "apps")}
+      ${fig("Contacts", cdue.length, `à relancer · ${CONTACTS.length} au total`, "contacts")}
     </div>
     <div class="cols">
-      <div class="block"><div class="block-h"><h2>Dernières offres</h2><a data-go="cibles">Mes cibles →</a></div>${list("home", latest, {compact: true, meta: false})}</div>
+      <div class="block"><div class="block-h"><h2>Dernières offres</h2><a data-go="startups">Start-ups →</a></div>${list("home", latest, {compact: true, meta: false})}</div>
       <div>
+        <div class="block"><div class="block-h"><h2>À relancer</h2><a data-go="apps">Candidatures →</a></div>
+          ${due.length ? `<ul class="list">${due.slice(0, 6).map(a => mini(a.url || "#", esc(a.company), esc(a.title), `<span class="dl ${a.next < todayISO() ? "urgent" : ""}">${fmt(a.next)}</span>`)).join("")}</ul>`
+            : `<p class="sub">Rien à relancer aujourd'hui.</p>`}</div>
         <div class="block"><div class="block-h"><h2>Deadlines proches</h2><span class="sub">3 semaines</span></div>
           ${soon.length ? `<ul class="list">${soon.map(j => mini(`offre.html?id=${encodeURIComponent(j.id)}`, esc(j.company), esc(j.title), `<span class="dl ${daysFrom(j.deadline) <= 3 ? "urgent" : ""}">J-${daysFrom(j.deadline)}</span>`)).join("")}</ul>`
-            : `<p class="sub">Aucune deadline connue dans les 3 prochaines semaines.</p>`}</div>
-        <div class="block"><div class="block-h"><h2>Springs ouvertes</h2><a data-go="springs">Toutes →</a></div>
-          ${springsOpen.length ? `<ul class="list">${springsOpen.slice(0, 5).map(p => mini(p.job_url || p.url || "#", esc(p.company), esc(p.program), p.closes ? `<span class="dl">ferme ${fmt(p.closes)}</span>` : `<span class="el eligible">Ouverte</span>`)).join("")}</ul>`
-            : `<p class="sub">Aucune spring ouverte pour l'instant.</p>`}</div>
+            : `<p class="sub">Aucune deadline connue dans les 3 prochaines semaines (les start-ups recrutent souvent au fil de l'eau).</p>`}</div>
       </div>
     </div>
     <div class="grid2">
-      <div class="block"><div class="block-h"><h2>À relancer</h2><a data-go="contacts">Contacts →</a></div>
-        ${due.length ? `<ul class="list">${due.slice(0, 6).map(c => `<li style="cursor:pointer" data-c="${esc(c.id)}"><span class="mono sub" style="color:var(--urgent)">${fmt(c.next_followup)}</span><span>${esc(c.name)} <span class="sub">· ${esc(c.firm || "")}</span></span></li>`).join("")}</ul>`
-          : `<p class="sub">Personne à relancer aujourd'hui.</p>`}</div>
-      <div class="block"><div class="block-h"><h2>Mon suivi</h2><a data-go="suivi">Ouvrir →</a></div>
-        ${exc.length ? exc.map(([k, l]) => `<div class="eyebrow" style="margin-top:14px">${k}</div><p style="font-family:var(--serif);font-size:17px;line-height:1.6;color:var(--ink-2);white-space:pre-line;margin:6px 0 14px">${esc(l.join("\n"))}</p>`).join("") : `<p class="sub">Ton carnet est vide.</p>`}</div>
+      <div class="block"><div class="block-h"><h2>Start-ups par secteur</h2><a data-go="startups">Tout voir →</a></div>
+        ${bySector.length ? `<ul class="list kv">${bySector.map(([s, n]) => `<li style="cursor:pointer" data-sector="${esc(s)}"><span>${esc(s)}</span><span class="mono">${n}</span></li>`).join("")}</ul>` : `<p class="sub">Pas encore d'offres.</p>`}</div>
+      <div class="block"><div class="block-h"><h2>Chercher aussi sur Welcome to the Jungle</h2></div>
+        <p class="sub" style="margin:0 0 10px">WTTJ interdit la lecture automatique : ces raccourcis ouvrent des recherches de stages déjà filtrées. Crée une alerte e-mail sur celles qui t'intéressent.</p>
+        <div class="chips">${WTTJ_QUERIES.slice(0, 6).map(([l, q]) => `<a class="chip" href="${esc(wttjSearch(q))}" target="_blank" rel="noopener">${esc(l)} ↗</a>`).join("")}</div></div>
     </div>`;
 }
 
-function vCibles() {
-  const f = F.cibles;
-  const all = DATA.jobs.filter(j => open(j) && j.section === "cible");
-  const doms = [["IB", "Investment Banking"], ["M&A", "M&A"], ["PE", "Private Equity"]];
-  const inD = k => all.filter(j => j.domain === k || (!j.domain && k === "IB"));
-  const inDom = inD(f.dom);
-  const subs = f.dom === "IB" ? ["Coverage / IBD", "ECM / DCM", "LevFin", "Restructuring", "Private Debt"] : [];
-  const jobs = inDom.filter(j => (!f.sub || j.sub === f.sub) && (!f.country || j.country === f.country) && matchQ(j, f.q)).sort(sortNew);
-  $("v-cibles").innerHTML = `
-    <h1 class="title">Mes cibles</h1>
-    <p class="lede">${DATA.cibles.length} grandes boîtes : bulge brackets, elite boutiques, M&A mid & large cap, top PE et dette privée.</p>
-    <div class="doms">${doms.map(([k, l]) => { const D = inD(k); return `<button class="dom ${f.dom === k ? "on" : ""}" data-dom="${k}">
-      <div class="name">${l}</div>
-      <div class="nums"><span><b>${D.filter(j => eligOf(j) === "eligible").length}</b>éligibles</span><span><b>${D.filter(j => eligOf(j) === "check").length}</b>à vérifier</span><span><b>${D.filter(isNew).length}</b>nouvelles</span></div></button>`; }).join("")}</div>
-    <div class="toolbar">
-      ${subs.length ? `<div class="chips">${["", ...subs].map(s => `<button class="chip ${f.sub === s ? "on" : ""}" data-sub="${s}">${s || "Tout"}</button>`).join("")}</div>` : ""}
-      <span class="spacer"></span>
-      <select class="field" data-f="cibles.country"><option value="">Tous les pays</option>${countries(inDom).map(c => `<option ${c === f.country ? "selected" : ""}>${esc(c)}</option>`).join("")}</select>
-      <input class="field search" type="search" placeholder="Rechercher" value="${esc(f.q)}" data-f="cibles.q">
-    </div>
-    ${eligSplit("cibles", jobs)}
-    <div class="section-h"><h2>À vérifier toi-même</h2><span class="sub">${DATA.shortlist.length} grandes boîtes que le radar ne peut pas lire</span></div>
-    ${shortlistHTML()}`;
-}
-
-function vPetites() {
-  const f = F.petites;
-  const all = DATA.jobs.filter(j => open(j) && j.section === "petite");
-  const jobs = all.filter(j => (!f.dom || j.domain === f.dom) && matchQ(j, f.q)).sort(sortNew);
+function vJobs(kind) {
+  const f = F[kind], isBig = kind === "bigtech";
+  const all = DATA.jobs.filter(j => open(j) && j.section === (isBig ? "bigtech" : "startup"));
+  const base = all.filter(j => isBig ? (!f.firm || j.company === f.firm) : (!f.sector || j.category === f.sector));
+  const jobs = base.filter(j => (!f.fam || j.domain === f.fam) && (!f.country || j.country === f.country) && matchQ(j, f.q)).sort(sortNew);
   const ok = all.filter(j => eligOf(j) !== "no");
-  $("v-petites").innerHTML = `
-    <h1 class="title">Petites boîtes</h1>
-    <p class="lede">Des offres en M&A, investment banking et private equity hors de tes cibles : idéal pour t'entraîner aux candidatures et aux entretiens.</p>
-    <div class="figures">
-      ${fig("Investment Banking", ok.filter(j => j.domain === "IB").length, "éligibles ou à vérifier")}
-      ${fig("M&A", ok.filter(j => j.domain === "M&A").length, "éligibles ou à vérifier")}
-      ${fig("Private Equity", ok.filter(j => j.domain === "PE").length, "éligibles ou à vérifier")}
-      ${fig("Boîtes", new Set(all.map(j => j.company)).size, `différentes · ${all.filter(isNew).length} offres nouvelles`)}
-    </div>
+  const famFig = FAMS.map(m => [m, ok.filter(j => j.domain === m).length]).sort((a, b) => b[1] - a[1]).slice(0, 4);
+  const firmsWith = [...new Set(all.map(j => j.company))].sort();
+  const manual = (DATA.firms || []).filter(x => !x.auto && x.bigtech === isBig);
+  $("v-" + kind).innerHTML = `
+    <h1 class="title">${isBig ? "Big Tech" : "Start-ups & scale-ups"}</h1>
+    <p class="lede">${isBig ? "Les grands noms et licornes internationales : souvent en P2, mais certains prennent en P1. Stages business en Europe uniquement."
+      : "Start-ups et scale-ups de la French Tech qui ont déjà levé des fonds : le terrain idéal pour une P1 où tu apprends vite. Stages business uniquement."}</p>
+    <div class="figures">${famFig.map(([m, n]) => `<div class="fig ${f.fam === m ? "accent" : ""}" data-fam="${kind}|${esc(m)}" style="cursor:pointer"><div class="k">${esc(m)}</div><div class="n">${n}</div><div class="l">éligibles ou à vérifier</div></div>`).join("")}</div>
     <div class="toolbar">
-      <div class="chips">${[["", "Tout"], ["IB", "Investment Banking"], ["M&A", "M&A"], ["PE", "Private Equity"]].map(([k, l]) => `<button class="chip ${f.dom === k ? "on" : ""}" data-pdom="${k}">${l}</button>`).join("")}</div>
-      <span class="spacer"></span><input class="field search" type="search" placeholder="Rechercher" value="${esc(f.q)}" data-f="petites.q">
+      ${isBig ? `<select class="field" data-f="${kind}.firm"><option value="">Toutes les boîtes</option>${firmsWith.map(x => opt(x, f.firm)).join("")}</select>`
+        : `<div class="chips">${["", ...SECTORS].map(s => `<button class="chip ${f.sector === s ? "on" : ""}" data-sec="${esc(s)}">${s || "Tous les secteurs"}<span class="mono" style="margin-left:6px;opacity:.6">${s ? all.filter(j => j.category === s).length : all.length}</span></button>`).join("")}</div>`}
+      <span class="spacer"></span>
+      <select class="field" data-f="${kind}.fam"><option value="">Tous les métiers</option>${FAMS.map(m => opt(m, f.fam)).join("")}</select>
+      <select class="field" data-f="${kind}.country"><option value="">Tous les pays</option>${countries(base).map(c => opt(c, f.country)).join("")}</select>
+      <input class="field search" type="search" placeholder="Rechercher" value="${esc(f.q)}" data-f="${kind}.q">
     </div>
-    ${eligSplit("petites", jobs)}`;
+    ${eligSplit(kind, jobs)}
+    ${manual.length ? `<div class="section-h"><h2>À vérifier toi-même</h2><span class="sub">${manual.length} boîtes dont le site n'est pas lisible automatiquement</span></div>${firmsHTML(manual)}` : ""}`;
 }
 
 async function vToutes() {
@@ -261,56 +178,114 @@ async function vToutes() {
   if (VIEW !== "toutes") return;
   const byId = new Map([...DATA.jobs, ...autres].map(j => [j.id, j]));
   const allOpen = [...byId.values()].filter(open);
-  const jobs = allOpen.filter(j => matchQ(j, f.q)).sort(sortNew);
-  $("v-toutes").innerHTML = `<h1 class="title">Toutes les offres</h1><p class="lede">Tous les stages repérés, quelle que soit la boîte ou le métier.</p>
+  const jobs = allOpen.filter(j => matchQ(j, f.q) && (!f.fam || (f.fam === "—" ? !j.domain : j.domain === f.fam))).sort(sortNew);
+  $("v-toutes").innerHTML = `<h1 class="title">Toutes les offres</h1><p class="lede">Tous les stages repérés, y compris ingénierie, design, juridique et hors Europe.</p>
     <div class="figures">
-      ${fig("Offres ouvertes", allOpen.length, "tous métiers confondus")}
-      ${fig("Nouvelles", allOpen.filter(isNew).length, "repérées ces dernières 24 h")}
-      ${fig("Éligibles", allOpen.filter(j => eligOf(j) === "eligible").length, `· ${allOpen.filter(j => eligOf(j) === "check").length} à vérifier`)}
+      ${fig("Stages ouverts", allOpen.length, "tous métiers confondus")}
+      ${fig("Nouveaux", allOpen.filter(isNew).length, "repérés ces dernières 24 h")}
+      ${fig("Business", allOpen.filter(j => j.section !== "autre").length, "start-ups + Big Tech")}
       ${fig("Boîtes", new Set(allOpen.map(j => j.company)).size, "différentes")}
     </div>
-    <div class="toolbar"><input class="field search" type="search" placeholder="Rechercher une boîte, un poste, une ville…" value="${esc(f.q)}" data-f="toutes.q"></div>
+    <div class="toolbar"><select class="field" data-f="toutes.fam"><option value="">Tous les métiers</option>${FAMS.map(m => opt(m, f.fam)).join("")}${opt("—", f.fam, "Autres (tech, design…)")}</select>
+      <input class="field search" type="search" placeholder="Rechercher une boîte, un poste, une ville…" value="${esc(f.q)}" data-f="toutes.q"></div>
     ${eligSplit("toutes", jobs)}`;
 }
 
-function vSprings() {
-  const f = F.springs;
-  const P = DATA.programmes || [];
-  const st = {open: p => p.status === "ouverte", soon: p => p.status === "à venir", all: () => true};
-  const rows = P.filter(st[f.st]).filter(p => !f.sector || (p.sectors || []).includes(f.sector))
-    .sort((a, b) => f.st === "open" ? (b.opened || "").localeCompare(a.opened || "") : (a.expected_open || "").localeCompare(b.expected_open || ""));
-  const label = p => p.status === "ouverte" ? `<span class="el eligible">Ouverte</span>${p.closes ? `<span class="dl" style="margin-top:4px">ferme le ${fmt(p.closes)}</span>` : ""}`
-    : p.status === "à venir" ? `<span class="el">${p.days === 0 ? "attendue aujourd'hui" : `dans ${p.days} j`}</span>`
-    : `<span class="muted sub">${p.status === "non surveillée" ? "à vérifier sur le site" : "pas encore repérée"}</span>`;
-  $("v-springs").innerHTML = `
-    <h1 class="title">Springs 2027</h1>
-    <p class="lede">Tous les programmes de la frise TrackR, avec la date d'ouverture de l'an dernier. « Ouverte » est détecté par le radar ou par L3vlUp.</p>
+/* ---------------------------------------------------------------- applications tracker (spreadsheet-like) */
+function vApps() {
+  const f = F.apps, all = Apps.all();
+  const groups = {actives: a => !["Refus", "Abandonné"].includes(a.status), todo: a => a.status === "À postuler",
+                  sent: a => ["Postulé", "Test / case", "Entretien"].includes(a.status), win: a => a.status === "Offre", lost: a => ["Refus", "Abandonné"].includes(a.status), all: () => true};
+  const rows = all.filter(groups[f.st]).sort((a, b) => STATUSES.indexOf(a.status) - STATUSES.indexOf(b.status) || (a.next || "9").localeCompare(b.next || "9") || (b.updated || "").localeCompare(a.updated || ""));
+  const sheet = (DATA.profile || {}).tracker_sheet_url;
+  const n = s => all.filter(a => a.status === s).length;
+  $("v-apps").innerHTML = `
+    <div class="head"><div><h1 class="title">Candidatures</h1>
+    <p class="lede">Ton tableau de suivi. Clique « Suivre » sur une offre pour l'ajouter ici, ou ajoute une candidature trouvée ailleurs (WTTJ, LinkedIn, réseau…).</p></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-newapp>Ajouter</button>
+      <button class="btn ghost" data-export>Exporter Excel</button><button class="btn ghost" data-import>Importer</button>
+      ${sheet ? `<a class="btn ghost" href="${esc(sheet)}" target="_blank" rel="noopener">Google Sheet ↗</a>` : ""}</div></div>
+    ${storageNote}
     <div class="figures">
-      ${fig("Ouvertes", P.filter(st.open).length, "candidatures possibles maintenant", "", "accent")}
-      ${fig("Sous 30 jours", P.filter(p => p.status === "à venir" && p.days <= 30).length, "ouvertures attendues")}
-      ${fig("Avec deadline", P.filter(p => p.status === "ouverte" && p.closes).length, "date de fermeture connue")}
-      ${fig("Programmes", P.length, "suivis au total")}
+      ${fig("À postuler", n("À postuler"), "dans ta liste")}
+      ${fig("Envoyées", n("Postulé") + n("Test / case") + n("Entretien"), `dont ${n("Entretien")} en entretien`, "", "accent")}
+      ${fig("Offres", n("Offre"), "reçues")}
+      ${fig("Taux de réponse", (() => { const s = all.filter(a => a.status !== "À postuler").length, r = all.filter(a => ["Test / case", "Entretien", "Offre", "Refus"].includes(a.status)).length; return s ? Math.round(100 * r / s) + " %" : "—"; })(), "candidatures avec une réponse")}
     </div>
-    <div class="toolbar">
-      <div class="seg">${[["open", "Ouvertes"], ["soon", "À venir"], ["all", "Toutes"]].map(([k, l]) => `<button data-sst="${k}" class="${f.st === k ? "on" : ""}">${l}<sup>${P.filter(st[k]).length}</sup></button>`).join("")}</div>
-      <span class="spacer"></span>
-      <select class="field" data-f="springs.sector"><option value="">Tous les secteurs</option>${[...new Set(P.flatMap(p => p.sectors || []))].sort().map(s => `<option ${s === f.sector ? "selected" : ""}>${esc(s)}</option>`).join("")}</select>
-    </div>
-    <div class="tablewrap panel"><table><thead><tr><th></th><th>Boîte</th><th>Programme</th><th>Attendue</th><th>Statut</th></tr></thead>
-    <tbody>${rows.map(p => `<tr class="click" data-href="${esc(p.job_url || p.url || "")}">
-      <td style="width:52px">${logo(p.company)}</td><td>${esc(p.company)}</td><td>${esc(p.program)}${(p.sectors || []).length ? `<div class="sub">${esc(p.sectors.join(" · "))}</div>` : ""}</td>
-      <td class="mono sub">${fmt(p.expected_open)}</td><td>${label(p)}</td></tr>`).join("") || `<tr><td colspan="5" class="empty">Rien ici.</td></tr>`}</tbody></table></div>`;
+    <div class="toolbar"><div class="seg">${[["actives", "En cours"], ["todo", "À postuler"], ["sent", "Envoyées"], ["win", "Offres"], ["lost", "Refus / abandon"], ["all", "Toutes"]]
+      .map(([k, l]) => `<button data-ast="${k}" class="${f.st === k ? "on" : ""}">${l}<sup>${all.filter(groups[k]).length}</sup></button>`).join("")}</div></div>
+    <div class="tablewrap panel"><table class="sheet"><thead><tr><th>Boîte</th><th>Poste</th><th>Statut</th><th>Postulé le</th><th>Prochaine étape</th><th>Contact</th><th>Notes</th><th></th></tr></thead>
+    <tbody>${rows.map(a => `<tr data-app="${esc(a.id)}">
+      <td><b>${esc(a.company)}</b><div class="sub">${esc([a.sector, a.location].filter(Boolean).join(" · "))}</div></td>
+      <td>${a.url ? `<a class="link" href="${esc(a.jobId ? "offre.html?id=" + encodeURIComponent(a.jobId) : a.url)}" ${a.jobId ? "" : 'target="_blank" rel="noopener"'}>${esc(a.title)}</a>` : esc(a.title)}<div class="sub">${esc(a.family || "")}${a.deadline ? ` · deadline ${fmt(a.deadline)}` : ""}</div></td>
+      <td><select class="field st-${STATUS_CLS[a.status]}" data-k="status">${STATUSES.map(s => opt(s, a.status)).join("")}</select></td>
+      <td><input class="field" type="date" data-k="applied" value="${esc(a.applied || "")}"></td>
+      <td><input class="field ${a.next && a.next <= todayISO() && !["Refus", "Abandonné"].includes(a.status) ? "late" : ""}" type="date" data-k="next" value="${esc(a.next || "")}"></td>
+      <td><input class="field" data-k="contact" value="${esc(a.contact || "")}" placeholder="—"></td>
+      <td><input class="field wide" data-k="notes" value="${esc(a.notes || "")}" placeholder="Étapes, ressenti, questions posées…"></td>
+      <td><button class="x" data-delapp="${esc(a.id)}" title="Supprimer">✕</button></td></tr>`).join("")
+      || `<tr><td colspan="8" class="empty">Rien ici. Clique « Suivre » sur une offre, ou « Ajouter ».</td></tr>`}</tbody></table></div>`;
+}
+function appForm() {
+  $("cdlg").innerHTML = `<form method="dialog" id="aform">
+    <h2 class="title" style="font-size:28px;margin-bottom:22px">Nouvelle candidature</h2>
+    <div class="grid2"><label class="f">Boîte<input name="company" required></label><label class="f">Poste<input name="title" required></label></div>
+    <div class="grid2"><label class="f">Lien de l'offre<input name="url" type="url" placeholder="https://…"></label><label class="f">Lieu<input name="location"></label></div>
+    <div class="grid2"><label class="f">Secteur<select name="sector"><option></option>${SECTORS.map(s => `<option>${esc(s)}</option>`).join("")}<option>Autre</option></select></label>
+      <label class="f">Métier<select name="family"><option></option>${FAMS.map(s => `<option>${esc(s)}</option>`).join("")}</select></label></div>
+    <div class="grid2"><label class="f">Statut<select name="status">${STATUSES.map(s => `<option>${esc(s)}</option>`).join("")}</select></label>
+      <label class="f">Postulé le<input name="applied" type="date"></label></div>
+    <label class="f">Notes<textarea name="notes" placeholder="Source (WTTJ, LinkedIn, contact…), étapes du process…"></textarea></label>
+    <div class="actions"><button class="btn ghost" value="cancel" formnovalidate>Fermer</button><button class="btn" value="saveapp">Enregistrer</button></div></form>`;
+  $("cdlg").dataset.id = "";
+  $("cdlg").showModal();
 }
 
+/* Excel export / import (SheetJS, loaded only when needed) */
+const XCOLS = [["id", "ID"], ["company", "Boîte"], ["title", "Poste"], ["status", "Statut"], ["applied", "Postulé le"], ["next", "Prochaine étape"],
+               ["contact", "Contact"], ["notes", "Notes"], ["sector", "Secteur"], ["family", "Métier"], ["location", "Lieu"], ["deadline", "Deadline"],
+               ["url", "Lien"], ["jobId", "ID radar"], ["updated", "Mis à jour"]];
+function loadXLSX() {
+  if (window.XLSX) return Promise.resolve();
+  return new Promise((ok, ko) => { const s = document.createElement("script"); s.src = "https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"; s.onload = ok; s.onerror = ko; document.head.appendChild(s); });
+}
+async function exportXLSX() {
+  await loadXLSX();
+  const rows = Apps.all().map(a => Object.fromEntries(XCOLS.map(([k, l]) => [l, a[k] || ""])));
+  const ws = XLSX.utils.json_to_sheet(rows, {header: XCOLS.map(([, l]) => l)});
+  ws["!cols"] = XCOLS.map(([k]) => ({wch: {title: 42, notes: 50, url: 40, company: 20}[k] || 14}));
+  const wb = XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb, ws, "Candidatures");
+  if (CONTACTS.length) XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(CONTACTS.map(c => ({Nom: c.name, Boîte: c.firm, Poste: c.role, "E-mail": c.email, LinkedIn: c.linkedin, "Dernier échange": c.last_exchange || "", Relance: c.next_followup || "", Notes: (c.notes || []).map(n => n.d + " : " + n.text).join(" | ")}))), "Contacts");
+  XLSX.writeFile(wb, `candidatures-${todayISO()}.xlsx`);
+}
+async function importXLSX(file) {
+  await loadXLSX();
+  const wb = XLSX.read(await file.arrayBuffer(), {cellDates: false});
+  const rows = XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]], {defval: "", raw: false});
+  const byLabel = Object.fromEntries(XCOLS.map(([k, l]) => [l.toLowerCase(), k]));
+  const cur = Apps.all();
+  let n = 0;
+  for (const r of rows) {
+    const a = {};
+    for (const [h, v] of Object.entries(r)) { const k = byLabel[h.trim().toLowerCase()]; if (k) a[k] = String(v).trim(); }
+    if (!a.company && !a.title) continue;
+    if (a.status && !STATUSES.includes(a.status)) a.status = "À postuler";
+    const old = cur.find(x => (a.id && x.id === a.id) || (x.company === a.company && x.title === a.title));
+    Apps.upsert({...(old || {}), ...a, id: old ? old.id : undefined, status: a.status || (old && old.status) || "À postuler"}); n++;
+  }
+  alert(`${n} candidature${n > 1 ? "s" : ""} importée${n > 1 ? "s" : ""}.`);
+}
+
+/* ---------------------------------------------------------------- contacts (this browser) */
 function vContacts() {
   const today = todayISO();
   const rows = [...CONTACTS].sort((a, b) => (a.next_followup || "9").localeCompare(b.next_followup || "9") || (a.name || "").localeCompare(b.name || ""));
   const month = today.slice(0, 7);
   $("v-contacts").innerHTML = `
     <div class="head"><div><h1 class="title">Contacts</h1>
-    <p class="lede">Les personnes que tu as contactées ou que tu veux contacter, et où tu en es avec chacune.</p></div>
+    <p class="lede">Les personnes rencontrées (alumni EDHEC, recruteurs, salariés croisés sur LinkedIn…) et où tu en es avec chacune.</p></div>
     <button class="btn" data-newc>Ajouter un contact</button></div>
-    ${loginBox()}
+    ${storageNote}
     <div class="figures">
       ${fig("Contacts", CONTACTS.length, "dans ton réseau")}
       ${fig("À relancer", CONTACTS.filter(c => c.next_followup && c.next_followup <= today).length, "aujourd'hui ou en retard")}
@@ -343,31 +318,45 @@ function contactForm(c) {
   $("cdlg").showModal();
 }
 
-function vSuivi() {
-  const st = USER ? "synchronisé" : "dans ce navigateur";
-  const paper = (k, title, hint, ph) => `<div class="paper"><div class="paper-h"><span><span class="eyebrow">${title}</span><span class="sub" style="margin-left:10px">${hint}</span></span><span class="saved" id="saved-${k}">${st}</span></div>
-    <textarea class="notebook" data-note="${k}" placeholder="${ph}">${esc(NOTE[k])}</textarea></div>`;
-  $("v-suivi").innerHTML = `
-    <h1 class="title">Mon suivi</h1>
-    <p class="lede">Tes deux carnets : les springs d'un côté, les vraies candidatures de stage de l'autre. Écris comme tu veux, c'est enregistré automatiquement.</p>
-    ${loginBox()}
-    <div class="grid2 suivi">
-      ${paper("springs", "Springs", "spring weeks, insight programmes", "Ex. 2 déc. — Goldman Sachs Spring Week : candidature envoyée, HireVue à faire avant le 10…")}
-      ${paper("stages", "Candidatures", "stages de césure, off-cycle", "Ex. 3 déc. — Lazard M&A Paris (juil. 2027) : candidature envoyée, test en ligne reçu…")}
-    </div>`;
+/* ---------------------------------------------------------------- firms directory */
+function firmsHTML(firms) {
+  const checks = PREFS.checked || {};
+  const groups = {};
+  for (const s of firms) (groups[s.sector || "Autres"] = groups[s.sector || "Autres"] || []).push(s);
+  const cats = Object.keys(groups).sort((a, b) => groups[b].length - groups[a].length || a.localeCompare(b));
+  return `<div class="firms">${cats.map(c => `<div class="firmcat"><h3><span>${esc(c)}</span><span class="mono">${groups[c].length}</span></h3>
+    ${groups[c].sort((a, b) => a.name.localeCompare(b.name)).map(s => { const seen = checks[s.name] && Date.now() - new Date(checks[s.name]) < 7 * 864e5; return `<div class="firm-i">${logo(s.name)}
+      <div style="flex:1;min-width:0"><div>${esc(s.name)} ${s.open ? `<span class="mono sub">· ${s.open} stage${s.open > 1 ? "s" : ""}</span>` : ""}</div>
+        <div class="sub">${esc(s.label || "")}${s.auto ? " · lu automatiquement" : " · à vérifier toi-même"}${checks[s.name] ? ` · vu ${ago(checks[s.name])}` : ""}</div>
+        <div class="lks">${firmLinks(s)}</div></div>
+      ${s.auto ? "" : `<button class="btn ghost small ${seen ? "done" : ""}" data-check="${esc(s.name)}">${seen ? "✓ Vu" : "Vérifié"}</button>`}</div>`; }).join("")}
+  </div>`).join("")}</div>`;
+}
+function vFirms() {
+  const f = F.firms, all = DATA.firms || [];
+  const firms = all.filter(x => !f.sector || x.sector === f.sector);
+  $("v-firms").innerHTML = `
+    <h1 class="title">Boîtes</h1>
+    <p class="lede">Les ${all.length} boîtes suivies, rangées par secteur. Pour chacune : son site carrières, ses offres sur Welcome to the Jungle et sur LinkedIn.
+      Pour en ajouter, modifie <span class="mono">companies.csv</span> (ou demande à Claude). Liste officielle : <a class="link" href="https://lafrenchtech.gouv.fr/fr/programmes-et-initiatives/french-tech-next40-120/" target="_blank" rel="noopener">French Tech Next40 / 120 ↗</a></p>
+    <div class="block"><div class="block-h"><h2>Recherches Welcome to the Jungle</h2><span class="sub">stages, déjà filtrées</span></div>
+      <div class="chips">${WTTJ_QUERIES.map(([l, q]) => `<a class="chip" href="${esc(wttjSearch(q))}" target="_blank" rel="noopener">${esc(l)} ↗</a>`).join("")}</div></div>
+    <div class="toolbar"><div class="chips">${["", ...SECTORS, "Autre"].filter(s => !s || all.some(x => x.sector === s)).map(s => `<button class="chip ${f.sector === s ? "on" : ""}" data-fsec="${esc(s)}">${s || "Tous"}</button>`).join("")}</div></div>
+    <div class="section-h"><h2>Start-ups & scale-ups</h2><span class="sub">${firms.filter(x => !x.bigtech).length}</span></div>
+    ${firmsHTML(firms.filter(x => !x.bigtech))}
+    <div class="section-h"><h2>Big Tech & licornes internationales</h2><span class="sub">${firms.filter(x => x.bigtech).length}</span></div>
+    ${firmsHTML(firms.filter(x => x.bigtech))}`;
 }
 
 function vStats() {
   const s = DATA.stats || {}, sd = s.same_day || [0, 0];
-  const checks = PREFS.checked || {};
-  const seenWeek = (DATA.shortlist || []).filter(x => checks[x.name] && Date.now() - new Date(checks[x.name]) < 7 * 864e5).length;
   $("v-stats").innerHTML = `
     <h1 class="title">Stats</h1>
     <p class="lede">Le radar en un coup d'œil.</p>
     <div class="figures">
-      ${fig("Cette semaine", s.week_total ?? "—", `offres repérées, dont ${s.week_cibles ?? 0} dans tes cibles`, "", "accent")}
-      ${fig("Réactivité", sd[1] ? Math.round(100 * sd[0] / sd[1]) + " %" : "—", "repérées le jour de leur publication")}
-      ${fig("Boîtes repérées", s.firms_spotted ?? "—", "avec au moins une offre")}
+      ${fig("Cette semaine", s.week_total ?? "—", `stages repérés, dont ${s.week_cibles ?? 0} business`, "", "accent")}
+      ${fig("Réactivité", sd[1] ? Math.round(100 * sd[0] / sd[1]) + " %" : "—", "repérés le jour de leur publication")}
+      ${fig("Boîtes repérées", s.firms_spotted ?? "—", "avec au moins un stage")}
       ${fig("Boîtes vérifiées", s.firms_checked ?? "—", "automatiquement à chaque scan")}
     </div>
     <div class="block"><div class="block-h"><h2>Santé du radar</h2></div>
@@ -375,44 +364,51 @@ function vStats() {
         <li><span>Dernier scan</span><span id="statscan" class="mono">—</span></li>
         <li><span>Sources qui répondent</span><span class="mono">${s.sources_ok ?? "—"} / ${s.sources_total ?? "—"}</span></li>
         <li><span>Sources en panne</span><span>${(s.down || []).length ? esc(s.down.join(", ")) : "aucune"}</span></li>
-        <li><span>Boîtes à vérifier à la main</span><span class="mono">${(DATA.shortlist || []).length} · ${seenWeek} vues cette semaine</span></li>
-      </ul></div>
-    <div class="section-h"><h2>Boîtes à vérifier à la main</h2><span class="sub">Le radar ne peut pas lire leur site : ouvre-les de temps en temps, puis clique « Vérifié ».</span></div>
-    ${shortlistHTML()}`;
+        <li><span>Boîtes à vérifier à la main</span><span class="mono">${(DATA.firms || []).filter(x => !x.auto).length}</span></li>
+      </ul></div>`;
   lastScan().then(d => { if (d && $("statscan")) $("statscan").textContent = `${hhmm(d)} · ${ago(d)}`; });
 }
 
 /* ============================================================ routing */
-const VIEWS = {home: vHome, cibles: vCibles, petites: vPetites, toutes: vToutes, springs: vSprings, contacts: vContacts, suivi: vSuivi, stats: vStats};
+const VIEWS = {home: vHome, startups: () => vJobs("startups"), bigtech: () => vJobs("bigtech"), toutes: vToutes, apps: vApps, contacts: vContacts, firms: vFirms, stats: vStats};
 function render() {
   Object.keys(VIEWS).forEach(v => $("v-" + v).hidden = v !== VIEW);
   document.querySelectorAll(".tab").forEach(t => { t.classList.toggle("on", t.dataset.v === VIEW); if (t.dataset.v === VIEW) t.scrollIntoView({block: "nearest", inline: "center"}); });
   VIEWS[VIEW]();
   const J = DATA.jobs.filter(open);
-  $("n-cibles").textContent = J.filter(j => j.section === "cible" && isNew(j)).length || "";
-  $("n-petites").textContent = J.filter(j => j.section === "petite" && isNew(j)).length || "";
-  $("n-springs").textContent = (DATA.programmes || []).filter(p => p.status === "ouverte").length || "";
+  $("n-startups").textContent = J.filter(j => j.section === "startup" && isNew(j)).length || "";
+  $("n-bigtech").textContent = J.filter(j => j.section === "bigtech" && isNew(j)).length || "";
+  $("n-apps").textContent = Apps.all().filter(a => a.next && a.next <= todayISO() && !["Refus", "Abandonné"].includes(a.status)).length || "";
   $("n-contacts").textContent = CONTACTS.filter(c => c.next_followup && c.next_followup <= todayISO()).length || "";
 }
 function go(v) { VIEW = v; EXPAND = {}; history.replaceState(null, "", "#" + v); render(); window.scrollTo({top: 0}); }
 
 /* ============================================================ events */
 document.addEventListener("click", async e => {
-  const t = e.target.closest("[data-v],[data-go],[data-dom],[data-sub],[data-pdom],[data-sst],[data-more],[data-check],[data-newc],[data-c],[data-delc],[data-href],[data-logout]");
+  const t = e.target.closest("[data-v],[data-go],[data-sec],[data-sector],[data-fam],[data-fsec],[data-ast],[data-more],[data-check],[data-newc],[data-c],[data-delc],[data-newapp],[data-delapp],[data-export],[data-import]");
   if (!t) return;
   const d = t.dataset;
   if (d.v || d.go) return go(d.v || d.go);
-  if (d.dom) { F.cibles.dom = d.dom; F.cibles.sub = ""; EXPAND = {}; return render(); }
-  if (d.sub !== undefined) { F.cibles.sub = d.sub; return render(); }
-  if (d.pdom !== undefined) { F.petites.dom = d.pdom; return render(); }
-  if (d.sst) { F.springs.st = d.sst; return render(); }
+  if (d.sector !== undefined) { F.startups.sector = d.sector; return go("startups"); }
+  if (d.sec !== undefined) { F.startups.sector = d.sec; EXPAND = {}; return render(); }
+  if (d.fam) { const [k, m] = d.fam.split("|"); F[k].fam = F[k].fam === m ? "" : m; EXPAND = {}; return render(); }
+  if (d.fsec !== undefined) { F.firms.sector = d.fsec; return render(); }
+  if (d.ast) { F.apps.st = d.ast; return render(); }
   if (d.more) { EXPAND[d.more] = true; return render(); }
-  if (d.check) { PREFS.checked = {...(PREFS.checked || {}), [d.check]: new Date().toISOString()}; await Store.savePrefs(PREFS); return render(); }
+  if (d.check) { PREFS.checked = {...(PREFS.checked || {}), [d.check]: new Date().toISOString()}; savePrefs(); return render(); }
   if (d.newc !== undefined) return contactForm();
   if (d.c) return contactForm(CONTACTS.find(c => String(c.id) === d.c));
-  if (d.delc) { if (confirm("Supprimer ce contact ?")) { await Store.deleteContact(d.delc); CONTACTS = await Store.contacts(); $("cdlg").close(); render(); } return; }
-  if (d.href !== undefined) { if (d.href) window.open(d.href, "_blank", "noopener"); return; }
-  if (d.logout !== undefined) { await SB.auth.signOut(); USER = null; await initStore(); return render(); }
+  if (d.delc) { if (confirm("Supprimer ce contact ?")) { CONTACTS = CONTACTS.filter(x => x.id !== d.delc); saveContacts(); $("cdlg").close(); render(); } return; }
+  if (d.newapp !== undefined) return appForm();
+  if (d.delapp) { if (confirm("Supprimer cette candidature ?")) { Apps.remove(d.delapp); render(); } return; }
+  if (d.export !== undefined) { try { await exportXLSX(); } catch (err) { alert("Export impossible : " + err.message); } return; }
+  if (d.import !== undefined) return $("importfile").click();
+});
+$("importfile").addEventListener("change", async e => {
+  const file = e.target.files[0]; e.target.value = "";
+  if (!file) return;
+  try { await importXLSX(file); } catch (err) { alert("Import impossible : " + err.message); }
+  render();
 });
 document.addEventListener("input", e => {
   const k = e.target.dataset && e.target.dataset.f;
@@ -420,47 +416,50 @@ document.addEventListener("input", e => {
     const [v, f] = k.split("."); F[v][f] = e.target.value; EXPAND = {}; const pos = e.target.selectionStart; render();
     const el = document.querySelector(`[data-f="${k}"]`); if (el) { el.focus(); el.setSelectionRange(pos, pos); }
   }
-  if (e.target.dataset && e.target.dataset.note) {
-    const k = e.target.dataset.note, el = $("saved-" + k);
-    NOTE = {...NOTE, [k]: e.target.value}; el.textContent = "…";
-    clearTimeout(window._nt); window._nt = setTimeout(async () => {
-      try { await Store.saveNotebook(NOTE); el.textContent = "enregistré à " + hhmm(new Date()); } catch (err) { el.textContent = "erreur d'enregistrement"; }
-    }, 800);
-  }
 });
 document.addEventListener("change", e => {
   const k = e.target.dataset && e.target.dataset.f;
-  if (k && e.target.tagName === "SELECT") { const [v, f] = k.split("."); F[v][f] = e.target.value; render(); }
+  if (k && e.target.tagName === "SELECT") { const [v, f] = k.split("."); F[v][f] = e.target.value; EXPAND = {}; return render(); }
+  const tr = e.target.closest("tr[data-app]");
+  if (tr && e.target.dataset.k) {  // inline edit in the applications sheet
+    const a = Apps.all().find(x => x.id === tr.dataset.app);
+    if (!a) return;
+    a[e.target.dataset.k] = e.target.value;
+    if (e.target.dataset.k === "status" && e.target.value !== "À postuler" && !a.applied) a.applied = todayISO();
+    Apps.upsert(a);
+    if (e.target.tagName === "SELECT") render();
+  }
 });
-document.addEventListener("submit", async e => {
-  if (e.target.id !== "login") return;
-  e.preventDefault();
-  const f = new FormData(e.target);
-  const {data, error} = await SB.auth.signInWithPassword({email: f.get("email"), password: f.get("pw")});
-  if (error) { $("loginmsg").textContent = "Identifiants incorrects."; return; }
-  USER = data.user; await initStore(); render();
-});
-$("cdlg").addEventListener("close", async () => {
-  if ($("cdlg").returnValue !== "save") return;
+$("cdlg").addEventListener("close", () => {
+  const rv = $("cdlg").returnValue;
+  if (rv === "saveapp") {
+    const f = Object.fromEntries(new FormData($("aform")));
+    Apps.upsert({company: f.company.trim(), title: f.title.trim(), url: f.url.trim(), location: f.location.trim(), sector: f.sector, family: f.family,
+                 status: f.status, applied: f.applied || (f.status !== "À postuler" ? todayISO() : ""), next: "", contact: "", notes: f.notes.trim(), deadline: ""});
+    return render();
+  }
+  if (rv !== "save") return;
   const f = Object.fromEntries(new FormData($("cform")));
   const old = CONTACTS.find(c => String(c.id) === $("cdlg").dataset.id) || {notes: []};
   const c = {...old, name: f.name.trim(), firm: f.firm.trim(), role: f.role.trim(), team: f.team.trim(), email: f.email.trim(), phone: f.phone.trim(),
-             linkedin: f.linkedin.trim(), how_met: f.how_met.trim(), last_exchange: f.last_exchange || null, next_followup: f.next_followup || null};
+             linkedin: f.linkedin.trim(), how_met: f.how_met.trim(), last_exchange: f.last_exchange || null, next_followup: f.next_followup || null,
+             updated_at: new Date().toISOString()};
+  if (!c.id) c.id = "c" + Date.now().toString(36);
   if (f.note.trim()) { c.notes = [...(old.notes || []), {d: todayISO(), text: f.note.trim()}]; c.last_exchange = c.last_exchange || todayISO(); }
-  try { await Store.saveContact(c); CONTACTS = await Store.contacts(); } catch (err) { alert("Impossible d'enregistrer : " + err.message); }
+  CONTACTS = [...CONTACTS.filter(x => x.id !== c.id), c]; saveContacts();
   render();
 });
 
 /* ============================================================ boot */
 (async () => {
-  try { await loadData(); } catch (e) { $("v-home").innerHTML = `<p class="empty">Pas encore de données.</p>`; return; }
-  await initStore();
+  try { await loadData(); } catch (e) { $("v-home").innerHTML = `<p class="empty">Pas encore de données : lance un premier scan (GitHub → Actions → Radar Stages → Run workflow).</p>`; return; }
   const h = location.hash.slice(1); if (VIEWS[h]) VIEW = h;
   render(); showLive();
   if (document.fonts) document.fonts.ready.then(() => { const t = document.querySelector(".tab.on"); if (t) t.scrollIntoView({block: "nearest", inline: "center"}); });
   addEventListener("hashchange", () => { const v = location.hash.slice(1); if (VIEWS[v] && v !== VIEW) go(v); });
   setInterval(showLive, 60e3);
-  const refresh = async () => { await loadData(); AUTRES = null; showLive(); if (VIEW !== "suivi" && !$("cdlg").open && document.activeElement.type !== "search") render(); };
+  const busy = () => $("cdlg").open || ["search", "date", "text"].includes(document.activeElement.type) || document.activeElement.tagName === "SELECT";
+  const refresh = async () => { await loadData(); AUTRES = null; showLive(); if (!busy()) render(); };
   setInterval(refresh, 5 * 60e3);
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") refresh(); });
 })();

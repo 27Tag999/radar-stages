@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Offre — Radar</title>
+<title>Offre — Radar Stages Tech</title>
 <meta name="theme-color" content="#0e0d0b">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230e0d0b'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23ece7de' stroke-width='1.6'/><circle cx='16' cy='16' r='2.4' fill='%23ece7de'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612011442">
+<link rel="stylesheet" href="style.css?v=202612013">
 </head>
 <body>
 <header>
-  <div class="wrap"><div class="bar" style="padding-bottom:18px"><a class="mark" href="./">Radar <i>stages</i></a><span class="live" id="live"></span></div></div>
+  <div class="wrap"><div class="bar" style="padding-bottom:18px"><a class="mark" href="./">Radar <i>stages tech</i></a><span class="live" id="live"></span></div></div>
 </header>
 <main class="wrap" id="page" style="max-width:880px;padding-bottom:90px"><p class="empty">Chargement…</p></main>
 
-<script src="common.js?v=202612011442"></script>
+<script src="common.js?v=202612013"></script>
 <script>
 const SYM = {ok: "✓", check: "?", no: "✕"};
 const VERDICT = {eligible: "Tu es éligible", check: "À vérifier", no: "Tu n'es pas éligible"};
@@ -43,16 +43,19 @@ const VERDICT = {eligible: "Tu es éligible", check: "À vérifier", no: "Tu n'e
   const sec = (txt && txt.sections) || {};
   const bullets = (title, arr) => arr && arr.length ? `<div class="block" style="margin-top:18px"><div class="block-h"><h2>${title}</h2></div><ul class="bul">${arr.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : "";
   const extras = [...(d.documents || []), ...(d.tests || [])];
-  const where = [j.domain ? DOMAIN_LABEL[j.domain] + (j.sub ? " · " + j.sub : "") : j.team, j.cycle, j.via ? "via " + j.via.split(" · ")[0] : ""].filter(Boolean).join(" · ");
+  const where = [j.domain, j.category, j.label, j.cycle].filter(Boolean).join(" · ");
+  const track = () => { const a = Apps.byJob(j.id); return a
+    ? `<a class="btn ghost" href="./#apps">Dans mes candidatures : ${esc(a.status)} →</a>`
+    : `<button class="btn ghost" data-track="À postuler">+ Suivre</button><button class="btn ghost" data-track="Postulé">✓ J'ai postulé</button>`; };
 
   $("page").innerHTML = `
-    <a class="back" href="./#${j.section === "cible" ? "cibles" : j.section === "petite" ? "petites" : "toutes"}">← Retour</a>
+    <a class="back" href="./#${SECTION_TAB[j.section] || "toutes"}">← Retour</a>
     <div class="offer-hero">${logo(j.company)}<div>
       <div class="eyebrow">${esc(j.company)}${j.closed ? " · offre fermée" : ""}</div>
       <h1 class="title" style="margin-top:8px">${esc(j.title)}</h1>
       <p class="lede">${esc(where)}</p>
-      <div style="display:flex;gap:10px;margin-top:22px;flex-wrap:wrap;align-items:center">
-        <a class="btn" href="${esc(j.url)}" target="_blank" rel="noopener">Postuler sur le site ↗</a><span class="el ${e.status}">${VERDICT[e.status]}</span>
+      <div class="offer-actions">
+        <a class="btn" href="${esc(j.url)}" target="_blank" rel="noopener">Postuler sur le site ↗</a><span id="track">${track()}</span><span class="el ${e.status}">${VERDICT[e.status]}</span>
       </div></div></div>
     <div class="facts">${facts.map(([l, v]) => `<div><span class="eyebrow">${l}</span><b class="${l === "Deadline" && dl != null && dl <= 3 ? "dl urgent" : ""}">${esc(v)}</b></div>`).join("")}</div>
 
@@ -67,6 +70,12 @@ const VERDICT = {eligible: "Tu es éligible", check: "À vérifier", no: "Tu n'e
 
     ${txt && txt.text ? `<details class="fold" style="margin-top:18px"><summary>Description complète</summary><div class="prose">${esc(txt.text)}</div></details>`
       : `<p class="notice" style="margin-top:18px">Le radar n'a pas encore lu la description de cette offre. Elle sera disponible au prochain scan, ou sur <a class="link" href="${esc(j.url)}" target="_blank" rel="noopener">le site de l'offre</a>.</p>`}`;
+  document.addEventListener("click", ev => {
+    const b = ev.target.closest("[data-track]");
+    if (!b) return;
+    Apps.fromJob(j, b.dataset.track);
+    $("track").innerHTML = track();
+  });
 })();
 </script>
 </body>

@@ -1,150 +1,120 @@
-name,category,tier,hq,cible,source,source_id,source_url,careers_url
-BNP Paribas,Banque BB,1,Paris,1,manuel,,,https://group.bnpparibas/
-Bank of America,Banque BB,1,New York,1,workday,ghr.wd1/lateral-emea|Lateral-US,,https://careers.bankofamerica.com
-Barclays,Banque BB,1,London,1,workday,barclays.wd3/External_Career_Site_Barclays,,https://search.jobs.barclays
-Citi,Banque BB,1,New York,1,workday,citi.wd5/2,,https://jobs.citi.com
-Crédit Agricole CIB,Banque BB,1,Paris,1,html,/offre-de-emploi/emploi-[a-z0-9-]+_\d+\.aspx,https://jobs.ca-cib.com/offre-de-emploi/liste-offres.aspx?mode=list,https://www.ca-cib.com/careers
-Deutsche Bank,Banque BB,1,Frankfurt,1,beesite,api-deutschebank.beesite.de,,https://careers.db.com
-Goldman Sachs,Banque BB,1,New York,1,goldman,,,https://www.goldmansachs.com/careers
-HSBC,Banque BB,1,London,1,html,"/external/(?:JobDetail|PipelineDetail)/[^\""']+/\d+",https://mycareer.hsbc.com/en_GB/external/SearchJobs/?keyword=intern,https://www.hsbc.com/careers
-J.P. Morgan,Banque BB,1,New York,1,oracle,jpmc.fa.oraclecloud.com/CX_1001,,https://careers.jpmorgan.com
-Jefferies,Banque BB,1,New York,1,oleeo,jefferies,,https://www.jefferies.com/careers
-Morgan Stanley,Banque BB,1,New York,1,oleeo,morganstanley,,https://www.morganstanley.com/careers
-Natixis CIB,Banque BB,1,Paris,1,manuel,,,https://www.natixis.com/en/careers
-Société Générale,Banque BB,1,Paris,1,manuel,,,https://careers.societegenerale.com
-UBS,Banque BB,1,Zurich,1,manuel,,,https://www.ubs.com/
-Centerview Partners,Boutique M&A,1,New York,1,manuel,,,https://www.centerviewpartners.com/
-Evercore,Boutique M&A,1,New York,1,oleeo,evercore,,https://www.evercore.com/careers
-Evercore,Boutique M&A,1,New York,1,smartrecruiters,Wiser|Evercore,,https://www.evercore.com/careers/students-graduates/students-graduates-europe-asia/
-Houlihan Lokey,Boutique M&A,1,Los Angeles,1,workday,hl.wd1/Campus|Corporate,,https://hl.com/careers
-Lazard,Boutique M&A,1,New York,1,oracle,icbpjb.fa.ocs.oraclecloud.com/LazardProfessionalCareers,,https://www.lazard.com/careers
-Messier & Associés,Boutique M&A,1,Paris,1,manuel,,,https://www.messierassocies.com
-Moelis & Company,Boutique M&A,1,New York,1,workday,moelis.wd1/University-Hires|Experienced-Hires,,https://www.moelis.com/careers
-PJT Partners,Boutique M&A,1,New York,1,workday,pjtpartners.wd1/Careers,,https://www.pjtpartners.com/careers
-Perella Weinberg Partners,Boutique M&A,1,New York,1,oleeo,pwpcareers,,https://pwpartners.com/careers
-Rothschild & Co,Boutique M&A,1,Paris,1,workday,rothschildandco.wd3/Rothschildandco_Interns|Rothschildandco_Lateral,,https://www.rothschildandco.com/en/careers
-Rothschild & Co,Boutique M&A,1,Paris,1,oleeo,rothschildandco,,https://www.rothschildandco.com/en/careers
-Ares Management,Dette Privée,1,Los Angeles,1,workday,aresmgmt.wd1/External,,https://www.aresmgmt.com/careers
-Blue Owl,Dette Privée,1,New York,1,workday,blueowl.wd1/blueowl,,https://www.blueowl.com/careers
-HPS Investment Partners,Dette Privée,1,New York,1,greenhouse,hpsinvestmentpartners,,https://www.hpspartners.com/careers
-Oaktree Capital,Dette Privée,1,Los Angeles,1,workday,oaktree.wd1/Oaktree,,https://www.oaktreecapital.com/careers
-Sixth Street,Dette Privée,1,San Francisco,1,workday,sixthstreet.wd1/sixthstreetcareers,,https://sixthstreet.com/careers
-Antin Infrastructure Partners,Infra / Real Assets,1,Paris,1,teamtailor,antininfrastructurepartners-1655458195,,https://www.antin-ip.com/careers
-CPP Investments,Investisseur institutionnel,1,Toronto,,workday,cppib.wd10/cppinvestments,,https://www.cppinvestments.com/careers
-Alantra,M&A Mid-Market,1,Madrid,1,workday,alantra.wd3/Alantra,,https://www.alantra.com/careers
-DC Advisory,M&A Mid-Market,1,London,1,manuel,,,https://www.dcadvisory.com/
-Lincoln International,M&A Mid-Market,1,Chicago,1,greenhouse,lincolninternational,,https://www.lincolninternational.com/careers
-Oddo BHF,M&A Mid-Market,1,Paris,1,manuel,,,https://www.oddo-bhf.com/fr/carrieres
-Advent International,Private Equity,1,Boston,1,workday,adventinternational.wd12/AdventCareers,,https://www.adventinternational.com/careers
-Apax Partners,Private Equity,1,London,1,lever,apax,,https://www.apax.com/careers
-Apollo,Private Equity,1,New York,1,workday,athene.wd5/Apollo_Careers,,https://www.apollo.com/careers
-Ardian,Private Equity,1,Paris,1,workday,ardian.wd103/ArdianCareers,,https://www.ardian.com/careers
-Astorg,Private Equity,1,Paris,1,manuel,,,https://www.astorg.com/
-Bain Capital,Private Equity,1,Boston,1,workday,baincapital.wd1/External_Public,,https://www.baincapital.com/careers
-Blackstone,Private Equity,1,New York,1,workday,blackstone.wd1/Blackstone_Campus_Careers|Blackstone_Careers,,https://www.blackstone.com/careers
-Bridgepoint,Private Equity,1,London,1,manuel,,,https://www.bridgepoint.eu/
-Brookfield,Private Equity,1,Toronto,1,workday,brookfield.wd5/brookfield,,https://www.brookfield.com/careers
-CVC Capital Partners,Private Equity,1,Luxembourg,1,manuel,,,https://www.cvc.com/
-Carlyle,Private Equity,1,Washington,1,workday,carlyle.wd1/Carlyle,,https://www.carlyle.com/careers
-Cinven,Private Equity,1,London,1,pinpoint,cinven,,https://www.cinven.com/careers
-EQT,Private Equity,1,Stockholm,1,greenhouse,eqtpartners,,https://eqtgroup.com/careers
-Eurazeo,Private Equity,1,Paris,1,manuel,,,https://www.eurazeo.com/
-General Atlantic,Private Equity,1,New York,1,greenhouse,generalatlantic,,https://www.generalatlantic.com/careers
-Hg,Private Equity,1,London,1,manuel,,,https://hgcapital.com/
-ICG,Private Equity,1,London,1,workday,icg.wd3/external_careers,,https://www.icgam.com/careers
-KKR,Private Equity,1,New York,1,greenhouse,staged,,https://www.kkr.com/careers
-PAI Partners,Private Equity,1,Paris,1,recruitee,paipartners,,https://www.paipartners.com/careers
-Partners Group,Private Equity,1,Baar,1,manuel,,,https://www.partnersgroup.com/en/careers
-Permira,Private Equity,1,London,1,greenhouse,permiraexternalprivate,,https://www.permira.com/careers
-TPG,Private Equity,1,San Francisco,1,greenhouse,tpgcareers,,https://www.tpg.com/careers
-Tikehau Capital,Private Equity,1,Paris,1,manuel,,,https://www.tikehaucapital.com/en/careers
-Warburg Pincus,Private Equity,1,New York,1,greenhouse,warburgpincusllc,,https://warburgpincus.com/careers
-Wendel,Private Equity,1,Paris,1,manuel,,,https://www.wendelgroup.com/
-MUFG,Banque BB,2,Tokyo,1,workday,mufgub.wd3/MUFG-Careers,,https://www.mufgemea.com/careers
-Mizuho,Banque BB,2,Tokyo,1,workday,mizuho.wd1/mizuhoamericas,,https://www.mizuhogroup.com/americas/careers
-Nomura,Banque BB,2,Tokyo,1,oleeo,nomuracampus,,https://www.nomura.com/careers
-RBC Capital Markets,Banque BB,2,Toronto,1,workday,rbc.wd3/RBCEARLYTALENT1,,https://jobs.rbc.com
-Santander CIB,Banque BB,2,Madrid,,workday,santander.wd3/SantanderCareers,,https://www.santandercib.com/careers
-Wells Fargo,Banque BB,2,New York,1,oleeo,wellsfargo,,https://www.wellsfargojobs.com
-Edmond de Rothschild Corporate Finance,Boutique M&A,2,Paris,1,manuel,,,https://www.edmond-de-rothschild.com/
-Guggenheim Partners,Boutique M&A,2,New York,1,workday,guggenheim.wd1/Guggenheim_Careers_Campus|Guggenheim_Undergraduate_Programs|Guggenheim_Careers,,https://www.guggenheimpartners.com/careers
-LionTree,Boutique M&A,2,New York,1,greenhouse,liontree,,https://www.liontree.com/careers
-Natixis Partners,Boutique M&A,2,Paris,1,manuel,,,https://www.natixispartners.com
-Qatalyst Partners,Boutique M&A,2,San Francisco,1,manuel,,,https://www.qatalyst.com/
-Solomon Partners,Boutique M&A,2,New York,,greenhouse,solomonpartnersprofessionals,,https://www.solomonpartners.com/careers
-Arcmont Asset Management,Dette Privée,2,London,1,manuel,,,https://www.arcmont.com/
-Barings,Dette Privée,2,Charlotte,,workday,barings.wd1/Early_Talent|Barings,,https://www.barings.com/careers
-Capza,Dette Privée,2,Paris,1,smartrecruiters,capza,,https://www.capza.co
-Fortress Investment Group,Dette Privée,2,New York,,workday,fortress.wd503/Careers,,https://www.fortress.com/careers
-Golub Capital,Dette Privée,2,Chicago,1,manuel,,,https://golubcapital.com/careers
-Hayfin Capital Management,Dette Privée,2,London,1,manuel,,,https://www.hayfin.com/
-Pemberton Asset Management,Dette Privée,2,London,1,ashby,Pemberton,,https://pembertonam.com/careers
-Global Infrastructure Partners,Infra / Real Assets,2,New York,1,manuel,,,https://www.global-infra.com/careers
-InfraVia Capital Partners,Infra / Real Assets,2,Paris,1,manuel,,,https://www.infraviacapital.com
-Meridiam,Infra / Real Assets,2,Paris,1,manuel,,,https://www.meridiam.com/
-Stonepeak,Infra / Real Assets,2,New York,1,manuel,,,https://stonepeak.com/
-BlackRock,Investisseur institutionnel,2,New York,,oleeo,blackrock,,https://careers.blackrock.com
-CDPQ,Investisseur institutionnel,2,Montreal,,workday,cdpq.wd10/CDPQ|CDPQ-recrutement-universitaire,,https://www.cdpq.com/en/careers
-Lombard Odier,Investisseur institutionnel,2,Geneva,,workday,lombardodier.wd3/Lombard_Odier_Careers,,https://www.lombardodier.com/careers
-Ontario Teachers' (OTPP),Investisseur institutionnel,2,Toronto,,workday,otppb.wd3/OntarioTeachers_Careers,,https://www.otpp.com/en-ca/careers
-Bryan Garnier & Co,M&A Mid-Market,2,Paris,1,manuel,,,https://www.bryangarnier.com/careers
-Cambon Partners,M&A Mid-Market,2,Paris,1,manuel,,,https://www.cambon-partners.com/
-Clearwater International,M&A Mid-Market,2,London,1,manuel,,,https://www.clearwaterinternational.com/
-Clipperton,M&A Mid-Market,2,Paris,,workable,clipperton,,https://www.clipperton.net
-Harris Williams,M&A Mid-Market,2,Richmond,,workday,pnc.wd5/HarrisWilliams,,https://www.harriswilliams.com/careers
-Piper Sandler,M&A Mid-Market,2,Minneapolis,,workday,pipersandler.wd501/Piper_Sandler_Careers,,https://www.pipersandler.com/careers
-3i,Private Equity,2,London,1,workday,3i.wd103/Intern_Career|Direct_Hire,,https://www.3i.com/careers
-Clayton Dubilier & Rice,Private Equity,2,New York,1,manuel,,,https://www.cdr-inc.com/
-Hellman & Friedman,Private Equity,2,San Francisco,1,manuel,,,https://hf.com/
-IK Partners,Private Equity,2,London,1,recruitee,ikpartners,,https://ikpartners.com/careers
-L Catterton,Private Equity,2,Greenwich,,workday,lcatterton.wd501/External_Career_Site,,https://www.lcatterton.com/careers
-Montagu,Private Equity,2,London,1,manuel,,,https://www.montagu.com/
-Neuberger Berman,Private Equity,2,New York,,workday,nb.wd1/NBCareers,,https://www.nb.com/en/global/careers
-Nordic Capital,Private Equity,2,Stockholm,1,manuel,,,https://www.nordiccapital.com/
-Seven2,Private Equity,2,Paris,1,manuel,,,https://www.seven2.eu/
-Silver Lake,Private Equity,2,Menlo Park,1,manuel,,,https://www.silverlake.com/
-Thoma Bravo,Private Equity,2,Chicago,1,manuel,,,https://www.thomabravo.com/
-Triton Partners,Private Equity,2,Frankfurt,1,workday,tritonpartners.wd3/External,,https://www.triton-partners.com/careers
-Vista Equity Partners,Private Equity,2,Austin,,html,"/jobs/\d+/[^/\""']+/job",https://careers-vistaequitypartners.icims.com/jobs/search?ss=1&in_iframe=1,https://www.vistaequitypartners.com/careers
-Vitruvian Partners,Private Equity,2,London,,workday,vitruvian.wd108/vitruviancareers,,https://www.vitruvianpartners.com/careers
-Accuracy,Transaction Services,2,Paris,1,manuel,,,https://www.accuracy.com/careers
-Alvarez & Marsal,Transaction Services,2,New York,,workday,alvarezandmarsal.wd1/alvarezandmarsal,,https://www.alvarezandmarsal.com/careers
-Deloitte,Transaction Services,2,London,1,manuel,,,https://www2.deloitte.com/fr/fr/careers.html
-EY,Transaction Services,2,London,1,manuel,,,https://www.ey.com/en_gl/careers
-Eight Advisory,Transaction Services,2,Paris,1,manuel,,,https://www.8advisory.com/
-KPMG,Transaction Services,2,Amstelveen,1,manuel,,,https://kpmg.com/xx/en/careers.html
-PwC,Transaction Services,2,London,1,workday,pwc.wd3/Global_Campus_Careers,,https://www.pwc.com/gx/en/careers.html
-BBVA CIB,Banque BB,3,Madrid,,workday,bbva.wd3/BBVA,,https://www.bbva.com/en/careers
-BMO Capital Markets,Banque BB,3,Toronto,,workday,bmo.wd3/Campus,,https://jobs.bmo.com
-ING,Banque BB,3,Amsterdam,,workday,ing.wd3/ICSGBLCOR|ICSFRADIR,,https://www.ing.jobs
-Scotiabank,Banque BB,3,Toronto,,rss,,https://jobs.scotiabank.com/services/rss/job/?locale=en_US&keywords=intern,https://jobs.scotiabank.com
-Standard Chartered,Banque BB,3,London,,rss,,https://jobs.standardchartered.com/services/rss/job/?locale=en_GB&keywords=intern,https://jobs.standardchartered.com
-TD Securities,Banque BB,3,Toronto,,workday,td.wd3/TD_Bank_Careers,,https://jobs.td.com
-Ducera Partners,Boutique M&A,3,New York,,greenhouse,ducerapartners|ducerapartnerscampus,,https://www.ducerapartners.com/careers
-Raine Group,Boutique M&A,3,New York,,lever,raine,,https://raine.com/careers
-Gunvor,Corporate Finance,3,Geneva,,workday,gunvor.wd3/Gunvor_Careers,,https://gunvorgroup.com/careers
-Kering,Corporate Finance,3,Paris,,workday,kering.wd3/Kering,,https://www.kering.com/en/talent
-Trafigura,Corporate Finance,3,Geneva,,workday,trafigura.wd3/TrafiguraCareerSite,,https://www.trafigura.com/careers
-Vitol,Corporate Finance,3,Geneva,,smartrecruiters,Vitol,,https://www.vitol.com/careers
-Antares Capital,Dette Privée,3,Chicago,,workday,antares.wd5/antares,,https://www.antares.com/careers
-Cerberus Capital,Dette Privée,3,New York,,workday,cerberus.wd1/CerberusCareers,,https://www.cerberus.com/careers
-Davidson Kempner,Dette Privée,3,New York,,greenhouse,1456754456yhgbhfg,,https://www.davidsonkempner.com/careers
-Muzinich & Co,Dette Privée,3,New York,,workday,muzinich.wd5/muzinichcareers,,https://www.muzinich.com/careers
-AXA,Investisseur institutionnel,3,Paris,,html,"/jobs/\d+/[^/\""']+/job",https://careers-en-axa.icims.com/jobs/search?ss=1&searchKeyword=intern&in_iframe=1,https://www.axa.com/en/careers
-PSP Investments,Investisseur institutionnel,3,Montreal,,workday,investpsp.wd3/psp_careers,,https://www.investpsp.com/en/careers
-QIA,Investisseur institutionnel,3,Doha,,oracle,fa-esgr-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,,https://www.qia.qa/en/Careers
-Canaccord Genuity,M&A Mid-Market,3,Toronto,,workday,cgf.wd10/CG,,https://www.canaccordgenuity.com/careers
-Evelyn Partners,M&A Mid-Market,3,London,,smartrecruiters,EvelynPartners,,https://www.evelyn.com/careers
-Kepler Cheuvreux,M&A Mid-Market,3,Paris,,teamtailor,keplercheuvreux,,https://www.keplercheuvreux.com/en/careers
-KeyBanc Capital Markets,M&A Mid-Market,3,Cleveland,,workday,keybank.wd5/External_Career_Site,,https://www.key.com/about/careers.html
-Raymond James,M&A Mid-Market,3,St. Petersburg,,workday,raymondjames.wd1/RaymondJamesEarlyCareers,,https://www.raymondjames.com/careers
-Stifel,M&A Mid-Market,3,St. Louis,,html,"/jobs/\d+/[^/\""']+/job",https://careers-stifel.icims.com/jobs/search?ss=1&searchKeyword=intern&in_iframe=1,https://www.stifel.com/careers
-Adams Street Partners,Private Equity,3,Chicago,,greenhouse,adamsstreetpartners,,https://www.adamsstreetpartners.com/careers
-Coller Capital,Private Equity,3,London,,teamtailor,collercapital-1660725598,,https://www.collercapital.com/careers
-Hamilton Lane,Private Equity,3,Philadelphia,,workday,hamiltonlane.wd108/Search,,https://www.hamiltonlane.com/en-us/careers
-HarbourVest,Private Equity,3,Boston,,workday,harbourvest.wd5/HVP,,https://www.harbourvest.com/careers
-StepStone Group,Private Equity,3,New York,,greenhouse,stepstone,,https://www.stepstonegroup.com/careers
-Forvis Mazars,Transaction Services,3,Paris,,greenhouse,forvismazars,,https://www.forvismazars.com/group/en/careers
-Grant Thornton,Transaction Services,3,Chicago,,recruitee,grantthornton,,https://www.grantthornton.global/en/careers
-YourFinanceJob (agrégateur),Agrégateur,2,,,aggregator,"spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week",,https://yourfinancejob.com/lists
-eFinancialCareers (agrégateur),Agrégateur,2,,,efc,"fr,co.uk,com,ch",,https://www.efinancialcareers.fr
+name,category,tier,hq,cible,label,source,source_id,source_url,careers_url
+Qonto,Fintech & Assurance,1,Paris,,French Tech,ashby,qonto,,https://jobs.ashbyhq.com/qonto
+Pennylane,Fintech & Assurance,1,Paris,,French Tech,ashby,pennylane,,https://jobs.ashbyhq.com/pennylane
+Swile,Fintech & Assurance,1,Montpellier,,French Tech,lever,swile,,https://jobs.lever.co/swile
+Spendesk,Fintech & Assurance,1,Paris,,French Tech,ashby,spendesk,,https://jobs.ashbyhq.com/spendesk
+Alma,Fintech & Assurance,1,Paris,,French Tech,ashby,alma,,https://jobs.ashbyhq.com/alma
+Ledger,Fintech & Assurance,1,Paris,,French Tech,ashby,ledger,,https://jobs.ashbyhq.com/ledger
+Mangopay,Fintech & Assurance,2,Paris,,French Tech,teamtailor,mangopay,,https://mangopay.teamtailor.com/jobs
+Payplug,Fintech & Assurance,2,Paris,,French Tech,teamtailor,payplug,,https://payplug.teamtailor.com/jobs
+Indy,Fintech & Assurance,2,Lyon,,French Tech,teamtailor,indy,,https://indy.teamtailor.com/jobs
+Upflow,Fintech & Assurance,2,Paris,,French Tech,ashby,upflow,,https://jobs.ashbyhq.com/upflow
+Sunday,Fintech & Assurance,2,Paris,,French Tech,teamtailor,sunday,,https://sunday.teamtailor.com/jobs
+Wakam,Fintech & Assurance,2,Paris,,French Tech,teamtailor,wakam,,https://wakam.teamtailor.com/jobs
+Agicap,Fintech & Assurance,1,Lyon,,French Tech,manuel,,,https://agicap.com/fr/carrieres/
+Sumeria (Lydia),Fintech & Assurance,1,Paris,,French Tech,manuel,,,https://www.sumeria.eu/
+Younited,Fintech & Assurance,2,Paris,,French Tech,manuel,,,https://www.younited-credit.com/
+PayFit,SaaS B2B,1,Paris,,French Tech,teamtailor,payfit,,https://payfit.teamtailor.com/jobs
+Contentsquare,SaaS B2B,1,Paris,,French Tech,lever,contentsquare,,https://jobs.lever.co/contentsquare
+Mirakl,SaaS B2B,1,Paris,,French Tech,greenhouse,mirakl,,https://job-boards.greenhouse.io/mirakl
+Algolia,SaaS B2B,1,Paris,,French Tech,greenhouse,algolia,,https://job-boards.greenhouse.io/algolia
+Ivalua,SaaS B2B,2,Orsay,,French Tech,greenhouse,ivalua,,https://job-boards.greenhouse.io/ivalua
+Dashlane,SaaS B2B,2,Paris,,French Tech,greenhouse,dashlane,,https://job-boards.greenhouse.io/dashlane
+Akeneo,SaaS B2B,2,Nantes,,French Tech,teamtailor,akeneo,,https://akeneo.teamtailor.com/jobs
+Yousign,SaaS B2B,2,Caen,,French Tech,teamtailor,yousign,,https://yousign.teamtailor.com/jobs
+Skello,SaaS B2B,2,Paris,,French Tech,teamtailor,skello,,https://skello.teamtailor.com/jobs
+Botify,SaaS B2B,2,Paris,,French Tech,teamtailor,botify,,https://botify.teamtailor.com/jobs
+Livestorm,SaaS B2B,2,Paris,,French Tech,recruitee,livestorm,,https://livestorm.recruitee.com
+Shippeo,SaaS B2B,2,Paris,,French Tech,smartrecruiters,shippeo,,https://jobs.smartrecruiters.com/shippeo
+lemlist,SaaS B2B,2,Paris,,French Tech,ashby,lemlist,,https://jobs.ashbyhq.com/lemlist
+Tomorro,SaaS B2B,2,Paris,,French Tech,teamtailor,tomorro,,https://tomorro.teamtailor.com/jobs
+Matera,SaaS B2B,2,Paris,,French Tech,recruitee,matera,,https://matera.recruitee.com
+Gorgias,SaaS B2B,2,San Francisco,,French Tech,ashby,gorgias,,https://jobs.ashbyhq.com/gorgias
+Sweep,SaaS B2B,2,Montpellier,,French Tech,teamtailor,sweep,,https://sweep.teamtailor.com/jobs
+Aircall,SaaS B2B,1,Paris,,French Tech,manuel,,,https://aircall.io/careers/
+Pigment,SaaS B2B,1,Paris,,French Tech,manuel,,,https://www.pigment.com/careers
+Brevo,SaaS B2B,1,Paris,,French Tech,manuel,,,https://www.brevo.com/careers/
+Lucca,SaaS B2B,2,Paris,,French Tech,manuel,,,https://www.lucca.fr/
+Dataiku,IA & Data,1,Paris,,French Tech,greenhouse,dataiku,,https://job-boards.greenhouse.io/dataiku
+Shift Technology,IA & Data,2,Paris,,French Tech,greenhouse,shifttechnology,,https://job-boards.greenhouse.io/shifttechnology
+Photoroom,IA & Data,1,Paris,,French Tech,ashby,photoroom,,https://jobs.ashbyhq.com/photoroom
+H Company,IA & Data,1,Paris,,French Tech,ashby,hcompany,,https://jobs.ashbyhq.com/hcompany
+Dust,IA & Data,1,Paris,,French Tech,ashby,dust,,https://jobs.ashbyhq.com/dust
+Mistral AI,IA & Data,1,Paris,,French Tech,manuel,,,https://mistral.ai/careers
+Hugging Face,IA & Data,1,Paris,,French Tech,manuel,,,https://apply.workable.com/huggingface/
+Doctolib,HealthTech,1,Paris,,French Tech,ashby,doctolib,,https://jobs.ashbyhq.com/doctolib
+Alan,HealthTech,1,Paris,,French Tech,ashby,alan,,https://jobs.ashbyhq.com/alan
+Owkin,HealthTech,2,Paris,,French Tech,ashby,owkin,,https://jobs.ashbyhq.com/owkin
+Nabla,HealthTech,2,Paris,,French Tech,ashby,nabla,,https://jobs.ashbyhq.com/nabla
+Hublo,HealthTech,2,Paris,,French Tech,teamtailor,hublo,,https://hublo.teamtailor.com/jobs
+Withings,HealthTech,2,Issy-les-Moulineaux,,French Tech,manuel,,,https://www.withings.com/
+Back Market,Marketplace & E-commerce,1,Paris,,French Tech,ashby,backmarket,,https://jobs.ashbyhq.com/backmarket
+Vestiaire Collective,Marketplace & E-commerce,1,Paris,,French Tech,lever,vestiairecollective,,https://jobs.lever.co/vestiairecollective
+Ankorstore,Marketplace & E-commerce,1,Paris,,French Tech,ashby,ankorstore,,https://jobs.ashbyhq.com/ankorstore
+Malt,Marketplace & E-commerce,1,Paris,,French Tech,lever,malt,,https://jobs.lever.co/malt
+HomeExchange,Marketplace & E-commerce,2,Paris,,French Tech,teamtailor,homeexchange,,https://homeexchange.teamtailor.com/jobs
+Cheerz,Marketplace & E-commerce,2,Paris,,French Tech,lever,cheerz,,https://jobs.lever.co/cheerz
+ManoMano,Marketplace & E-commerce,1,Paris,,French Tech,manuel,,,https://www.manomano.fr/
+Vinted,Marketplace & E-commerce,1,Vilnius,,Scale-up EU,manuel,,,https://careers.vinted.com/
+BlaBlaCar,"Mobilité, Énergie & Climat",1,Paris,,French Tech,lever,blablacar,,https://jobs.lever.co/blablacar
+Heetch,"Mobilité, Énergie & Climat",2,Paris,,French Tech,lever,heetch,,https://jobs.lever.co/heetch
+Hiflow,"Mobilité, Énergie & Climat",2,Paris,,French Tech,recruitee,hiflow,,https://hiflow.recruitee.com
+Ornikar,"Mobilité, Énergie & Climat",2,Paris,,French Tech,teamtailor,ornikar,,https://ornikar.teamtailor.com/jobs
+Verkor,"Mobilité, Énergie & Climat",2,Grenoble,,French Tech,lever,verkor,,https://jobs.lever.co/verkor
+Getaround,"Mobilité, Énergie & Climat",2,Paris,,French Tech,manuel,,,https://getaround.com/
+Electra,"Mobilité, Énergie & Climat",2,Paris,,French Tech,manuel,,,https://www.go-electra.com/
+Voodoo,"Gaming, Média & Conso",1,Paris,,French Tech,ashby,voodoo,,https://jobs.ashbyhq.com/voodoo
+Sorare,"Gaming, Média & Conso",2,Paris,,French Tech,ashby,sorare,,https://jobs.ashbyhq.com/sorare
+Deezer,"Gaming, Média & Conso",1,Paris,,French Tech,teamtailor,deezer,,https://deezer.teamtailor.com/jobs
+Believe,"Gaming, Média & Conso",1,Paris,,French Tech,smartrecruiters,believe,,https://jobs.smartrecruiters.com/believe
+Ubisoft,"Gaming, Média & Conso",1,Paris,,French Tech,smartrecruiters,ubisoft2,,https://jobs.smartrecruiters.com/Ubisoft2
+Pasqal,Deeptech & Hardware,2,Paris,,French Tech,teamtailor,pasqal,,https://pasqal.teamtailor.com/jobs
+Alice & Bob,Deeptech & Hardware,2,Paris,,French Tech,lever,alice-bob,,https://jobs.lever.co/alice-bob
+Exotec,Deeptech & Hardware,1,Lille,,French Tech,manuel,,,https://www.exotec.com/
+Amazon,Marketplace & E-commerce,1,Seattle,1,Big Tech,amazon,,,https://www.amazon.jobs/fr/
+Salesforce,SaaS B2B,1,San Francisco,1,Big Tech,workday,salesforce.wd12/External_Career_Site,,https://careers.salesforce.com
+Adobe,SaaS B2B,1,San Jose,1,Big Tech,workday,adobe.wd5/external_experienced,,https://careers.adobe.com
+Workday,SaaS B2B,2,Pleasanton,1,Big Tech,workday,workday.wd5/Workday,,https://www.workday.com/en-us/company/careers/overview.html
+PayPal,Fintech & Assurance,2,San Jose,1,Big Tech,workday,paypal.wd1/jobs,,https://careers.pypl.com
+Cisco,SaaS B2B,2,San Jose,1,Big Tech,workday,cisco.wd5/Cisco_Careers,,https://jobs.cisco.com
+NVIDIA,IA & Data,1,Santa Clara,1,Big Tech,workday,nvidia.wd5/NVIDIAExternalCareerSite,,https://www.nvidia.com/en-us/about-nvidia/careers/
+ServiceNow,SaaS B2B,1,Santa Clara,1,Big Tech,smartrecruiters,servicenow,,https://careers.servicenow.com
+Datadog,SaaS B2B,1,New York,1,Licorne internationale,greenhouse,datadog,,https://careers.datadoghq.com
+Stripe,Fintech & Assurance,1,San Francisco,1,Licorne internationale,greenhouse,stripe,,https://stripe.com/jobs
+Airbnb,Marketplace & E-commerce,1,San Francisco,1,Big Tech,greenhouse,airbnb,,https://careers.airbnb.com
+Databricks,IA & Data,1,San Francisco,1,Licorne internationale,greenhouse,databricks,,https://www.databricks.com/company/careers
+Snowflake,IA & Data,1,Bozeman,1,Big Tech,ashby,snowflake,,https://careers.snowflake.com
+OpenAI,IA & Data,1,San Francisco,1,Licorne internationale,ashby,openai,,https://openai.com/careers
+Anthropic,IA & Data,1,San Francisco,1,Licorne internationale,greenhouse,anthropic,,https://www.anthropic.com/careers
+Notion,SaaS B2B,1,San Francisco,1,Licorne internationale,ashby,notion,,https://www.notion.com/careers
+Figma,SaaS B2B,1,San Francisco,1,Licorne internationale,greenhouse,figma,,https://www.figma.com/careers/
+Canva,SaaS B2B,1,Sydney,1,Licorne internationale,smartrecruiters,canva,,https://www.canva.com/careers/
+Miro,SaaS B2B,2,San Francisco,1,Licorne internationale,ashby,miro,,https://miro.com/careers/
+Celonis,IA & Data,2,Munich,1,Licorne internationale,greenhouse,celonis,,https://www.celonis.com/careers/
+Pinterest,"Gaming, Média & Conso",2,San Francisco,1,Big Tech,greenhouse,pinterest,,https://www.pinterestcareers.com
+Dropbox,SaaS B2B,2,San Francisco,1,Big Tech,greenhouse,dropbox,,https://jobs.dropbox.com
+Elastic,SaaS B2B,2,San Francisco,1,Big Tech,greenhouse,elastic,,https://www.elastic.co/careers
+MongoDB,SaaS B2B,2,New York,1,Big Tech,greenhouse,mongodb,,https://www.mongodb.com/careers
+Twilio,SaaS B2B,2,San Francisco,1,Big Tech,greenhouse,twilio,,https://www.twilio.com/en-us/company/jobs
+Okta,SaaS B2B,2,San Francisco,1,Big Tech,greenhouse,okta,,https://www.okta.com/company/careers/
+Cloudflare,SaaS B2B,2,San Francisco,1,Big Tech,greenhouse,cloudflare,,https://www.cloudflare.com/careers/
+Intercom,SaaS B2B,2,Dublin,1,Licorne internationale,greenhouse,intercom,,https://www.intercom.com/careers
+Adyen,Fintech & Assurance,1,Amsterdam,1,Licorne internationale,greenhouse,adyen,,https://careers.adyen.com
+Mollie,Fintech & Assurance,2,Amsterdam,1,Licorne internationale,ashby,mollie,,https://www.mollie.com/careers
+Wise,Fintech & Assurance,2,London,1,Licorne internationale,smartrecruiters,wise,,https://wise.jobs
+Monzo,Fintech & Assurance,2,London,1,Licorne internationale,greenhouse,monzo,,https://monzo.com/careers
+N26,Fintech & Assurance,2,Berlin,1,Licorne internationale,greenhouse,n26,,https://n26.com/en/careers
+Delivery Hero,Marketplace & E-commerce,2,Berlin,1,Licorne internationale,smartrecruiters,deliveryhero,,https://careers.deliveryhero.com
+Google,IA & Data,1,Mountain View,1,Big Tech,manuel,,,https://www.google.com/about/careers/applications/jobs/results/?q=intern&location=France
+Microsoft,SaaS B2B,1,Redmond,1,Big Tech,manuel,,,https://jobs.careers.microsoft.com/global/en/search?q=intern&lc=France
+Meta,"Gaming, Média & Conso",1,Menlo Park,1,Big Tech,manuel,,,https://www.metacareers.com/jobs?q=intern
+Apple,Deeptech & Hardware,1,Cupertino,1,Big Tech,manuel,,,https://jobs.apple.com/fr-fr/search?location=france-FRAN
+LinkedIn,SaaS B2B,1,Sunnyvale,1,Big Tech,manuel,,,https://careers.linkedin.com
+TikTok,"Gaming, Média & Conso",1,Singapore,1,Big Tech,manuel,,,https://lifeattiktok.com/search?keyword=intern
+Spotify,"Gaming, Média & Conso",1,Stockholm,1,Big Tech,manuel,,,https://www.lifeatspotify.com/jobs
+Booking.com,Marketplace & E-commerce,1,Amsterdam,1,Big Tech,manuel,,,https://jobs.booking.com
+Uber,"Mobilité, Énergie & Climat",1,San Francisco,1,Big Tech,manuel,,,https://www.uber.com/fr/fr/careers/
+HubSpot,SaaS B2B,2,Cambridge,1,Big Tech,manuel,,,https://www.hubspot.com/careers
+Revolut,Fintech & Assurance,1,London,1,Licorne internationale,manuel,,,https://www.revolut.com/careers/
+Criteo,SaaS B2B,2,Paris,1,Big Tech,manuel,,,https://careers.criteo.com
+SAP,SaaS B2B,2,Walldorf,1,Big Tech,manuel,,,https://jobs.sap.com

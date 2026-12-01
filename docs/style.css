@@ -244,3 +244,26 @@ dialog .grid2{gap:14px}
 .suivi .paper{margin-top:22px}
 .suivi .notebook{min-height:58vh}
 @media (max-width:860px){.suivi .notebook{min-height:40vh}.suivi .paper-h .sub{display:none}}
+
+/* ---------- tech radar additions: application tracker + firm links */
+.st{display:inline-block;margin-left:8px;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:99px;border:1px solid var(--line-2);color:var(--ink-2);vertical-align:1px}
+.st.todo{color:var(--ink-2)}
+.st.sent,.st.mid{color:var(--check);border-color:rgba(210,182,125,.3);background:var(--check-bg)}
+.st.win{color:var(--ok);border-color:rgba(169,191,159,.3);background:var(--ok-bg)}
+.st.lost{color:var(--no);border-color:rgba(201,138,123,.25);background:var(--no-bg)}
+table.sheet td{vertical-align:top;padding-top:10px;padding-bottom:10px}
+table.sheet td:nth-child(1){min-width:150px}
+table.sheet td:nth-child(2){min-width:260px}
+table.sheet .field{width:100%;min-width:118px;padding:6px 9px;font-size:13px;background:var(--card)}
+table.sheet .field.wide{min-width:220px}
+table.sheet .field.late{border-color:var(--urgent);color:var(--urgent)}
+table.sheet select.st-sent,table.sheet select.st-mid{color:var(--check)}
+table.sheet select.st-win{color:var(--ok)}
+table.sheet select.st-lost{color:var(--no)}
+.x{background:none;border:0;color:var(--faint);cursor:pointer;font-size:14px;padding:6px}
+.x:hover{color:var(--urgent)}
+.lks{display:flex;gap:12px;flex-wrap:wrap;margin-top:4px}
+.lk{font-size:12px;color:var(--muted)}
+.lk:hover{color:var(--ink)}
+a.chip{display:inline-block;text-decoration:none}
+.offer-actions{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap;align-items:center}

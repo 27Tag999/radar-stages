@@ -14,6 +14,7 @@ const ago = iso => {
   const h = Math.floor(m / 60);
   return h < 24 ? `il y a ${h} h` : `il y a ${Math.floor(h / 24)} j`;
 };
+const todayISO = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 const seenAt = j => (!j.seed && j.first_seen) ? j.first_seen : (j.published || "");
 function whenLabel(j) {  // when the radar spotted it (precise), or the publication date
   if (!j.seed && j.first_seen) {
@@ -25,23 +26,55 @@ function whenLabel(j) {  // when the radar spotted it (precise), or the publicat
 const isNew = j => !j.seed && j.first_seen && Date.now() - new Date(j.first_seen) < 24 * 36e5;
 const ELIG = {eligible: "Éligible", check: "À vérifier", no: "Non éligible"};
 const eligOf = j => (j.elig || {}).status || "check";
-const DOMAIN_LABEL = {"IB": "Investment Banking", "M&A": "M&A", "PE": "Private Equity"};
+const SECTION_TAB = {startup: "startups", bigtech: "bigtech", autre: "toutes"};
 
-function initials(name) {  // "Crédit Agricole CIB" → "CA", "Lazard" → "LA"
+function initials(name) {  // "Back Market" → "BM", "Qonto" → "QO"
   const w = String(name || "?").replace(/\(.*?\)/g, "").replace(/[^\p{L}\p{N} ]/gu, " ").split(/\s+/)
-    .filter(x => x && !/^(the|de|du|des|la|le|and|et|group|groupe|partners|capital|&)$/i.test(x));
+    .filter(x => x && !/^(the|de|du|des|la|le|and|et|group|groupe|&)$/i.test(x));
   if (!w.length) return "?";
   return (w.length > 1 ? w[0][0] + w[1][0] : w[0].slice(0, 2)).toUpperCase();
 }
 const logo = name => `<span class="logo" aria-hidden="true">${esc(initials(name))}</span>`;
 
+/* ------------------------------------------------------------ links to job boards we don't scan */
+const wttjSearch = q => `https://www.welcometothejungle.com/fr/jobs?query=${encodeURIComponent(q)}&refinementList%5Bcontract_type%5D%5B%5D=internship`;
+const linkedinSearch = q => `https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(q)}&location=France&f_E=1`;
+
+/* ------------------------------------------------------------ local storage (this browser only, no login) */
+const local = {
+  get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
+  set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+const STATUSES = ["À postuler", "Postulé", "Test / case", "Entretien", "Offre", "Refus", "Abandonné"];
+const STATUS_CLS = {"À postuler": "todo", "Postulé": "sent", "Test / case": "mid", "Entretien": "mid", "Offre": "win", "Refus": "lost", "Abandonné": "lost"};
+const Apps = {
+  all: () => local.get("radar-apps", []),
+  save: list => local.set("radar-apps", list),
+  byJob: id => Apps.all().find(a => a.jobId === id),
+  upsert(a) {
+    const list = Apps.all();
+    a.updated = new Date().toISOString();
+    if (!a.id) a.id = "a" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    Apps.save([...list.filter(x => x.id !== a.id), a]);
+    return a;
+  },
+  remove: id => Apps.save(Apps.all().filter(x => x.id !== id)),
+  fromJob(j, status = "À postuler") {
+    const have = Apps.byJob(j.id);
+    if (have) return have;
+    return Apps.upsert({jobId: j.id, company: j.company, title: j.title, url: j.url, sector: j.category || "", family: j.domain || "",
+                        location: j.location || j.country || "", deadline: j.deadline || "", status, applied: status === "Postulé" ? todayISO() : "",
+                        next: "", contact: "", notes: ""});
+  }
+};
+
 function offerRow(j, opts = {}) {
   const dl = j.deadline ? daysFrom(j.deadline) : null;
-  const meta = [j.location || j.country, j.domain ? (j.sub ? `${DOMAIN_LABEL[j.domain]} · ${j.sub}` : DOMAIN_LABEL[j.domain]) : j.team, j.cycle]
-    .filter(Boolean).join(" · ");
+  const meta = [j.location || j.country, j.domain, j.category, j.cycle].filter(Boolean).join(" · ");
+  const app = Apps.byJob(j.id);
   return `<a class="row" href="offre.html?id=${encodeURIComponent(j.id)}">
     ${logo(j.company)}
-    <span><span class="firm">${esc(j.company)}</span>${isNew(j) ? '<span class="new">nouveau</span>' : ""}
+    <span><span class="firm">${esc(j.company)}</span>${isNew(j) ? '<span class="new">nouveau</span>' : ""}${app ? `<span class="st ${STATUS_CLS[app.status]}">${esc(app.status)}</span>` : ""}
       <span class="t">${esc(j.title)}</span>${opts.meta === false ? "" : `<span class="meta">${esc(meta)}</span>`}</span>
     <span class="right"><span class="el ${eligOf(j)}">${ELIG[eligOf(j)]}</span>
       ${dl != null && dl >= 0 ? `<span class="dl ${dl <= 3 ? "urgent" : ""}">deadline ${dl === 0 ? "aujourd'hui" : "J-" + dl}</span>` : `<span class="when">${whenLabel(j)}</span>`}</span>

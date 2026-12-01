@@ -11,14 +11,12 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import quote, urljoin
 
 from .http import get_json, get_text, post_json
-from .trackers import efinancialcareers, yourfinancejob
 
 # Used on big boards (thousands of jobs) instead of downloading everything.
-SEARCH_TERMS = ["intern", "internship", "summer", "spring", "insight", "off-cycle", "off cycle", "stage", "stagiaire",
-                "placement", "analyst program", "trainee", "praktikum", "working student", "graduate", "discovery", "VIE",
-                "seasonal", "2027", "2028"]
+SEARCH_TERMS = ["intern", "internship", "stage", "stagiaire", "summer", "off-cycle", "placement", "trainee", "praktikum",
+                "working student", "VIE", "2027", "2028"]
 DEEP_MAX = 5000  # hourly "deep" scan: read whole boards instead of keyword searches
-FAST_TERMS = ["intern", "internship", "summer", "spring", "insight", "off-cycle", "stage", "analyst program"]
+FAST_TERMS = ["intern", "internship", "stage", "stagiaire"]
 
 
 def terms_for(src):
@@ -183,7 +181,35 @@ def lever(src):
 def ashby(src):
     d = get_json(f"https://api.ashbyhq.com/posting-api/job-board/{src['source_id']}")
     return [{"key": j["id"], "title": j["title"], "location": j.get("location", ""), "url": j["jobUrl"],
-             "posted": _date(j.get("publishedAt"))} for j in d["jobs"]]
+             "posted": _date(j.get("publishedAt")), "description": j.get("descriptionPlain") or ""} for j in d["jobs"]]
+
+
+AMAZON_COUNTRIES = ["FRA", "GBR", "IRL", "DEU", "ESP", "ITA", "LUX", "NLD"]
+
+
+def amazon(src):
+    """amazon.jobs public search (the one its own site uses): interns in Europe."""
+    out = {}
+    for loc in AMAZON_COUNTRIES:
+        for term in (["intern", "stage"] if loc == "FRA" else ["intern"]):
+            offset = 0
+            while offset < 500:
+                d = get_json(f"https://www.amazon.jobs/en/search.json?base_query={quote(term)}&normalized_country_code%5B%5D={loc}"
+                             f"&result_limit=100&offset={offset}&sort=recent")
+                jobs = d.get("jobs") or []
+                for j in jobs:
+                    try:
+                        posted = datetime.strptime(re.sub(r"\s+", " ", j.get("posted_date", "")).strip(), "%B %d, %Y").date().isoformat()
+                    except ValueError:
+                        posted = None
+                    out[j["id_icims"]] = {
+                        "key": j["id_icims"], "title": j.get("title", ""), "location": j.get("normalized_location", ""),
+                        "url": "https://www.amazon.jobs" + j.get("job_path", ""), "posted": posted,
+                        "description": "\n".join(_clean(j.get(k)) for k in ("description", "basic_qualifications", "preferred_qualifications"))}
+                offset += 100
+                if len(jobs) < 100:
+                    break
+    return list(out.values())
 
 
 def smartrecruiters(src):
@@ -230,12 +256,18 @@ def rss(src):
     for it in root.iter("item"):
         link = (it.findtext("link") or "").strip()
         title = _clean(it.findtext("title"))
-        loc = ""
-        for child in it:
-            if child.tag.endswith("location") or child.tag.endswith("city"):
-                loc = _clean("".join(child.itertext())) or loc
-        out.append({"key": it.findtext("guid") or link, "title": title, "location": loc, "url": link,
-                    "posted": None})
+        places = []
+        for el in it.iter():  # Teamtailor: <tt:locations><tt:location><tt:city>Paris</tt:city><tt:country>France</tt:country>
+            if el.tag.endswith("}city") or el.tag.endswith("}country") or el.tag == "location":
+                v = _clean(el.text)
+                if v and v not in places:
+                    places.append(v)
+        try:
+            posted = datetime.strptime((it.findtext("pubDate") or "")[5:16], "%d %b %Y").date().isoformat()
+        except ValueError:
+            posted = None
+        out.append({"key": it.findtext("guid") or link, "title": title, "location": ", ".join(places), "url": link,
+                    "posted": posted, "description": it.findtext("description") or ""})
     return out
 
 
@@ -396,5 +428,5 @@ FETCHERS = {
     "workday": workday, "oracle": oracle, "greenhouse": greenhouse, "lever": lever, "ashby": ashby,
     "smartrecruiters": smartrecruiters, "recruitee": recruitee, "workable": workable, "pinpoint": pinpoint,
     "rss": rss, "teamtailor": rss, "goldman": goldman, "eightfold": eightfold, "beesite": beesite,
-    "oleeo": oleeo, "html": html_links, "watch": watch, "aggregator": yourfinancejob, "efc": efinancialcareers,
+    "oleeo": oleeo, "html": html_links, "watch": watch, "amazon": amazon,
 }

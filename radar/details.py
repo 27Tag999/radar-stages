@@ -244,26 +244,8 @@ def analyze(text, title=""):
     return d
 
 
-TEAMS = [  # first match wins: most specific first
-    ("Leveraged Finance", r"leveraged finance|lev ?fin|acquisition finance|financement d.acquisition"),
-    ("Restructuring", r"restructuring|liability management|special situations"),
-    ("ECM", r"equity capital markets|\becm\b"),
-    ("DCM", r"debt capital markets|\bdcm\b"),
-    ("Debt Advisory", r"debt advisory|conseil en financement"),
-    ("Private Credit", r"private credit|private debt|direct lending|dette priv|credit (fund|investing|opportunit)"),
-    ("Private Equity", r"private equity|buyout|\blbo\b|capital[- ]investissement|growth equity|venture capital|secondaries|co-?invest"),
-    ("Infrastructure", r"infrastructure (investment|fund|equity|team)|infra(structure)? private"),
-    ("Real Estate", r"real estate|immobilier"),
-    ("Transaction Services", r"transaction services|financial due diligence|\bfdd\b|deals advisory"),
-    ("Valuation", r"valuation|[ée]valuation|fairness opinion"),
-    ("M&A / IBD", r"m ?& ?a\b|mergers|fusions|investment banking|corporate finance|\bibd\b|\bgib\b|advisory|coverage|banque d.affaires"),
-    ("Markets", r"sales (and|&) trading|\btrading\b|global markets|structuring|\bsales\b"),
-    ("Research", r"equity research|credit research|\bresearch\b"),
-    ("Asset Management", r"asset management|portfolio manag|gestion d.actifs|investment management"),
-]
-TEAMS = [(n, re.compile(rx, I)) for n, rx in TEAMS]
-TARGET_TEAMS = {"Leveraged Finance", "Restructuring", "ECM", "DCM", "Debt Advisory", "Private Credit", "Private Equity",
-                "Infrastructure", "Real Estate", "Transaction Services", "Valuation", "M&A / IBD"}
+from .classify import FAMILIES as TEAMS  # noqa: E402  (business families: Sales & BizDev, Strategy & BizOps...)
+TARGET_TEAMS = set()  # no "upgrade" from the description: the title decides whether an offer is a business role
 
 
 def team_of(text):
@@ -354,20 +336,21 @@ def evaluate(job, profile):
     else:
         add("Année de diplôme", "check", "Non précisée dans l'offre.")
 
-    # 2. Dates vs gap year (springs are short programmes during the year: not concerned)
+    # 2. Dates vs gap year
     avail_from, avail_to = profile.get("available_from", "2027-06"), profile.get("available_to", "2028-08")
+    window = f"{_fmt_month(avail_from)} – {_fmt_month(avail_to)}"
     if is_spring:
         add("Dates", "ok", "Programme court (spring / insight) : compatible avec ton M1.")
-    elif y and job.get("cycle") == "Summer" and y.group(1) == "2027":
-        add("Dates", "no", "Summer 2027 : hors de ta cible (tu privilégies ta césure et les springs).")
-    elif y and job.get("cycle") == "Summer" and y.group(1) == "2028":
-        add("Dates", "ok", "Summer 2028 (juin – août 2028) : pendant ta césure.")
+    elif y and job.get("cycle") == "Summer":
+        summer = f"{y.group(1)}-06"
+        add("Dates", "ok" if avail_from <= summer <= avail_to else "no",
+            f"Summer {y.group(1)} (juin – août) : " + ("pendant ta césure." if avail_from <= summer <= avail_to else f"hors de ta césure ({window})."))
     elif d.get("start_asap"):
-        add("Dates", "no", "Démarrage immédiat : avant ta césure (juin 2027).")
+        add("Dates", "no", f"Démarrage immédiat : avant ta césure ({_fmt_month(avail_from)}).")
     elif d.get("start"):
         st = d["start"]
         if st < avail_from:
-            add("Dates", "no", f"Commence en {_fmt_month(st)}, avant ta césure (juin 2027 – août 2028).")
+            add("Dates", "no", f"Commence en {_fmt_month(st)}, avant ta césure ({window}).")
         elif st > avail_to:
             add("Dates", "no", f"Commence en {_fmt_month(st)}, après ta césure.")
         else:
