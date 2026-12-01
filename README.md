@@ -9,8 +9,29 @@ Fork de [radar-stages](https://github.com/27Tag999/radar-stages), réorienté de
 - 📋 **Candidatures** : tableau de suivi (À postuler → Postulé → Test → Entretien → Offre / Refus), bouton « Suivre » / « J'ai postulé » sur chaque offre, export et import Excel, lien vers ton Google Sheet
 - 🔗 **Welcome to the Jungle / LinkedIn** : liens de recherche prêts à l'emploi pour chaque boîte et chaque métier (WTTJ interdit la lecture automatique, donc pas de scan)
 - ✅ **Éligibilité** selon ton profil (`config.json` → `profile`)
-- 🔒 **Pas de connexion** : candidatures et contacts sont enregistrés dans ton navigateur (pense à exporter en Excel de temps en temps)
-- 💸 **0 €** : GitHub Actions + cron-job.org
+- 🔒 **Pas de connexion** : candidatures, contacts, favoris et notes restent privés (navigateur + ton Google Sheet si la synchro est activée), jamais dans ce dépôt public
+- ☁ **Synchro téléphone ↔ ordi** via ton Google Sheet (voir plus bas)
+- 🎯 **Pour toi** : classement des offres selon tes préférences · ✉ messages prêts à copier · préparation d'entretien · fiche par boîte
+- 🤖 **Commandes Telegram** : `/suivre`, `/metiers`, `/pause`, `/resume`… · alertes sur tes favoris (offre fermée, deadline J-3)
+- 💸 **0 €** : GitHub Actions + cron-job.org + Google Sheets
+
+---
+
+## Synchro téléphone ↔ ordi
+
+Tes candidatures, contacts, favoris, masqués, notes et préférences passent par ton Google Sheet de suivi (privé) : ce que tu fais sur ton téléphone apparaît sur ton ordi, et l'onglet « Candidatures » du Sheet se remplit tout seul.
+
+1. Ouvre ton Google Sheet → **Extensions → Apps Script**. Efface tout et colle le contenu de [`outils/synchro-google-sheet.gs`](outils/synchro-google-sheet.gs).
+2. Remplace `CHANGE-MOI` par un mot de passe à toi (20 caractères ou plus, sans espace) → **Enregistrer**.
+3. **Déployer → Nouveau déploiement** → ⚙ type **Application Web** → *Exécuter en tant que* : **Moi** · *Qui a accès* : **Tout le monde** → **Déployer** → autorise l'accès (« Paramètres avancés » → « Accéder à … »). Copie l'URL qui finit par `/exec`.
+4. Sur le site : onglet **Candidatures → ☁ Synchro** → colle l'URL et le mot de passe → **Connecter**. Refais la même chose sur ton téléphone.
+5. Pour les alertes favoris et les boîtes suivies depuis le site : GitHub → Settings → Secrets and variables → Actions → ajoute `SYNC_URL` (l'URL) et `SYNC_TOKEN` (le mot de passe).
+
+Si tu modifies le script plus tard : **Déployer → Gérer les déploiements → ✏ → Version : nouvelle version** (l'URL reste la même).
+
+## Commandes Telegram
+
+Envoie-les à ton bot (prises en compte au scan suivant, ≤ 15 min) : `/suivre Qonto` · `/nesuivreplus Qonto` · `/suivies` · `/metiers strategy product` · `/metiers tous` · `/pause 7` · `/reprendre` · `/resume` · `/statut` · `/aide`.
 
 ---
 

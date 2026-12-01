@@ -21,7 +21,7 @@ try:
 except ImportError:  # pragma: no cover
     ZoneInfo = None
 
-from . import notify
+from . import notify, remote
 from .classify import STRONG_TARGET, classify, country
 from .details import analyze, evaluate, fill_details, is_closed, store_text
 from .sections import domain, section
@@ -143,6 +143,9 @@ def scan(force=None):
     new = []
     reseed = state.get("schema") != SCHEMA
     state["schema"] = SCHEMA
+    cibles = {c["name"] for c in companies if c.get("cible")}
+    synced = remote.load_synced()  # favourites / followed firms from the site (if the Google Sheet sync is set up)
+    remote.read_commands(state, companies, on_resume=lambda: morning_digest(cfg, state, cibles, force=True))
 
     # Mode: "fast" = tier 1 only; "full" every ~15 min = everything; "deep" every hour = whole Workday boards
     full = force in ("full", "deep") or (force != "fast" and minutes_since(state.get("last_full")) >= 14)
@@ -257,13 +260,13 @@ def scan(force=None):
     for k in [k for k in state["sources"] if k not in known]:
         del state["sources"][k]
 
-    cibles = {c["name"] for c in companies if c.get("cible")}
     if first_run:
         welcome(cfg, jobs, cibles)
         state["initialized"] = True
     else:
-        notify_new(cfg, new, cibles)
+        notify_new(cfg, new, cibles, state, synced)
         morning_digest(cfg, state, cibles)
+        remote.favourite_alerts(state, synced, cfg, local_now(cfg).date())
 
     if fingerprint(state) != before or not os.path.exists(DASH_PATH):
         save(state, companies, cfg)
@@ -362,15 +365,25 @@ def welcome(cfg, jobs, cibles):
     notify.send(msg + dash_link(cfg))
 
 
-def notify_new(cfg, new, cibles):
+def notify_new(cfg, new, cibles, state=None, synced=None):
     """One message per scan with the new business offers: start-ups first, then Big Tech. Other internships stay on the site."""
     prof = cfg.get("profile", {})
     base = cfg.get("dashboard_url", "")
     mark = {"eligible": "✓ éligible", "check": "? à vérifier"}
-    groups = {"startup": [], "bigtech": []}
+    state = state if state is not None else {}
+    if state and remote.is_paused(state):
+        return
+    follow = {remote._norm(f) for f in remote.followed(state, synced or {})} if state else set()
+    fams = set(remote.tg_state(state).get("fams") or []) if state else set()
+    groups = {"follow": [], "startup": [], "bigtech": []}
     for j in sorted(new, key=sort_key):
         jj = dict(j, country=country(j.get("location", ""), j["title"]) or (j.get("details") or {}).get("country", ""))
         sec = section(jj, cibles)
+        if any(f and f in remote._norm(j["company"]) for f in follow):
+            link = f"{base}offre.html?id={j['id']}" if base else j["url"]
+            groups["follow"].append(f'• <b>{notify.esc(j["company"])}</b> — <a href="{notify.esc(link)}">{notify.esc(j["title"])}</a>'
+                                   + (f' · {notify.esc(j.get("location") or "")}' if j.get("location") else ""))
+            continue  # followed firm: always sent, whatever the filters
         if sec == "autre" or j.get("region") not in cfg.get("notify_regions", ["Paris / France", "London / UK", "Autre / NC"]):
             continue  # rest of Europe: on the site, but no ping (e.g. Amazon ops internships in every EU warehouse)
         ev = evaluate(jj, prof)
@@ -378,6 +391,8 @@ def notify_new(cfg, new, cibles):
         if e == "no" or ev.get("early"):
             continue  # wrong dates, language, graduation year...: on the site ("Non éligibles"), never on Telegram
         fam, _ = domain(jj)
+        if fams and fam not in fams:
+            continue  # /metiers filter set from Telegram
         link = f"{base}offre.html?id={j['id']}" if base and j.get("text_saved") else j["url"]
         line = (f'• <b>{notify.esc(j["company"])}</b> — <a href="{notify.esc(link)}">{notify.esc(j["title"])}</a>\n'
                 f'   {mark[e]} · {notify.esc(fam)}' + (f' · {notify.esc(j.get("location") or "")}' if j.get("location") else ""))
@@ -386,7 +401,7 @@ def notify_new(cfg, new, cibles):
     if not total:
         return
     blocks = []
-    for key, title, cap in (("startup", "🚀 Start-ups / scale-ups", 40), ("bigtech", "🏢 Big Tech", 30)):
+    for key, title, cap in (("follow", "👀 Boîtes que tu suis", 40), ("startup", "🚀 Start-ups / scale-ups", 40), ("bigtech", "🏢 Big Tech", 30)):
         g = groups[key]
         if g:
             more = f"\n… et {len(g) - cap} autres sur le site" if len(g) > cap else ""
@@ -395,13 +410,14 @@ def notify_new(cfg, new, cibles):
                 + "\n\n".join(blocks) + dash_link(cfg))
 
 
-def morning_digest(cfg, state, cibles):
+def morning_digest(cfg, state, cibles, force=False):
     """Once a day after `digest_hour` (Paris time): yesterday's eligible business offers + this week's deadlines."""
     now = local_now(cfg)
     today = now.date().isoformat()
-    if now.hour < int(cfg.get("digest_hour", 8)) or state.get("last_digest") == today:
+    if not force and (now.hour < int(cfg.get("digest_hour", 8)) or state.get("last_digest") == today or remote.is_paused(state)):
         return
-    state["last_digest"] = today
+    if not force:
+        state["last_digest"] = today
     prof, base = cfg.get("profile", {}), cfg.get("dashboard_url", "")
     since = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat()
     fresh, soon = [], []
@@ -418,6 +434,8 @@ def morning_digest(cfg, state, cibles):
         if dl and ev["status"] != "no" and 0 <= (date.fromisoformat(dl) - now.date()).days <= 7:
             soon.append((dl, j))
     if not fresh and not soon:
+        if force:
+            notify.send("☀️ Rien de neuf : aucune nouvelle offre éligible en 24 h et aucune deadline dans les 7 jours." + dash_link(cfg))
         return
     link = lambda j: f"{base}offre.html?id={j['id']}" if base else j["url"]
     msg = f"☀️ <b>Ton résumé du {now.day} {['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'][now.month - 1]}</b>"

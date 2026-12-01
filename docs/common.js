@@ -43,8 +43,83 @@ const linkedinSearch = q => `https://www.linkedin.com/jobs/search/?keywords=${en
 /* ------------------------------------------------------------ local storage (this browser only, no login) */
 const local = {
   get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
-  set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  set: (k, v, quiet) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} if (!quiet && typeof Sync !== "undefined") Sync.touch(k); }
 };
+
+/* ------------------------------------------------------------ sync between devices through the Google Sheet (Apps Script) */
+const SYNC_KEYS = ["radar-apps", "radar-contacts", "radar-prefs", "radar-firmnotes", "radar-taste", "radar-prepcheck"];
+const Sync = {
+  cfg: () => local.get("radar-sync-cfg", null),
+  meta: () => local.get("radar-sync-meta", {}),
+  status: "",
+  _t: null,
+  touch(k) {
+    if (!SYNC_KEYS.includes(k)) return;
+    const m = Sync.meta(); m[k] = new Date().toISOString(); localStorage.setItem("radar-sync-meta", JSON.stringify(m));
+    const p = local.get("radar-sync-pending", []); if (!p.includes(k)) { p.push(k); localStorage.setItem("radar-sync-pending", JSON.stringify(p)); }
+    clearTimeout(Sync._t); Sync._t = setTimeout(() => Sync.push(), 1200);
+  },
+  _apply(items) {  // take every remote key that is newer than ours (and not waiting to be sent)
+    const m = Sync.meta(), pending = local.get("radar-sync-pending", []);
+    let changed = false;
+    for (const [k, it] of Object.entries(items || {})) {
+      if (!SYNC_KEYS.includes(k) || pending.includes(k) || !it || it.data == null) continue;
+      if (String(it.updated) > String(m[k] || "")) { local.set(k, it.data, true); m[k] = String(it.updated); changed = true; }
+    }
+    localStorage.setItem("radar-sync-meta", JSON.stringify(m));
+    return changed;
+  },
+  async pull() {
+    const c = Sync.cfg(); if (!c || !c.url) return false;
+    try {
+      await Sync.push();
+      const ctl = new AbortController(); const to = setTimeout(() => ctl.abort(), 8000);
+      const r = await (await fetch(`${c.url}?token=${encodeURIComponent(c.token)}&t=${Date.now()}`, {signal: ctl.signal})).json();
+      clearTimeout(to);
+      if (!r.ok) { Sync.status = "erreur : " + (r.error || "réponse inattendue"); return false; }
+      const changed = Sync._apply(r.items);
+      Sync.status = "synchronisé à " + hhmm(new Date()); local.set("radar-sync-last", new Date().toISOString(), true);
+      return changed;
+    } catch (e) { Sync.status = "hors ligne (" + (e.name === "AbortError" ? "délai dépassé" : "réseau") + ")"; return false; }
+  },
+  async push() {
+    const c = Sync.cfg(), pending = local.get("radar-sync-pending", []);
+    if (!c || !c.url || !pending.length) return;
+    const m = Sync.meta();
+    try {
+      const r = await (await fetch(c.url, {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"},
+        body: JSON.stringify({token: c.token, items: pending.map(k => ({key: k, updated: m[k] || new Date().toISOString(), data: local.get(k, null)}))})})).json();
+      if (!r.ok) { Sync.status = "erreur : " + (r.error || "réponse inattendue"); return; }
+      const still = local.get("radar-sync-pending", []).filter(k => !pending.includes(k) || Sync.meta()[k] !== m[k]);
+      localStorage.setItem("radar-sync-pending", JSON.stringify(still));
+      Sync.status = "synchronisé à " + hhmm(new Date()); local.set("radar-sync-last", new Date().toISOString(), true);
+    } catch (e) { Sync.status = "hors ligne : les changements partiront à la prochaine connexion"; }
+  },
+  async connect() {  // first connection of this device: merge what it has with what the sheet has, then send the result
+    const c = Sync.cfg();
+    const r = await (await fetch(`${c.url}?token=${encodeURIComponent(c.token)}&t=${Date.now()}`)).json();
+    if (!r.ok) throw new Error(r.error || "réponse inattendue");
+    const byId = (a, b) => { const m = new Map(); [...(b || []), ...(a || [])].forEach(x => { const o = m.get(x.id);
+      if (!o || String(x.updated || x.updated_at || "") >= String(o.updated || o.updated_at || "")) m.set(x.id, x); }); return [...m.values()]; };
+    const now = new Date().toISOString(), m = Sync.meta();
+    for (const k of SYNC_KEYS) {
+      const mine = local.get(k, null), theirs = ((r.items || {})[k] || {}).data;
+      let merged = mine ?? theirs;
+      if (mine != null && theirs != null) {
+        if (Array.isArray(mine)) merged = byId(mine, theirs);
+        else if (k === "radar-prefs") { merged = {...theirs, ...mine}; for (const f of ["fav", "hiddenJobs", "hiddenFirms", "checked", "follow"]) merged[f] = {...(theirs[f] || {}), ...(mine[f] || {})}; }
+        else merged = {...theirs, ...mine};
+      }
+      if (merged == null) continue;
+      local.set(k, merged, true); m[k] = now;
+    }
+    localStorage.setItem("radar-sync-meta", JSON.stringify(m));
+    localStorage.setItem("radar-sync-pending", JSON.stringify(SYNC_KEYS.filter(k => localStorage.getItem(k) != null)));
+    await Sync.push();
+    return true;
+  }
+};
+addEventListener("online", () => Sync.pull());
 const STATUSES = ["À postuler", "Postulé", "Test / case", "Entretien", "Offre", "Refus", "Abandonné"];
 const STATUS_CLS = {"À postuler": "todo", "Postulé": "sent", "Test / case": "mid", "Entretien": "mid", "Offre": "win", "Refus": "lost", "Abandonné": "lost"};
 const Apps = {
@@ -185,3 +260,87 @@ function agendaEvents(jobs) {  // follow-ups and deadlines of my applications + 
 
 /* ------------------------------------------------------------ installable app (PWA) */
 if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+
+/* ------------------------------------------------------------ "Pour toi": score each offer against my tastes */
+const TASTE_DEFAULT = {fams: [], sectors: [], countries: ["France"], kinds: []};
+const taste = () => ({...TASTE_DEFAULT, ...local.get("radar-taste", {})});
+const isFollowed = name => !!((Prefs.get().follow || {})[name]);
+const toggleFollow = name => Prefs.update(p => { p.follow = p.follow || {}; if (p.follow[name]) delete p.follow[name]; else p.follow[name] = new Date().toISOString(); });
+function matchScore(j, t = taste()) {
+  const el = eligOf(j), early = (j.elig || {}).early;
+  let s = el === "eligible" ? 4 : el === "check" ? (early ? -1 : 1) : -6;
+  if (t.fams.length) s += t.fams.includes(j.domain) ? 3 : -1;
+  if (t.sectors.length) s += t.sectors.includes(j.category) ? 2 : 0;
+  if (t.countries.length) s += t.countries.includes(j.country) ? 2 : (j.country ? -1 : 0);
+  if (t.kinds.length) s += t.kinds.includes(j.section) ? 1 : -1;
+  if (isFav(j)) s += 2;
+  if (isFollowed(j.company)) s += 2;
+  const age = (Date.now() - new Date(seenAt(j) || 0)) / 864e5;
+  if (age < 3) s += 1.5; else if (age < 10) s += .5;
+  return s;
+}
+const byMatch = (a, b) => matchScore(b) - matchScore(a) || seenAt(b).localeCompare(seenAt(a));
+
+/* ------------------------------------------------------------ ready-to-copy messages (no AI: plain templates you adjust) */
+function templates(j, lang = "fr") {
+  const me = ((window.DATA || {}).profile || {}).first_name || (lang === "fr" ? "[Ton prénom]" : "[Your first name]");
+  const co = cleanName(j.company), po = j.title || (lang === "fr" ? "un stage" : "an internship");
+  const fam = j.domain ? j.domain.split(" & ")[0].toLowerCase() : (lang === "fr" ? "business" : "business");
+  const FR = [
+    ["Alumni EDHEC (LinkedIn)", `Bonjour [Prénom],\n\nÉtudiant en M1 à l'EDHEC (PGE), je prépare ma césure et ${co} fait partie des entreprises qui m'attirent le plus, en particulier le poste « ${po} ». Votre parcours m'a interpellé : auriez-vous 15 minutes dans les prochaines semaines pour me parler de votre expérience chez ${co} et de l'équipe ? Je m'adapte à vos disponibilités.\n\nMerci d'avance,\n${me}`],
+    ["Note de connexion LinkedIn (300 car.)", `Bonjour [Prénom], étudiant à l'EDHEC, je prépare ma césure et ${co} m'attire beaucoup (${fam}). J'aimerais beaucoup échanger 15 min sur votre expérience si vous avez un moment. Merci ! ${me}`],
+    ["Relance recruteur (J+10)", `Objet : Candidature — ${po}\n\nBonjour [Prénom],\n\nJe me permets de revenir vers vous au sujet de ma candidature au poste « ${po} » envoyée le [date]. Je reste très motivé par ce stage chez ${co}, disponible à partir de mai 2027 pour 6 mois, et je serais ravi d'échanger avec vous sur ma candidature.\n\nBelle journée,\n${me}`],
+    ["Remerciement après entretien", `Objet : Merci pour notre échange — ${po}\n\nBonjour [Prénom],\n\nMerci pour le temps que vous m'avez accordé aujourd'hui. Notre échange sur [sujet abordé] a renforcé mon envie de rejoindre ${co} : [une phrase sur ce qui t'a marqué]. Je reste disponible pour toute information complémentaire.\n\nBien à vous,\n${me}`],
+    ["Candidature spontanée", `Objet : Candidature spontanée — stage ${fam} (césure, mai 2027)\n\nBonjour,\n\nÉtudiant en M1 à l'EDHEC Business School, je recherche un stage de 6 mois en ${fam} à partir de mai 2027 dans le cadre de ma césure. ${co} m'attire particulièrement pour [raison précise : produit, croissance, levée récente…].\n\nAu cours de [expérience], j'ai [réalisation chiffrée], ce qui me permettrait d'être rapidement utile à vos équipes.\n\nVous trouverez mon CV en pièce jointe. Je serais ravi d'en discuter avec vous.\n\nBien cordialement,\n${me}`]
+  ];
+  const EN = [
+    ["EDHEC alumni (LinkedIn)", `Hi [First name],\n\nI'm a first-year Master's student at EDHEC Business School preparing my gap year, and ${co} is one of the companies I'm most excited about — especially the "${po}" role. Would you have 15 minutes in the coming weeks to tell me about your experience at ${co}? Happy to adapt to your schedule.\n\nThanks a lot,\n${me}`],
+    ["LinkedIn connection note (300 chars)", `Hi [First name], EDHEC student preparing my gap year here — ${co} is high on my list (${fam}). Would love a quick 15-min chat about your experience if you have a moment. Thanks! ${me}`],
+    ["Follow-up to recruiter (day 10)", `Subject: Application — ${po}\n\nHi [First name],\n\nI'm following up on my application for the "${po}" role sent on [date]. I'm still very enthusiastic about joining ${co} for a 6-month internship from May 2027 and would be happy to discuss my application.\n\nBest regards,\n${me}`],
+    ["Thank-you after interview", `Subject: Thank you — ${po}\n\nHi [First name],\n\nThank you for your time today. Our conversation about [topic] made me even more excited about joining ${co}: [one sentence on what struck you]. Please let me know if I can share anything else.\n\nBest,\n${me}`],
+    ["Spontaneous application", `Subject: Internship application — ${fam} (gap year, May 2027)\n\nHello,\n\nI'm a first-year Master's student at EDHEC Business School looking for a 6-month ${fam} internship starting May 2027. ${co} particularly appeals to me because [specific reason: product, growth, recent funding…].\n\nDuring [experience], I [quantified achievement], which would help me contribute quickly to your team.\n\nPlease find my CV attached — I'd be glad to discuss further.\n\nKind regards,\n${me}`]
+  ];
+  return lang === "en" ? EN : FR;
+}
+function templatesHTML(j) {
+  const en = /[a-z]/i.test(j.title || "") && !/stage|stagiaire|alternance|h\/f|f\/h|\(f\/h|chargé|assistant\(e\)/i.test(j.title || "");
+  const box = lang => templates(j, lang).map(([l, t], i) => `<div class="tpl"><div class="tpl-h"><b>${esc(l)}</b><button class="pill" data-copy="${lang}-${i}">Copier</button></div><pre id="tpl-${lang}-${i}">${esc(t)}</pre></div>`).join("");
+  return `<details class="fold" style="margin-top:18px"><summary>✉ Messages prêts à copier — alumni, relance, remerciement, candidature spontanée</summary>
+    <p class="sub" style="margin:14px 0 6px">Remplis les [crochets] avant d'envoyer. ${en ? "Offre en anglais : version anglaise d'abord." : ""}</p>
+    <div class="seg" style="margin:6px 0 12px">${(en ? ["en", "fr"] : ["fr", "en"]).map((l, i) => `<button data-tlang="${l}" class="${i === 0 ? "on" : ""}">${l === "fr" ? "Français" : "English"}</button>`).join("")}</div>
+    ${(en ? ["en", "fr"] : ["fr", "en"]).map((l, i) => `<div class="tpls" data-tl="${l}" ${i ? "hidden" : ""}>${box(l)}</div>`).join("")}</details>`;
+}
+document.addEventListener("click", e => {
+  const c = e.target.closest("[data-copy]");
+  if (c) { const pre = document.getElementById("tpl-" + c.dataset.copy); navigator.clipboard.writeText(pre.textContent).then(() => { c.textContent = "Copié ✓"; setTimeout(() => c.textContent = "Copier", 1500); }); return; }
+  const l = e.target.closest("[data-tlang]");
+  if (l) { const box = l.closest("details"); box.querySelectorAll("[data-tlang]").forEach(b => b.classList.toggle("on", b === l)); box.querySelectorAll("[data-tl]").forEach(d => d.hidden = d.dataset.tl !== l.dataset.tlang); }
+});
+
+/* ------------------------------------------------------------ interview prep */
+const PREP = {
+  "Sales & BizDev": ["Vends-moi ce stylo / notre produit en 2 minutes.", "Comment construirais-tu une liste de prospects pour [produit] ?", "Raconte un refus et comment tu as rebondi.", "Quels KPI suivrais-tu pour un SDR (taux de réponse, RDV, pipeline) ?", "Écris-moi un premier e-mail de prospection pour [persona]."],
+  "Strategy & BizOps": ["Étude de cas : le chiffre d'affaires baisse de 15 % sur un segment, que fais-tu ?", "Estimation : combien de restaurants à Paris pourraient utiliser [produit] ?", "Comment prioriserais-tu 3 projets avec des ressources limitées ?", "Donne un exemple d'analyse Excel / SQL qui a mené à une décision.", "Quelle serait ta première question à poser sur nos unit economics (CAC, LTV, churn) ?"],
+  "Product & Projet": ["Quel produit utilises-tu tous les jours et comment l'améliorerais-tu ?", "Comment prioriser une roadmap (RICE, impact / effort) ?", "Comment mesurerais-tu le succès de [fonctionnalité] ?", "Raconte un projet que tu as piloté de bout en bout : délais, parties prenantes, résultat.", "Un développeur et un commercial ne sont pas d'accord : comment arbitres-tu ?"],
+  "Marketing & Growth": ["Comment ferais-tu passer [produit] de 1 000 à 10 000 utilisateurs ?", "Quels canaux d'acquisition testerais-tu en premier, et pourquoi ?", "Comment lirais-tu un funnel avec un fort taux d'abandon à l'inscription ?", "Une campagne que tu admires et pourquoi.", "Comment construire un A/B test propre ?"],
+  "Finance": ["Explique le lien entre P&L, bilan et flux de trésorerie.", "Qu'est-ce qu'un bon burn rate pour une start-up qui vient de lever ?", "Construis un mini-budget : quelles hypothèses ?", "Différence entre ARR, MRR et chiffre d'affaires reconnu ?", "Comment analyserais-tu un écart budget / réalisé ?"],
+  "Customer & Ops": ["Comment réduirais-tu le churn d'un portefeuille de clients ?", "Un client mécontent t'appelle : déroule l'échange.", "Comment améliorerais-tu un processus opérationnel lent ?", "Quels indicateurs pour piloter une équipe ops (délais, qualité, coût) ?", "Raconte un problème que tu as résolu sous pression."],
+  "Data & Analytics": ["Quelle requête SQL écrirais-tu pour [question business] ?", "Comment présenterais-tu une analyse à quelqu'un de non technique ?", "Corrélation ou causalité : un exemple concret ?", "Quels dashboards construirais-tu pour le CEO ?", "Comment vérifier la qualité d'une donnée ?"]
+};
+const PREP_COMMON = ["Pourquoi cette boîte (produit, marché, levée, concurrents) et pourquoi maintenant ?", "Pourquoi ce métier, et pourquoi une start-up / une Big Tech ?", "Présente-toi en 2 minutes (fil rouge : EDHEC → expériences → ce poste).", "Une réussite, un échec, un conflit (méthode STAR).", "Tes questions pour eux : onboarding, objectifs à 3 mois, équipe, possibilité d'embauche."];
+const PREP_CHECK = ["Lire le site, le blog et les 3 dernières actus de la boîte", "Connaître le business model, les clients types et 2-3 concurrents", "Retrouver la dernière levée de fonds (montant, investisseurs)", "Parler à un alumni ou un salarié (onglet Alumni EDHEC)", "Lire les avis et les questions d'entretien sur Glassdoor", "Préparer 3 histoires STAR chiffrées", "Préparer 3 questions intelligentes à poser"];
+function prepHTML(fam, name) {
+  const qs = PREP[fam] || [];
+  return `<details class="fold" style="margin-top:18px"><summary>🎯 Préparer l'entretien${fam ? " — " + esc(fam) : ""}</summary>
+    <div class="prep">
+      ${qs.length ? `<div><div class="eyebrow">Questions du métier</div><ul class="bul">${qs.map(q => `<li>${esc(q)}</li>`).join("")}</ul></div>` : ""}
+      <div><div class="eyebrow">Questions classiques</div><ul class="bul">${PREP_COMMON.map(q => `<li>${esc(q)}</li>`).join("")}</ul></div>
+      <div><div class="eyebrow">Check-list avant l'entretien${name ? " chez " + esc(cleanName(name)) : ""}</div>
+        <ul class="checks">${PREP_CHECK.map((c, i) => { const k = `${name}|${i}`, on = !!(local.get("radar-prepcheck", {})[k]); return `<li><label><input type="checkbox" data-prep="${esc(k)}" ${on ? "checked" : ""}> ${esc(c)}</label></li>`; }).join("")}</ul></div>
+      <p class="sub">Liens utiles : <a class="link" href="${esc(glassdoorSearch(name || ""))}" target="_blank" rel="noopener">questions d'entretien sur Glassdoor ↗</a> · <a class="link" href="${esc(alumniSearch(name || ""))}" target="_blank" rel="noopener">alumni EDHEC ↗</a></p>
+    </div></details>`;
+}
+document.addEventListener("change", e => {
+  const k = e.target.dataset && e.target.dataset.prep;
+  if (k) { const all = local.get("radar-prepcheck", {}); if (e.target.checked) all[k] = 1; else delete all[k]; local.set("radar-prepcheck", all); }
+});

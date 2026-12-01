@@ -413,3 +413,21 @@ textarea.notebook:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0
 .kstatus{width:100%;margin-top:9px;padding:5px 8px;font-size:12px}
 .kempty{color:var(--faint);text-align:center;margin:18px 0;font-size:13px}
 @media (max-width:760px){.conds{grid-template-columns:1fr 1fr}.kanban{grid-template-columns:repeat(7,82vw);scroll-snap-type:x mandatory}.kcol{scroll-snap-align:start}}
+
+/* ---------- v3: pour toi, templates, prep, taste form */
+.foryou{background:linear-gradient(150deg,rgba(139,124,255,.13),var(--card) 45%,rgba(62,230,196,.06));border-color:rgba(139,124,255,.28)}
+.foryou .block-h span a{font-size:13px;color:var(--muted);cursor:pointer;border-bottom:1px solid var(--line-2)}
+.foryou .block-h span a:hover{color:#fff;border-color:var(--accent)}
+.tpl{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;background:rgba(255,255,255,.02)}
+.tpl-h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.tpl-h b{font-weight:500;color:#fff;font-size:14px}
+.tpl pre{white-space:pre-wrap;font:13.5px/1.55 var(--sans);color:var(--ink-2);margin:0}
+.prep{display:grid;gap:14px;padding:14px 0 16px}
+.prep .bul{margin:8px 0 0}
+.checks{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:6px}
+.checks label{display:flex;gap:10px;align-items:center;cursor:pointer;color:var(--ink-2);font-size:14px}
+.checks input{accent-color:var(--accent);width:16px;height:16px}
+.checks input:checked + *{color:var(--muted)}
+#tform .tg{margin:0 0 16px}
+#tform .chips{margin-top:8px}
+#tform label.chip{user-select:none}
