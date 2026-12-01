@@ -11,7 +11,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230e0d0b'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23ece7de' stroke-width='1.6'/><circle cx='16' cy='16' r='2.4' fill='%23ece7de'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612018">
+<link rel="stylesheet" href="style.css?v=202612019">
 </head>
 <body>
 <header>
@@ -19,6 +19,7 @@
     <div class="bar"><span class="mark">Radar <i>stages tech</i></span><span class="live" id="live"></span></div>
     <nav class="tabs" id="tabs">
       <button class="tab on" data-v="home">Accueil</button>
+      <button class="tab" data-v="favs">★ Favoris<sup id="n-favs"></sup></button>
       <button class="tab" data-v="elig">Éligibles<sup id="n-elig"></sup></button>
       <button class="tab" data-v="startups">Start-ups<sup id="n-startups"></sup></button>
       <button class="tab" data-v="bigtech">Big Tech<sup id="n-bigtech"></sup></button>
@@ -33,6 +34,7 @@
 
 <main class="wrap">
   <section class="view" id="v-home"></section>
+  <section class="view" id="v-favs" hidden></section>
   <section class="view" id="v-elig" hidden></section>
   <section class="view" id="v-startups" hidden></section>
   <section class="view" id="v-bigtech" hidden></section>
@@ -46,7 +48,7 @@
 <dialog id="cdlg"></dialog>
 <input type="file" id="importfile" accept=".xlsx,.xls,.csv" hidden>
 
-<script src="common.js?v=202612018"></script>
+<script src="common.js?v=202612019"></script>
 <script>
 /* ============================================================ state */
 let VIEW = "home";
@@ -159,6 +161,32 @@ function vHome() {
         <p class="sub" style="margin:0 0 10px">WTTJ interdit la lecture automatique : ces raccourcis ouvrent des recherches de stages déjà filtrées. Crée une alerte e-mail sur celles qui t'intéressent.</p>
         <div class="chips">${WTTJ_QUERIES.slice(0, 6).map(([l, q]) => `<a class="chip" href="${esc(wttjSearch(q))}" target="_blank" rel="noopener">${esc(l)} ↗</a>`).join("")}</div></div>
     </div>`;
+}
+
+async function vFavs() {
+  const ids = Prefs.get().fav || {};
+  if (!AUTRES && Object.keys(ids).length) $("v-favs").innerHTML = `<h1 class="title">★ Favoris</h1><p class="empty">Chargement…</p>`;
+  const pool = Object.keys(ids).length ? [...new Map([...DATA.jobs, ...(await loadAutres())].map(j => [j.id, j])).values()] : [];
+  if (VIEW !== "favs") return;
+  const favs = pool.filter(j => ids[j.id]);
+  const live = favs.filter(j => !j.closed).sort((a, b) => (ids[b.id] || "").localeCompare(ids[a.id] || ""));
+  const closed = favs.filter(j => j.closed);
+  const gone = Object.keys(ids).length - favs.length;
+  const withDl = live.filter(j => j.deadline && daysFrom(j.deadline) >= 0).sort((a, b) => a.deadline.localeCompare(b.deadline));
+  $("v-favs").innerHTML = `
+    <div class="head"><div><h1 class="title">★ Favoris</h1>
+    <p class="lede">Les offres que tu as mises de côté (bouton « ☆ Favori » sur chaque offre). Les plus récemment ajoutées en premier.</p></div>
+    ${live.length ? `<button class="btn ghost" data-ics>📅 Deadlines vers mon agenda</button>` : ""}</div>
+    <div class="figures">
+      ${fig("Favoris", live.length, "offres ouvertes", "", "accent")}
+      ${fig("Éligibles", live.filter(j => eligOf(j) === "eligible").length, "parmi tes favoris")}
+      ${fig("Déjà suivies", live.filter(j => Apps.byJob(j.id)).length, "dans tes candidatures", "apps")}
+      ${fig("Deadline proche", withDl.filter(j => daysFrom(j.deadline) <= 7).length, "dans les 7 jours")}
+    </div>
+    ${live.length ? `<div class="rows">${live.map(j => offerRow(j)).join("")}</div>`
+      : `<p class="empty">Aucun favori pour l'instant. Ouvre une offre et clique « ☆ Favori » pour la retrouver ici.</p>`}
+    ${closed.length ? `<details class="fold"><summary>Fermées récemment (${closed.length})</summary><div class="rows">${closed.map(j => offerRow(j)).join("")}</div></details>` : ""}
+    ${gone > 0 ? `<p class="sub" style="margin-top:14px">${gone} favori${gone > 1 ? "s" : ""} ne ${gone > 1 ? "sont" : "est"} plus suivi${gone > 1 ? "s" : ""} par le radar (offre fermée depuis plus de 14 jours).</p>` : ""}`;
 }
 
 async function vElig() {
@@ -476,18 +504,20 @@ function vStats() {
 }
 
 /* ============================================================ routing */
-const VIEWS = {home: vHome, elig: vElig, startups: () => vJobs("startups"), bigtech: () => vJobs("bigtech"), toutes: vToutes, apps: vApps, contacts: vContacts, firms: vFirms, stats: vStats};
+const VIEWS = {home: vHome, favs: vFavs, elig: vElig, startups: () => vJobs("startups"), bigtech: () => vJobs("bigtech"), toutes: vToutes, apps: vApps, contacts: vContacts, firms: vFirms, stats: vStats};
 function render() {
   Object.keys(VIEWS).forEach(v => $("v-" + v).hidden = v !== VIEW);
   document.querySelectorAll(".tab").forEach(t => { t.classList.toggle("on", t.dataset.v === VIEW); if (t.dataset.v === VIEW) t.scrollIntoView({block: "nearest", inline: "center"}); });
   const fresh = window._lastView !== VIEW; window._lastView = VIEW;
-  Promise.resolve(VIEWS[VIEW]()).then(() => { moveInk(); if (fresh) animateIn($("v-" + VIEW)); });
+  const done = Promise.resolve(VIEWS[VIEW]()).then(() => { moveInk(); if (fresh) animateIn($("v-" + VIEW)); });
   const J = DATA.jobs.filter(open);
   $("n-elig").textContent = J.filter(j => j.section !== "autre" && eligOf(j) === "eligible" && isNew(j)).length || "";
   $("n-startups").textContent = J.filter(j => j.section === "startup" && isNew(j)).length || "";
   $("n-bigtech").textContent = J.filter(j => j.section === "bigtech" && isNew(j)).length || "";
   $("n-apps").textContent = Apps.all().filter(a => a.next && a.next <= todayISO() && !["Refus", "Abandonné"].includes(a.status)).length || "";
   $("n-contacts").textContent = CONTACTS.filter(c => c.next_followup && c.next_followup <= todayISO()).length || "";
+  $("n-favs").textContent = Object.keys(Prefs.get().fav || {}).length || "";
+  return done;
 }
 function go(v) { VIEW = v; EXPAND = {}; history.replaceState(null, "", "#" + v); render(); window.scrollTo({top: 0}); }
 
@@ -534,8 +564,11 @@ $("importfile").addEventListener("change", async e => {
 document.addEventListener("input", e => {
   const k = e.target.dataset && e.target.dataset.f;
   if (k && e.target.type === "search") {
-    const [v, f] = k.split("."); F[v][f] = e.target.value; EXPAND = {}; const pos = e.target.selectionStart; render();
-    const el = document.querySelector(`[data-f="${k}"]`); if (el) { el.focus(); el.setSelectionRange(pos, pos); }
+    const [v, f] = k.split("."); F[v][f] = e.target.value; EXPAND = {}; const pos = e.target.selectionStart;
+    clearTimeout(window._qt);  // wait for the (possibly async) view to be redrawn, then put the cursor back in the box
+    window._qt = setTimeout(() => render().then(() => {
+      const el = document.querySelector(`#v-${VIEW} [data-f="${k}"]`); if (el && document.activeElement !== el) { el.focus(); el.setSelectionRange(pos, pos); }
+    }), 120);
   }
 });
 /* kanban: drag a card to another column, or use its status menu (phones) */
