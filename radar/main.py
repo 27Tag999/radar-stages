@@ -34,6 +34,7 @@ OFFERS_DIR = os.path.join(ROOT, "docs", "offers")
 MISSING_BEFORE_CLOSED = 3     # scans in a row without the posting before we call it closed
 KEEP_CLOSED_DAYS = 30
 SCHEMA = 1                    # bump when sources change a lot, to re-seed silently once
+DETAILS_V = 2                 # bump when details.analyze() improves, to re-read saved descriptions once
 
 
 def load_config():
@@ -231,6 +232,13 @@ def scan(force=None):
                 to_check.append((j, not partial))
         print(f"  ✓ {name:32s} {len(payload):4d} offres lues, {len(seen_now):3d} stages ({secs}s)")
 
+    if state.get("details_v") != DETAILS_V:  # date reading improved: re-read the descriptions already saved
+        for j in jobs.values():
+            path = os.path.join(OFFERS_DIR, f"{j['id']}.json")
+            if j.get("text_saved") and os.path.exists(path):
+                with open(path, encoding="utf-8") as f:
+                    j["details"] = analyze(json.load(f).get("text", ""), j["title"])
+        state["details_v"] = DETAILS_V
     confirm_closures(to_check, now)
     fill_posted_dates(jobs, budget=300 if full else 60)
     fill_details(jobs, budget=150 if full else 40, folder=OFFERS_DIR)

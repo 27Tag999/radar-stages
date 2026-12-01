@@ -149,10 +149,38 @@ def analyze(text, title=""):
         d["convention"] = True
 
     # Dates: start and duration
-    starts = []
-    for m in re.finditer(r"(start\w*|begin\w*|commenc\w*|d[ée]but\w*|from|à partir d[eu']|dès|date de d[ée]marrage)[^.\n]{0,40}", t, I):
+    starts, spans = [], []
+    for m in re.finditer(r"(start\w*|begin\w*|beginn\w*|commenc\w*|d[ée]but\w*|d[ée]marr\w*|from|à partir d[eu']|à compter d[eu']|dès|\bab\b|prise de (poste|fonction))"
+                         r"[^.\n]{0,70}", t, I):
+        spans.append(m.group(0))
         starts += _month_year(m.group(0))
     starts += _month_year(title)
+    if not starts:  # "à partir de Mars", "Starte ab Februar": no year -> the next such month to come
+        today = date.today()
+        for sp in spans:
+            for mm in re.finditer(MONTH_RX, sp, I):
+                w = mm.group(0)
+                if w.lower() == "may" or not _mon(w):  # "may" is usually the English verb
+                    continue
+                mon = _mon(w)
+                starts.append((today.year if mon >= today.month else today.year + 1, mon))
+                break
+    # A start window: "between January and September 2027", "from January through September", "Jan - March 2027"
+    for m in re.finditer(r"(?:between|from|entre|de|du|zwischen)?\s*" + MONTH_RX + r"\.?\s*(?:-|–|to|and|through|until|et|à|au|und|bis)\s*"
+                         + MONTH_RX + r"\.?\s*(20\d\d)?", t, I):
+        a, b = _mon(m.group(1)), _mon(m.group(2))
+        if not (a and b) or a == b or m.group(1).lower() == "may" or m.group(2).lower() == "may" and not m.group(3):
+            continue
+        near = t[max(0, m.start() - 80):m.start()].lower()
+        if not re.search(r"start|commenc|d[ée]but|d[ée]marr|beginn|dates?|available|disponib", near):
+            continue
+        y = int(m.group(3)) if m.group(3) else date.today().year + (1 if b < date.today().month else 0)
+        ya = y if a <= b else y - 1
+        d["start_window"] = [f"{ya}-{a:02d}", f"{y}-{b:02d}"]
+        break
+    if re.search(r"(throughout|all (year|through the year)|across) the year|tout au long de l.ann[ée]e|start date:? flexible|flexible start"
+                 r"|d[ée]but flexible|date de d[ée]but flexible|rolling start|dates from january through", low):
+        d["start_flexible"] = True
     # "Date prévue de prise de fonction : 05/01/2027", "Start date 2027-01-05" (the value is often on the next line)
     for m in re.finditer(r"(prise de fonction|start(ing)? date|date de d[ée]but|date d.entr[ée]e|date de d[ée]marrage|date de prise de poste)"
                          r"\W{0,12}(?:(\d{1,2})[/.](\d{1,2})[/.](20\d\d)|(20\d\d)-(\d\d)-\d\d)", t, I):
@@ -345,6 +373,13 @@ def evaluate(job, profile):
         summer = f"{y.group(1)}-06"
         add("Dates", "ok" if avail_from <= summer <= avail_to else "no",
             f"Summer {y.group(1)} (juin – août) : " + ("pendant ta césure." if avail_from <= summer <= avail_to else f"hors de ta césure ({window})."))
+    elif d.get("start_window"):
+        a, b = d["start_window"]
+        ok = b >= avail_from and a <= avail_to
+        add("Dates", "ok" if ok else "no", f"Début possible entre {_fmt_month(a)} et {_fmt_month(b)} : "
+            + ("compatible avec ta césure." if ok else f"hors de ta césure ({window})."))
+    elif d.get("start_flexible"):
+        add("Dates", "ok", "Dates de début flexibles tout au long de l'année : propose ta date (" + _fmt_month(avail_from) + ").")
     elif d.get("start_asap"):
         add("Dates", "no", f"Démarrage immédiat : avant ta césure ({_fmt_month(avail_from)}).")
     elif d.get("start"):
