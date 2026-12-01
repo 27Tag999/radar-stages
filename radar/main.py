@@ -195,6 +195,10 @@ def scan(force=None):
         seeding = first_run or reseed or (not src.get("ever_ok") and not c.get("auto"))
         src.update({"fails": 0, "error": None, "ever_ok": True, "last_ok": now, "raw": len(payload)})
         src["max_raw"] = max(src.get("max_raw", 0), len(payload))
+        if payload:
+            src.pop("zero_since", None)
+        elif src["max_raw"] >= 3:  # used to list jobs, now empty: maybe the site changed
+            src.setdefault("zero_since", now)
         seen_now = set()
         for r in payload:
             company, cat, tier, hq = name, c["category"], c["tier"], c.get("hq", "")
@@ -267,6 +271,7 @@ def scan(force=None):
         notify_new(cfg, new, cibles, state, synced)
         morning_digest(cfg, state, cibles)
         remote.favourite_alerts(state, synced, cfg, local_now(cfg).date())
+        health_alerts(cfg, state, companies)
 
     if fingerprint(state) != before or not os.path.exists(DASH_PATH):
         save(state, companies, cfg)
@@ -410,6 +415,44 @@ def notify_new(cfg, new, cibles, state=None, synced=None):
                 + "\n\n".join(blocks) + dash_link(cfg))
 
 
+def health_alerts(cfg, state, companies):
+    """⚠️ a source broken (or suddenly empty) for 24 h · ✅ when it's back · 🔑 cron-job.org token about to expire."""
+    names = {c["name"] for c in companies}
+    now = datetime.now(timezone.utc)
+    broken, back = [], []
+    for k, s in state["sources"].items():
+        firm = k.split("#")[0]
+        if firm not in names:
+            continue
+        since = s.get("fail_since") if s.get("fails") else s.get("zero_since")
+        why = (s.get("error") or "")[:70] if s.get("fails") else "ne renvoie plus aucune offre (site changé, ou plus aucun poste ouvert)"
+        if since and (now - iso_to_dt(since)).total_seconds() > 24 * 3600:
+            if not s.get("alerted"):
+                broken.append((firm, why))
+                s["alerted"] = now.replace(microsecond=0).isoformat()
+        elif s.get("alerted") and not s.get("fails") and not s.get("zero_since"):
+            back.append(firm)
+            s.pop("alerted", None)
+    if broken:
+        notify.send("⚠️ <b>Source en panne depuis plus de 24 h</b>\n" + "\n".join(f"• <b>{notify.esc(f)}</b> — {notify.esc(w)}" for f, w in broken)
+                    + "\n\nLe site de la boîte a sans doute changé : demande à Claude de réparer sa ligne dans companies.csv.")
+    if back:
+        notify.send("✅ De nouveau lue(s) par le radar : " + ", ".join(notify.esc(f) for f in back))
+    exp = cfg.get("cron_token_expires")
+    if exp:
+        try:
+            left = (date.fromisoformat(exp) - local_now(cfg).date()).days
+        except ValueError:
+            return
+        key = "J-7" if 0 < left <= 7 else "J0" if left <= 0 else None
+        if key and state.get("token_reminder") != f"{exp}:{key}":
+            state["token_reminder"] = f"{exp}:{key}"
+            notify.send(f"🔑 <b>Ton token cron-job.org {'expire dans ' + str(left) + ' jour' + ('s' if left > 1 else '') if left > 0 else 'a expiré'}</b> ({exp}).\n"
+                        "Sans lui, les scans ne tournent plus toutes les 15 min. GitHub → Settings → Developer settings → Fine-grained tokens → "
+                        "Regenerate, puis colle le nouveau token dans cron-job.org (en-tête Authorization: Bearer …), "
+                        "et mets la nouvelle date dans config.json → cron_token_expires.")
+
+
 def morning_digest(cfg, state, cibles, force=False):
     """Once a day after `digest_hour` (Paris time): yesterday's eligible business offers + this week's deadlines."""
     now = local_now(cfg)
@@ -459,6 +502,7 @@ def save(state, companies, cfg):
     jobs = [j for j in state["jobs"].values() if not j.get("closed") or j["closed"] >= recent]
     cibles = {c["name"] for c in companies if c.get("cible")}
     labels = {c["name"]: c.get("label", "") for c in companies}
+    stages = {c["name"]: c.get("stage", "") for c in companies}
     out, groups = [], {}
     for j in sorted(jobs, key=lambda x: x["first_seen"]):
         g = (j["company"], norm_title(j["title"]), norm_title(j.get("location", "")))
@@ -474,13 +518,14 @@ def save(state, companies, cfg):
             j["deadline"] = det["deadline"]
         j["domain"], j["sub"] = domain(j)
         j["label"] = labels.get(j["company"], "")
+        j["stage"] = stages.get(j["company"], "")
         j["section"] = section(j, cibles)
         j["elig"] = evaluate(j, cfg.get("profile", {}))
         j["published"] = j.get("posted") or (None if j.get("seed") else j["first_seen"][:10])
         j["details"] = {k: v for k, v in det.items() if k in ("duration", "start", "documents", "tests", "rolling", "grad_years", "pay", "remote")}
         out.append(j)
     out.sort(key=lambda j: (j.get("first_seen") if not j.get("seed") else (j["published"] or ""), j["score"]), reverse=True)
-    firms = sorted(({"name": c["name"], "sector": c["category"], "label": c.get("label", ""), "url": c.get("careers_url", ""), "hq": c.get("hq", ""),
+    firms = sorted(({"name": c["name"], "sector": c["category"], "label": c.get("label", ""), "url": c.get("careers_url", ""), "hq": c.get("hq", ""), "stage": c.get("stage", ""),
                      "auto": c.get("source") in FETCHERS, "bigtech": bool(c.get("cible")),
                      "open": sum(1 for j in out if j["company"] == c["name"] and not j.get("closed") and j["section"] != "autre")}
                     for c in companies), key=lambda x: x["name"].lower())

@@ -1,6 +1,6 @@
 # 📡 Radar Stages Tech
 
-Surveille toutes les 15 minutes les sites carrières d'environ 160 boîtes : start-ups / scale-ups de la French Tech, licornes IA (Mistral, Poolside, ElevenLabs, DeepL, Perplexity…), paiement (Lyra, SumUp, Adyen, Stripe…) et Big Tech (Amazon, Salesforce, Datadog, Spotify…). Pour chaque nouveau **stage business** en Europe (sales, bizdev, bizops/stratégie, product/projet, marketing/growth, finance, ops, data analyst), tu reçois une notification Telegram.
+Surveille toutes les 15 minutes les sites carrières d'environ 190 boîtes : toute la promotion French Tech Next40 / 120 2026 lisible automatiquement, d'autres start-ups / scale-ups françaises, licornes IA (Mistral, Poolside, ElevenLabs, DeepL, Perplexity…), paiement (Lyra, SumUp, Adyen, Stripe…) et Big Tech (Amazon, Salesforce, Datadog, Spotify…). Pour chaque nouveau **stage business** en Europe (sales, bizdev, bizops/stratégie, product/projet, marketing/growth, finance, ops, data analyst), tu reçois une notification Telegram.
 
 Fork de [radar-stages](https://github.com/27Tag999/radar-stages), réorienté de la finance vers la tech pour une césure EDHEC (P1 en start-up, P2 en Big Tech).
 
@@ -12,6 +12,7 @@ Fork de [radar-stages](https://github.com/27Tag999/radar-stages), réorienté de
 - 🔒 **Pas de connexion** : candidatures, contacts, favoris et notes restent privés (navigateur + ton Google Sheet si la synchro est activée), jamais dans ce dépôt public
 - ☁ **Synchro téléphone ↔ ordi** via ton Google Sheet (voir plus bas)
 - 🎯 **Pour toi** : classement des offres selon tes préférences · ✉ messages prêts à copier · préparation d'entretien · fiche par boîte
+- 🩺 **Alerte Telegram** quand une source est en panne depuis 24 h (et quand elle revient)
 - 🤖 **Commandes Telegram** : `/suivre`, `/metiers`, `/pause`, `/resume`… · alertes sur tes favoris (offre fermée, deadline J-3)
 - 💸 **0 €** : GitHub Actions + cron-job.org + Google Sheets
 
@@ -77,6 +78,8 @@ GitHub seul lance ses tâches planifiées en retard. On le fait déclencher par 
 | Changer de secteur une boîte | colonne `category` de `companies.csv` |
 | Mettre à jour mon profil (dates de césure, langues) | `config.json` → `profile` |
 | Recevoir aussi les notifications pour le reste de l'Europe | `config.json` → `notify_regions` : ajouter `"Europe (autre)"` (par défaut : France, Royaume-Uni/Irlande et lieu non précisé) |
+| Être prévenu avant l'expiration du token cron-job.org | `config.json` → `cron_token_expires` : `"AAAA-MM-JJ"` (rappel Telegram 7 jours avant) |
+| Changer la taille d'une boîte (Start-up / Scale-up / Licorne / Big Tech) | colonne `stage` de `companies.csv` (estimation à partir des levées et effectifs connus) |
 | Changer l'heure du résumé Telegram du matin | `config.json` → `digest_hour` (8 par défaut, heure de Paris) |
 | Installer le site comme une appli | Sur téléphone : ouvrir le site → menu du navigateur → « Ajouter à l'écran d'accueil » (iPhone : bouton Partager dans Safari) |
 | Afficher mon prénom sur l'accueil | `config.json` → `first_name` |

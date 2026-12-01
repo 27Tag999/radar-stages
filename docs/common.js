@@ -145,7 +145,7 @@ const Apps = {
 
 function offerRow(j, opts = {}) {
   const dl = j.deadline ? daysFrom(j.deadline) : null;
-  const meta = [j.location || j.country, j.domain, j.category, j.cycle].filter(Boolean).join(" · ");
+  const meta = [j.location || j.country, j.domain, j.category, j.stage, j.cycle].filter(Boolean).join(" · ");
   const app = Apps.byJob(j.id);
   return `<a class="row" href="offre.html?id=${encodeURIComponent(j.id)}">
     ${logo(j.company)}

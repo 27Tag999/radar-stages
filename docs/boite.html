@@ -10,7 +10,7 @@
 <link rel="icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612019">
+<link rel="stylesheet" href="style.css?v=202612020">
 </head>
 <body>
 <header>
@@ -18,7 +18,7 @@
 </header>
 <main class="wrap" id="page" style="max-width:960px;padding-bottom:90px"><p class="empty">Chargement…</p></main>
 
-<script src="common.js?v=202612019"></script>
+<script src="common.js?v=202612020"></script>
 <script>
 (async () => {
   const name = new URLSearchParams(location.search).get("n") || "";
@@ -39,7 +39,7 @@
   $("page").innerHTML = `
     <a class="back" href="./#firms">← Toutes les boîtes</a>
     <div class="offer-hero">${logo(name)}<div>
-      <div class="eyebrow">${esc([f.sector, f.label, f.hq].filter(Boolean).join(" · "))}</div>
+      <div class="eyebrow">${esc([f.stage, f.sector, f.label, f.hq].filter(Boolean).join(" · "))}</div>
       <h1 class="title" style="margin-top:8px">${esc(name)}</h1>
       <p class="lede">${biz.length} stage${biz.length > 1 ? "s" : ""} business ouvert${biz.length > 1 ? "s" : ""} · ${biz.filter(j => eligOf(j) === "eligible").length} éligible${biz.filter(j => eligOf(j) === "eligible").length > 1 ? "s" : ""}${other.length ? ` · ${other.length} autre${other.length > 1 ? "s" : ""} stage${other.length > 1 ? "s" : ""}` : ""}${f.auto === false ? " · site non lu automatiquement : à vérifier toi-même" : ""}</p>
       <div class="pills"><button class="pill ${isFollowed(name) ? "on" : ""}" data-follow>${isFollowed(name) ? "👀 Boîte suivie : alerte Telegram à chaque nouveau stage" : "👀 Suivre cette boîte (alerte Telegram)"}</button><button class="pill quiet" data-hide-firm>${hidden ? "Réafficher ses offres" : "Masquer toutes ses offres"}</button></div>

@@ -431,3 +431,8 @@ textarea.notebook:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0
 #tform .tg{margin:0 0 16px}
 #tform .chips{margin-top:8px}
 #tform label.chip{user-select:none}
+.stg{display:inline-block;font-size:10px;letter-spacing:.06em;text-transform:uppercase;padding:1px 7px;border-radius:99px;border:1px solid var(--line-2);margin-right:4px}
+.stg.startup{color:#9ef2dd;border-color:rgba(62,230,196,.35)}
+.stg.scaleup{color:#c9c2ff;border-color:rgba(139,124,255,.4)}
+.stg.licorne{color:#f8d36b;border-color:rgba(242,196,107,.45)}
+.stg.bigtech{color:var(--ink-2)}
