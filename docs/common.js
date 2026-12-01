@@ -75,7 +75,7 @@ function offerRow(j, opts = {}) {
   return `<a class="row" href="offre.html?id=${encodeURIComponent(j.id)}">
     ${logo(j.company)}
     <span><span class="firm">${esc(j.company)}</span>${isNew(j) ? '<span class="new">nouveau</span>' : ""}${app ? `<span class="st ${STATUS_CLS[app.status]}">${esc(app.status)}</span>` : ""}
-      <span class="t">${esc(j.title)}</span>${opts.meta === false ? "" : `<span class="meta">${esc(meta)}</span>`}</span>
+      <span class="t">${isFav(j) ? '<span class="star">★</span> ' : ""}${esc(j.title)}</span>${opts.meta === false ? "" : `<span class="meta">${esc(meta)}</span>`}</span>
     <span class="right"><span class="el ${eligOf(j)}">${(j.elig || {}).early && eligOf(j) === "check" ? "Sans doute trop tôt" : ELIG[eligOf(j)]}</span>
       ${dl != null && dl >= 0 ? `<span class="dl ${dl <= 3 ? "urgent" : ""}">deadline ${dl === 0 ? "aujourd'hui" : "J-" + dl}</span>` : `<span class="when">${whenLabel(j)}</span>`}</span>
   </a>`;
@@ -137,3 +137,51 @@ function moveInk() {  // sliding pill under the active tab
   ink.style.transform = `translateX(${on.offsetLeft}px)`;
 }
 addEventListener("resize", () => moveInk());
+
+/* ------------------------------------------------------------ favourites, hidden offers / firms (this browser) */
+const Prefs = {
+  get: () => local.get("radar-prefs", {}),
+  update(fn) { const p = Prefs.get(); fn(p); local.set("radar-prefs", p); return p; }
+};
+const isFav = j => !!(Prefs.get().fav || {})[j.id];
+const isHidden = j => { const p = Prefs.get(); return !!((p.hiddenJobs || {})[j.id] || (p.hiddenFirms || {})[j.company]); };
+const toggleFav = id => Prefs.update(p => { p.fav = p.fav || {}; if (p.fav[id]) delete p.fav[id]; else p.fav[id] = new Date().toISOString(); });
+const setHiddenJob = (id, on) => Prefs.update(p => { p.hiddenJobs = p.hiddenJobs || {}; if (on) p.hiddenJobs[id] = 1; else delete p.hiddenJobs[id]; });
+const setHiddenFirm = (name, on) => Prefs.update(p => { p.hiddenFirms = p.hiddenFirms || {}; if (on) p.hiddenFirms[name] = 1; else delete p.hiddenFirms[name]; });
+
+/* ------------------------------------------------------------ more outside links */
+const cleanName = n => String(n || "").replace(/\s*\(.*\)/, "");
+const alumniSearch = n => `https://www.linkedin.com/search/results/people/?keywords=${encodeURIComponent(cleanName(n) + " EDHEC")}`;
+const glassdoorSearch = n => `https://www.glassdoor.fr/Search/results.htm?keyword=${encodeURIComponent(cleanName(n))}`;
+const linkedinCompany = n => `https://www.linkedin.com/search/results/companies/?keywords=${encodeURIComponent(cleanName(n))}`;
+const crunchbaseSearch = n => `https://www.google.com/search?q=${encodeURIComponent(cleanName(n) + " levée de fonds")}`;
+const firmPage = n => `boite.html?n=${encodeURIComponent(n)}`;
+
+/* ------------------------------------------------------------ calendar export (.ics) */
+function downloadICS(events, filename) {
+  const d = s => s.replace(/-/g, "");
+  const next = s => { const x = new Date(s + "T00:00:00"); x.setDate(x.getDate() + 1); return `${x.getFullYear()}${String(x.getMonth() + 1).padStart(2, "0")}${String(x.getDate()).padStart(2, "0")}`; };
+  const escI = s => String(s || "").replace(/[\\;,]/g, m => "\\" + m).replace(/\n/g, "\\n");
+  const stamp = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
+  const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Radar Stages Tech//FR", "CALSCALE:GREGORIAN"];
+  events.forEach((e, i) => lines.push("BEGIN:VEVENT", `UID:radar-${i}-${d(e.date)}-${Math.abs([...e.title].reduce((h, c) => h * 31 + c.charCodeAt(0) | 0, 7))}@radar`,
+    `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${d(e.date)}`, `DTEND;VALUE=DATE:${next(e.date)}`, `SUMMARY:${escI(e.title)}`,
+    ...(e.url ? [`URL:${e.url}`, `DESCRIPTION:${escI(e.url)}`] : []), "BEGIN:VALARM", "TRIGGER:-PT9H", "ACTION:DISPLAY", `DESCRIPTION:${escI(e.title)}`, "END:VALARM", "END:VEVENT"));
+  lines.push("END:VCALENDAR");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([lines.join("\r\n")], {type: "text/calendar"}));
+  a.download = filename; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+function agendaEvents(jobs) {  // follow-ups and deadlines of my applications + deadlines of my favourites
+  const ev = [], seen = new Set();
+  for (const a of Apps.all()) {
+    if (["Refus", "Abandonné"].includes(a.status)) continue;
+    if (a.next) ev.push({date: a.next, title: `Relance — ${a.company} : ${a.title}`, url: a.url});
+    if (a.deadline) { ev.push({date: a.deadline, title: `Deadline — ${a.company} : ${a.title}`, url: a.url}); seen.add(a.jobId); }
+  }
+  for (const j of jobs || []) if (isFav(j) && j.deadline && !seen.has(j.id)) ev.push({date: j.deadline.slice(0, 10), title: `Deadline — ${j.company} : ${j.title}`, url: j.url});
+  return ev.filter(e => /^\d{4}-\d\d-\d\d$/.test(e.date));
+}
+
+/* ------------------------------------------------------------ installable app (PWA) */
+if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});

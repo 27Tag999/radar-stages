@@ -374,3 +374,42 @@ dialog::backdrop{background:rgba(5,5,10,.6);backdrop-filter:blur(4px)}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+/* ---------- v2 additions: offer tools, conditions, firm page, kanban */
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;padding:6px 12px;border-radius:99px;border:1px solid var(--line-2);background:rgba(255,255,255,.03);color:var(--ink-2);cursor:pointer;transition:all .25s var(--ease)}
+.pill:hover{border-color:var(--accent);color:#fff;transform:translateY(-1px)}
+.pill.on{color:#f8d36b;border-color:rgba(242,196,107,.5);background:rgba(242,196,107,.1)}
+.pill.quiet{color:var(--muted)}
+.star{color:#f8d36b}
+.conds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:14px 0 10px}
+.cond{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.cond b{font-weight:500;font-size:14.5px;color:#fff}
+.cond.unknown b{color:var(--muted);font-weight:400}
+.cond:not(.unknown){border-color:rgba(111,224,180,.3);background:rgba(111,224,180,.06)}
+.firmname{border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
+.firmname:hover{color:#fff;border-color:var(--accent)}
+.linkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:26px 0 8px}
+.linkcard{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--card);backdrop-filter:blur(12px);transition:all .3s var(--ease)}
+.linkcard b{font-weight:500;color:#fff;font-size:14px}
+.linkcard:hover{transform:translateY(-3px);border-color:rgba(139,124,255,.45);box-shadow:0 14px 34px -18px var(--glow)}
+textarea.notebook{width:100%;min-height:220px;background:rgba(9,9,13,.5);border:1px solid var(--line-2);border-radius:12px;padding:14px;color:var(--ink);font:15px/1.6 var(--sans);resize:vertical;margin:10px 0 16px}
+textarea.notebook:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(139,124,255,.18)}
+.kanban{display:grid;grid-template-columns:repeat(7,minmax(210px,1fr));gap:12px;overflow-x:auto;padding-bottom:12px;align-items:start}
+.kcol{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px;min-height:180px;backdrop-filter:blur(12px);transition:border-color .2s,background .2s}
+.kcol.over{border-color:var(--accent);background:rgba(139,124,255,.1)}
+.kcol-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.kcol-h .st{margin-left:0}
+.kdrop{display:flex;flex-direction:column;gap:10px;min-height:60px}
+.kcard{background:var(--card-2);border:1px solid var(--line-2);border-radius:12px;padding:11px 12px;cursor:grab;transition:transform .25s var(--ease),box-shadow .25s,border-color .25s,opacity .2s}
+.kcard:hover{transform:translateY(-2px);border-color:rgba(139,124,255,.45);box-shadow:0 12px 28px -16px var(--glow)}
+.kcard.dragging{opacity:.4;cursor:grabbing}
+.kfirm{display:flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.kfirm .logo{width:24px;height:24px;font-size:11px;border-radius:7px}
+.ktitle{display:block;font-size:13.5px;line-height:1.35;margin:7px 0 6px;color:var(--ink)}
+.ktitle:hover{color:#fff}
+.kmeta{display:flex;flex-wrap:wrap;gap:4px 10px;font-family:var(--mono);font-size:10.5px;color:var(--muted)}
+.kmeta .late{color:var(--urgent)}
+.kstatus{width:100%;margin-top:9px;padding:5px 8px;font-size:12px}
+.kempty{color:var(--faint);text-align:center;margin:18px 0;font-size:13px}
+@media (max-width:760px){.conds{grid-template-columns:1fr 1fr}.kanban{grid-template-columns:repeat(7,82vw);scroll-snap-type:x mandatory}.kcol{scroll-snap-align:start}}

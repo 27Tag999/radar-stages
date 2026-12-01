@@ -255,6 +255,32 @@ def analyze(text, title=""):
     elif re.search(r"right to work|work authori[sz]ation|eligible to work|work permit|permis de travail", low):
         d["work_auth_mentioned"] = True
 
+    # Pay ("Gratification : 1 400 € brut / mois", "£2,000 per month", "$45/hour")
+    num = r"\d{1,2}(?:[\s  .,]?\d{3})|\d{3,4}"
+    cur = r"(?:€|euros?\b|eur\b|£|gbp\b|chf\b|\$)"
+    per = r"\s*(?:bruts?|gross|net)?\s*(?:/|par|per|a|an?|each)\s*(mois|month|hour|heure|h\b)"
+    pm = (re.search(rf"({num})(?:\s*(?:-|–|à|to)\s*({num}))?\s*{cur}{per}", t, I)
+          or re.search(rf"{cur}\s?({num})(?:\s*(?:-|–|to)\s*{cur}?\s?({num}))?{per}", t, I))
+    if pm:
+        d["pay"] = re.sub(r"\s+", " ", pm.group(0)).strip()[:60]
+    elif re.search(r"gratification (l[ée]gale|minimale|selon (la )?(l[ée]gislation|grille l[ée]gale))", low):
+        d["pay"] = "Gratification légale minimale"
+
+    # Remote work
+    rm = re.search(r"(\d)\s*(?:(?:à|-|to|ou|or)\s*(\d)\s*)?jours?\s*(?:de\s*|par semaine de\s*)?(?:t[ée]l[ée]travail|remote|à distance)", low) \
+        or re.search(r"(\d)\s*(?:(?:-|to|or)\s*(\d)\s*)?days?\s*(?:per week\s*|a week\s*)?(?:of\s*)?(?:remote|from home|wfh|work from home)", low)
+    om = re.search(r"(\d)\s*(?:(?:-|to|à)\s*(\d)\s*)?(?:days?|jours?)\s*(?:per week\s*|par semaine\s*|a week\s*)?(?:in|at|au|sur)\s*(?:the\s*)?(?:office|bureau|site)", low)
+    if re.search(r"full[- ]?remote|fully remote|100\s?% (remote|t[ée]l[ée]travail)|t[ée]l[ée]travail (complet|total|int[ée]gral)", low):
+        d["remote"] = "Full remote"
+    elif rm:
+        d["remote"] = f"{rm.group(1)}{'–' + rm.group(2) if rm.group(2) else ''} jour{'s' if (rm.group(2) or rm.group(1)) != '1' else ''} de télétravail / semaine"
+    elif om:
+        d["remote"] = f"Hybride : {om.group(1)}{'–' + om.group(2) if om.group(2) else ''} jours au bureau / semaine"
+    elif re.search(r"\bhybrid|\bhybride|flexible (remote|work)|t[ée]l[ée]travail (partiel|possible|flexible|occasionnel)|remote[- ]friendly", low):
+        d["remote"] = "Hybride (rythme non précisé)"
+    elif re.search(r"on[- ]?site|sur site|en pr[ée]sentiel|100\s?% pr[ée]sentiel|in[- ]office five days", low):
+        d["remote"] = "Sur site"
+
     # Rolling basis
     if re.search(r"rolling basis|au fil de l.eau|first come", low):
         d["rolling"] = True

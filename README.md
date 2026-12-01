@@ -56,6 +56,8 @@ GitHub seul lance ses tâches planifiées en retard. On le fait déclencher par 
 | Changer de secteur une boîte | colonne `category` de `companies.csv` |
 | Mettre à jour mon profil (dates de césure, langues) | `config.json` → `profile` |
 | Recevoir aussi les notifications pour le reste de l'Europe | `config.json` → `notify_regions` : ajouter `"Europe (autre)"` (par défaut : France, Royaume-Uni/Irlande et lieu non précisé) |
+| Changer l'heure du résumé Telegram du matin | `config.json` → `digest_hour` (8 par défaut, heure de Paris) |
+| Installer le site comme une appli | Sur téléphone : ouvrir le site → menu du navigateur → « Ajouter à l'écran d'accueil » (iPhone : bouton Partager dans Safari) |
 | Afficher mon prénom sur l'accueil | `config.json` → `first_name` |
 | Lancer un scan tout de suite | github.com → Actions → Radar Stages → Run workflow |
 | Tester en local | `python -m radar test` (toutes les sources) ou `python -m radar test Qonto Amazon` |

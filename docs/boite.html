@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boîte — Radar Stages Tech</title>
+<meta name="theme-color" content="#09090d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=202612017">
+</head>
+<body>
+<header>
+  <div class="wrap"><div class="bar" style="padding-bottom:18px"><a class="mark" href="./">Radar <i>stages tech</i></a><span class="live" id="live"></span></div></div>
+</header>
+<main class="wrap" id="page" style="max-width:960px;padding-bottom:90px"><p class="empty">Chargement…</p></main>
+
+<script src="common.js?v=202612017"></script>
+<script>
+(async () => {
+  const name = new URLSearchParams(location.search).get("n") || "";
+  await loadData();
+  showLive();
+  const f = (DATA.firms || []).find(x => x.name === name) || {name, sector: "", label: "", url: "", hq: ""};
+  document.title = `${name} — Radar Stages Tech`;
+  const all = [...new Map([...DATA.jobs, ...(await loadAutres())].map(j => [j.id, j])).values()].filter(j => j.company === name && !j.closed);
+  const biz = all.filter(j => j.section !== "autre").sort((a, b) => seenAt(b).localeCompare(seenAt(a)));
+  const other = all.filter(j => j.section === "autre");
+  const apps = Apps.all().filter(a => a.company === name);
+  const notes = local.get("radar-firmnotes", {});
+  const contacts = local.get("radar-contacts", []).filter(c => (c.firm || "").toLowerCase() === name.toLowerCase());
+  const link = (href, label, sub) => `<a class="linkcard" href="${esc(href)}" target="_blank" rel="noopener"><b>${label} ↗</b><span class="sub">${sub}</span></a>`;
+  const hidden = (Prefs.get().hiddenFirms || {})[name];
+
+  $("page").innerHTML = `
+    <a class="back" href="./#firms">← Toutes les boîtes</a>
+    <div class="offer-hero">${logo(name)}<div>
+      <div class="eyebrow">${esc([f.sector, f.label, f.hq].filter(Boolean).join(" · "))}</div>
+      <h1 class="title" style="margin-top:8px">${esc(name)}</h1>
+      <p class="lede">${biz.length} stage${biz.length > 1 ? "s" : ""} business ouvert${biz.length > 1 ? "s" : ""} · ${biz.filter(j => eligOf(j) === "eligible").length} éligible${biz.filter(j => eligOf(j) === "eligible").length > 1 ? "s" : ""}${other.length ? ` · ${other.length} autre${other.length > 1 ? "s" : ""} stage${other.length > 1 ? "s" : ""}` : ""}${f.auto === false ? " · site non lu automatiquement : à vérifier toi-même" : ""}</p>
+      <div class="pills"><button class="pill quiet" data-hide-firm>${hidden ? "Réafficher ses offres" : "Masquer toutes ses offres"}</button></div>
+    </div></div>
+
+    <div class="linkgrid">
+      ${link(alumniSearch(name), "🎓 Alumni EDHEC", "les ancien·nes de l'école qui y travaillent")}
+      ${f.url ? link(f.url, "Site carrières", "toutes ses offres officielles") : ""}
+      ${link(wttjSearch(cleanName(name)), "Welcome to the Jungle", "offres et page entreprise")}
+      ${link(linkedinSearch(cleanName(name) + " stage"), "Offres LinkedIn", "stages en France")}
+      ${link(glassdoorSearch(name), "Glassdoor", "avis salariés et questions d'entretien")}
+      ${link(linkedinCompany(name), "Page LinkedIn", "effectif, croissance, actus")}
+      ${link(crunchbaseSearch(name), "Levées de fonds", "recherche des dernières levées")}
+    </div>
+
+    <div class="section-h"><h2>Stages business</h2><span class="sub">${biz.length}</span></div>
+    ${biz.length ? `<div class="rows">${biz.map(j => offerRow(j)).join("")}</div>` : `<p class="empty">Aucun stage business ouvert repéré pour l'instant. Le radar te préviendra dès qu'il y en a un.</p>`}
+    ${other.length ? `<details class="fold"><summary>Autres stages (${other.length})</summary><div class="rows">${other.map(j => offerRow(j)).join("")}</div></details>` : ""}
+
+    <div class="grid2" style="margin-top:28px">
+      <div class="block"><div class="block-h"><h2>Mes candidatures ici</h2><a href="./#apps">Toutes →</a></div>
+        ${apps.length ? `<ul class="list">${apps.map(a => `<li><span class="st ${STATUS_CLS[a.status]}">${esc(a.status)}</span><span>${esc(a.title)}</span></li>`).join("")}</ul>` : `<p class="sub">Aucune pour l'instant.</p>`}
+        ${contacts.length ? `<div class="eyebrow" style="margin-top:14px">Mes contacts</div><ul class="list">${contacts.map(c => `<li><span>${esc(c.name)}</span><span class="sub">${esc(c.role || "")}</span></li>`).join("")}</ul>` : ""}</div>
+      <div class="block"><div class="block-h"><h2>Mes notes de préparation</h2><span class="sub" id="saved">enregistré dans ce navigateur</span></div>
+        <textarea class="notebook" id="notes" placeholder="Pourquoi cette boîte ? Produit, business model, concurrents, levée récente, questions à poser, retours d'alumni…">${esc(notes[name] || "")}</textarea></div>
+    </div>`;
+  animateIn($("page"));
+  $("notes").addEventListener("input", e => {
+    clearTimeout(window._n);
+    window._n = setTimeout(() => { const all = local.get("radar-firmnotes", {}); all[name] = e.target.value; local.set("radar-firmnotes", all); $("saved").textContent = "enregistré à " + hhmm(new Date()); }, 500);
+  });
+  document.addEventListener("click", e => {
+    if (!e.target.closest("[data-hide-firm]")) return;
+    const on = !(Prefs.get().hiddenFirms || {})[name];
+    setHiddenFirm(name, on);
+    e.target.closest("[data-hide-firm]").textContent = on ? "Réafficher ses offres" : "Masquer toutes ses offres";
+  });
+})();
+</script>
+</body>
+</html>

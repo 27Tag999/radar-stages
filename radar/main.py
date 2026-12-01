@@ -34,7 +34,7 @@ OFFERS_DIR = os.path.join(ROOT, "docs", "offers")
 MISSING_BEFORE_CLOSED = 3     # scans in a row without the posting before we call it closed
 KEEP_CLOSED_DAYS = 30
 SCHEMA = 1                    # bump when sources change a lot, to re-seed silently once
-DETAILS_V = 3                # bump when details.analyze() improves, to re-read saved descriptions once
+DETAILS_V = 4                # bump when details.analyze() improves, to re-read saved descriptions once
 
 
 def load_config():
@@ -76,7 +76,10 @@ def now_iso():
 
 
 def local_now(cfg):
-    tz = ZoneInfo(cfg.get("timezone", "Europe/Paris")) if ZoneInfo else timezone.utc
+    try:
+        tz = ZoneInfo(cfg.get("timezone", "Europe/Paris"))
+    except Exception:  # no tz database (bare Windows Python): Paris winter time
+        tz = timezone(timedelta(hours=1))
     return datetime.now(tz)
 
 
@@ -260,6 +263,7 @@ def scan(force=None):
         state["initialized"] = True
     else:
         notify_new(cfg, new, cibles)
+        morning_digest(cfg, state, cibles)
 
     if fingerprint(state) != before or not os.path.exists(DASH_PATH):
         save(state, companies, cfg)
@@ -391,6 +395,42 @@ def notify_new(cfg, new, cibles):
                 + "\n\n".join(blocks) + dash_link(cfg))
 
 
+def morning_digest(cfg, state, cibles):
+    """Once a day after `digest_hour` (Paris time): yesterday's eligible business offers + this week's deadlines."""
+    now = local_now(cfg)
+    today = now.date().isoformat()
+    if now.hour < int(cfg.get("digest_hour", 8)) or state.get("last_digest") == today:
+        return
+    state["last_digest"] = today
+    prof, base = cfg.get("profile", {}), cfg.get("dashboard_url", "")
+    since = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat()
+    fresh, soon = [], []
+    for j in state["jobs"].values():
+        if j.get("closed"):
+            continue
+        jj = dict(j, country=country(j.get("location", ""), j["title"]))
+        if section(jj, cibles) == "autre":
+            continue
+        ev = evaluate(jj, prof)
+        dl = j.get("deadline") or (j.get("details") or {}).get("deadline")
+        if ev["status"] == "eligible" and not j.get("seed") and j.get("first_seen", "") >= since:
+            fresh.append(j)
+        if dl and ev["status"] != "no" and 0 <= (date.fromisoformat(dl) - now.date()).days <= 7:
+            soon.append((dl, j))
+    if not fresh and not soon:
+        return
+    link = lambda j: f"{base}offre.html?id={j['id']}" if base else j["url"]
+    msg = f"☀️ <b>Ton résumé du {now.day} {['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'][now.month - 1]}</b>"
+    if fresh:
+        msg += f"\n\n<b>✓ {len(fresh)} nouvelle{'s' if len(fresh) > 1 else ''} offre{'s' if len(fresh) > 1 else ''} éligible{'s' if len(fresh) > 1 else ''} (24 h)</b>\n" + "\n".join(
+            f'• <b>{notify.esc(j["company"])}</b> — <a href="{notify.esc(link(j))}">{notify.esc(j["title"])}</a>' for j in sorted(fresh, key=sort_key)[:25])
+    if soon:
+        msg += "\n\n<b>⏰ Deadlines dans les 7 jours</b>\n" + "\n".join(
+            f'• {dl[8:10]}/{dl[5:7]} — <b>{notify.esc(j["company"])}</b> — <a href="{notify.esc(link(j))}">{notify.esc(j["title"])}</a>'
+            for dl, j in sorted(soon, key=lambda x: x[0])[:15])
+    notify.send(msg + dash_link(cfg))
+
+
 # ------------------------------------------------------------------ files
 def save(state, companies, cfg):
     os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
@@ -419,10 +459,10 @@ def save(state, companies, cfg):
         j["section"] = section(j, cibles)
         j["elig"] = evaluate(j, cfg.get("profile", {}))
         j["published"] = j.get("posted") or (None if j.get("seed") else j["first_seen"][:10])
-        j["details"] = {k: v for k, v in det.items() if k in ("duration", "start", "documents", "tests", "rolling", "grad_years")}
+        j["details"] = {k: v for k, v in det.items() if k in ("duration", "start", "documents", "tests", "rolling", "grad_years", "pay", "remote")}
         out.append(j)
     out.sort(key=lambda j: (j.get("first_seen") if not j.get("seed") else (j["published"] or ""), j["score"]), reverse=True)
-    firms = sorted(({"name": c["name"], "sector": c["category"], "label": c.get("label", ""), "url": c.get("careers_url", ""),
+    firms = sorted(({"name": c["name"], "sector": c["category"], "label": c.get("label", ""), "url": c.get("careers_url", ""), "hq": c.get("hq", ""),
                      "auto": c.get("source") in FETCHERS, "bigtech": bool(c.get("cible")),
                      "open": sum(1 for j in out if j["company"] == c["name"] and not j.get("closed") and j["section"] != "autre")}
                     for c in companies), key=lambda x: x["name"].lower())

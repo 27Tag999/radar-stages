@@ -4,11 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Offre — Radar Stages Tech</title>
-<meta name="theme-color" content="#0e0d0b">
+<meta name="theme-color" content="#09090d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Radar">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230e0d0b'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23ece7de' stroke-width='1.6'/><circle cx='16' cy='16' r='2.4' fill='%23ece7de'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612016">
+<link rel="stylesheet" href="style.css?v=202612017">
 </head>
 <body>
 <header>
@@ -16,7 +19,7 @@
 </header>
 <main class="wrap" id="page" style="max-width:880px;padding-bottom:90px"><p class="empty">Chargement…</p></main>
 
-<script src="common.js?v=202612016"></script>
+<script src="common.js?v=202612017"></script>
 <script>
 const SYM = {ok: "✓", check: "?", no: "✕"};
 const VERDICT = {eligible: "Tu es éligible", check: "À vérifier", no: "Tu n'es pas éligible"};
@@ -47,6 +50,14 @@ const VERDICT = {eligible: "Tu es éligible", check: "À vérifier", no: "Tu n'e
   const track = () => { const a = Apps.byJob(j.id); return a
     ? `<a class="btn ghost" href="./#apps">Dans mes candidatures : ${esc(a.status)} →</a>`
     : `<button class="btn ghost" data-track="À postuler">+ Suivre</button><button class="btn ghost" data-track="Postulé">✓ J'ai postulé</button>`; };
+  const tools = () => `
+    <button class="pill ${isFav(j) ? "on" : ""}" data-fav>${isFav(j) ? "★ En favori" : "☆ Favori"}</button>
+    <a class="pill" href="${esc(alumniSearch(j.company))}" target="_blank" rel="noopener">🎓 Alumni EDHEC chez ${esc(cleanName(j.company))} ↗</a>
+    <a class="pill" href="${esc(firmPage(j.company))}">Fiche ${esc(cleanName(j.company))} →</a>
+    <button class="pill quiet" data-hide-job>${(Prefs.get().hiddenJobs || {})[j.id] ? "Réafficher cette offre" : "Masquer cette offre"}</button>
+    <button class="pill quiet" data-hide-firm>${(Prefs.get().hiddenFirms || {})[j.company] ? `Réafficher ${esc(cleanName(j.company))}` : `Masquer toutes les offres ${esc(cleanName(j.company))}`}</button>`;
+  const cond = [["Gratification", d.pay || "Non précisée dans l'offre"], ["Télétravail", d.remote || "Non précisé dans l'offre"],
+                ["Durée", d.duration || "Non précisée"], ["Lieu", j.location || j.country || "Non précisé"]];
 
   $("page").innerHTML = `
     <a class="back" href="./#${SECTION_TAB[j.section] || "toutes"}">← Retour</a>
@@ -56,12 +67,17 @@ const VERDICT = {eligible: "Tu es éligible", check: "À vérifier", no: "Tu n'e
       <p class="lede">${esc(where)}</p>
       <div class="offer-actions">
         <a class="btn" href="${esc(j.url)}" target="_blank" rel="noopener">Postuler sur le site ↗</a><span id="track">${track()}</span><span class="el ${e.status}">${VERDICT[e.status]}</span>
-      </div></div></div>
+      </div>
+      <div class="pills" id="tools">${tools()}</div></div></div>
     <div class="facts">${facts.map(([l, v]) => `<div><span class="eyebrow">${l}</span><b class="${l === "Deadline" && dl != null && dl <= 3 ? "dl urgent" : ""}">${esc(v)}</b></div>`).join("")}</div>
 
     <div class="block"><div class="block-h"><h2>Éligibilité</h2><span class="el ${e.status}">${VERDICT[e.status]}</span></div>
       ${(e.checks || []).map(c => `<div class="crit"><span class="s ${c.status}">${SYM[c.status] || "?"}</span><span>${esc(c.label)}</span><span class="detail muted">${esc(c.detail)}</span></div>`).join("")}
       <p class="sub" style="margin:12px 0 14px">Lecture automatique de l'offre : vérifie toujours sur le site avant de postuler.</p></div>
+
+    <div class="block" style="margin-top:18px"><div class="block-h"><h2>Conditions</h2><span class="sub">lues dans l'offre</span></div>
+      <div class="conds">${cond.map(([l, v]) => `<div class="cond ${/^Non précis/.test(v) ? "unknown" : ""}"><span class="eyebrow">${l}</span><b>${esc(v)}</b></div>`).join("")}</div>
+      <p class="sub" style="margin:4px 0 14px">Peu d'offres affichent la gratification : n'hésite pas à la demander en entretien (en France, minimum légal ≈ 4,35 €/h, soit ~650 €/mois).</p></div>
 
     ${bullets("Missions", sec.missions)}
     ${bullets("Profil recherché", sec.profil)}
@@ -72,10 +88,17 @@ const VERDICT = {eligible: "Tu es éligible", check: "À vérifier", no: "Tu n'e
       : `<p class="notice" style="margin-top:18px">Le radar n'a pas encore lu la description de cette offre. Elle sera disponible au prochain scan, ou sur <a class="link" href="${esc(j.url)}" target="_blank" rel="noopener">le site de l'offre</a>.</p>`}`;
   animateIn($("page"));
   document.addEventListener("click", ev => {
-    const b = ev.target.closest("[data-track]");
-    if (!b) return;
-    Apps.fromJob(j, b.dataset.track);
-    $("track").innerHTML = track();
+    if (ev.target.closest("[data-fav]")) toggleFav(j.id);
+    else if (ev.target.closest("[data-hide-job]")) setHiddenJob(j.id, !(Prefs.get().hiddenJobs || {})[j.id]);
+    else if (ev.target.closest("[data-hide-firm]")) setHiddenFirm(j.company, !(Prefs.get().hiddenFirms || {})[j.company]);
+    else {
+      const b = ev.target.closest("[data-track]");
+      if (!b) return;
+      Apps.fromJob(j, b.dataset.track);
+      $("track").innerHTML = track();
+      return;
+    }
+    $("tools").innerHTML = tools();
   });
 })();
 </script>
