@@ -2,8 +2,8 @@ name: Radar Stages
 
 on:
   schedule:
-    - cron: "*/5 * * * *"    # toutes les 5 min : boîtes ★ à chaque fois, tout le reste toutes les ~15 min, scan complet chaque heure
-  workflow_dispatch: {}       # bouton "Run workflow" pour lancer à la main
+    - cron: "7,22,37,52 * * * *"   # filet de sécurité : GitHub lance souvent ses horaires en retard (voire pas du tout)
+  workflow_dispatch: {}             # déclenché toutes les 15 min par cron-job.org (fiable), ou à la main via "Run workflow"
 
 permissions:
   contents: write
