@@ -3,7 +3,6 @@
 Usage:
   python3 -m radar scan            # one scan (what GitHub runs every 15 min)
   python3 -m radar test [NAME...]  # test sources without saving anything
-  python3 -m radar digest          # send the morning digest now
   python3 -m radar telegram TOKEN  # find your chat id + send a test message
 """
 import concurrent.futures as cf
@@ -24,11 +23,13 @@ except ImportError:  # pragma: no cover
 
 from . import notify
 from .details import analyze, evaluate, fill_details
-from .pages import for_dashboard, scan_pages
+from .pages import scan_pages
 from .classify import NON_TARGET, STRONG_TARGET, classify, country
 from .details import TARGET_TEAMS, is_closed
 from .discover import candidates, ids_of, known_ids
 from .firms import FirmMatcher, compact
+from .sections import domain, section
+from .details import store_text
 from .pages import load_pages
 from .trackers import l3vlup_open, trackr_programmes
 from .sources import FETCHERS, workday_posted
@@ -36,6 +37,7 @@ from .sources import FETCHERS, workday_posted
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE_PATH = os.path.join(ROOT, "data", "state.json")
 DASH_PATH = os.path.join(ROOT, "docs", "jobs.json")
+OFFERS_DIR = os.path.join(ROOT, "docs", "offers")
 MISSING_BEFORE_CLOSED = 3     # scans in a row without the posting before we call it closed
 KEEP_CLOSED_DAYS = 30
 MAX_INSTANT = 10              # above this, new offers are grouped in one message
@@ -242,14 +244,23 @@ def scan(force=None):
             pg.pop("links", None)
 
     # Mode: every 5 min the ★ firms only ("fast"); every ~15 min everything ("full"); every hour whole boards ("deep")
-    full = force == "full" or (force != "fast" and minutes_since(state.get("last_full")) >= 14)
+    full = force in ("full", "deep") or (force != "fast" and minutes_since(state.get("last_full")) >= 14)
     deep = full and (force == "deep" or minutes_since(state.get("last_deep")) >= 55)
     mode = "deep" if deep else "full" if full else "fast"
     rows = all_sources(companies, state)
     if not full:
-        rows = [r for r in rows if r.get("tier") == "1" and r["source"] != "aggregator"]
+        rows = [r for r in rows if r.get("tier") == "1" and r["source"] not in ("aggregator", "efc")]
+    if not deep:
+        rows = [r for r in rows if r["source"] != "efc"]  # eFinancialCareers sitemaps: once an hour is enough
+    names = {c["name"] for c in companies}
+    for k in [k for k, a in state.get("auto_sources", {}).items() if a["name"] not in names]:
+        del state["auto_sources"][k]  # firm removed from the list: forget its discovered platforms too
     active = []
     for r in rows:
+        if r["source"] == "efc":
+            sk0 = skey(r)
+            r["known"] = {j["key"]: {"title": j["title"], "company": j["company"], "location": j.get("location", "")}
+                          for j in jobs.values() if j.get("skey") == sk0}
         if deep and r["source"] in ("workday", "oracle"):
             r["deep"] = True
         if not full:
@@ -296,7 +307,7 @@ def scan(force=None):
             src.pop("zero_since", None)
         elif src["max_raw"] > 0:
             src.setdefault("zero_since", now)
-        aggregator = c["source"] == "aggregator"
+        aggregator = c["source"] in ("aggregator", "efc")
         seen_now = set()
         for r in payload:
             company, cat, tier, hq = name, c["category"], c["tier"], c.get("hq", "")
@@ -325,6 +336,8 @@ def scan(force=None):
                           "level": level, "cycle": cycle, "region": region, "missing": 0, "skey": sk})
                 if r.get("description") and "details" not in j:
                     j["details"] = analyze(clean_html(r["description"]), r["title"])
+                if r.get("description") and level == "A" and not j.get("text_saved"):
+                    store_text(j, clean_html(r["description"]), OFFERS_DIR)
                 for k in ("deadline", "event"):
                     if r.get(k):
                         j[k] = r[k]
@@ -345,6 +358,8 @@ def scan(force=None):
                 jobs[jid]["via"] = r.get("via", "")
             if r.get("description"):
                 jobs[jid]["details"] = analyze(clean_html(r["description"]), r["title"])
+                if level == "A":
+                    store_text(jobs[jid], clean_html(r["description"]), OFFERS_DIR)
             for k in ("deadline", "event"):
                 if r.get(k):
                     jobs[jid][k] = r[k]
@@ -361,18 +376,17 @@ def scan(force=None):
 
     confirm_closures(to_check, now)
     fill_posted_dates(jobs, budget=300 if full else 60)
-    fill_details(jobs, budget=150 if full else 40)
+    fill_details(jobs, budget=150 if full else 40, folder=OFFERS_DIR)
     upgraded = upgrade_levels(jobs, now)
     new += [j for j in upgraded if j not in new]
 
-    page_changes, new_sources = [], []
-    if full:
-        page_changes = scan_pages(state, now, known_titles=[j["title"] for j in jobs.values() if not j.get("closed")])
+    if full:  # student pages: read silently, only to discover hidden career sites
+        scan_pages(state, now, known_titles=[j["title"] for j in jobs.values() if not j.get("closed")])
         for url, p in state.get("pages", {}).items():
             firm = next((x["company"] for x in load_pages() if x["url"] == url), "")
             for link in p.get("ats", []):
                 discovered_links.append((firm, link, f"page étudiants {firm}"))
-        new_sources = discover_sources(state, companies, discovered_links, now)
+        discover_sources(state, companies, discovered_links, now)
         refresh_trackers(state, now)
         state["last_full"] = now
         if deep:
@@ -389,15 +403,10 @@ def scan(force=None):
         welcome(cfg, jobs)
         state["initialized"] = True
     else:
-        instant(cfg, [j for j in new if j["level"] in cfg.get("instant_levels", ["A"])])
-        notify_pages(cfg, page_changes)
-        notify_sources(cfg, new_sources)
-        health_alerts(cfg, state, companies, now)
-
-    lt = local_now(cfg)
-    if lt.hour >= cfg.get("digest_hour", 7) and state.get("last_digest") != lt.date().isoformat():
-        digest(cfg, state, companies)
-        state["last_digest"] = lt.date().isoformat()
+        notify_new(cfg, new, {c["name"] for c in companies if c.get("cible")})
+    if full and minutes_since(state.get("supabase_ping")) >= 24 * 60:
+        keep_supabase_awake(cfg)
+        state["supabase_ping"] = now
 
     if fingerprint(state) != before or not os.path.exists(DASH_PATH):
         save(state, companies, cfg)
@@ -480,29 +489,8 @@ def discover_sources(state, companies, links, now, budget=6):
     return added
 
 
-def notify_sources(cfg, added):
-    if not added:
-        return
-    lines = "\n".join(f"• <b>{notify.esc(a['name'])}</b> — {notify.esc(a['source'])} « {notify.esc(a['source_id'])} » "
-                      f"({a['count']} offres), trouvée via {notify.esc(a['found_on'])}" for a in added)
-    notify.send(f"🔎 <b>Nouvelle source ajoutée automatiquement</b>\n{lines}\nSes offres ciblées te seront envoyées au prochain scan.")
 
 
-def health_alerts(cfg, state, companies, now):
-    """Tell once when a ★ firm stops answering (or answers 0 offers) for 24 h."""
-    stars = {skey(c): c["name"] for c in companies if c["tier"] == "1" and c.get("source") in FETCHERS}
-    bad = []
-    for k, name in stars.items():
-        s = state["sources"].get(k, {})
-        since = s.get("fail_since") or s.get("zero_since")
-        if since and minutes_since(since) >= 24 * 60:
-            if not s.get("alerted"):
-                s["alerted"] = True
-                bad.append(f"• <b>{notify.esc(name)}</b> — {'erreur : ' + notify.esc((s.get('error') or '')[:80]) if s.get('fail_since') else '0 offre lue depuis 24 h'}")
-        else:
-            s.pop("alerted", None)
-    if bad:
-        notify.send("⚠️ <b>Radar : source muette depuis 24 h</b>\n" + "\n".join(bad) + "\nJe la vérifie au prochain passage, ou dis-le à Claude.")
 
 
 def refresh_trackers(state, now):
@@ -527,17 +515,6 @@ def clean_html(s):
     return clean(s)
 
 
-def notify_pages(cfg, changes):
-    if not changes:
-        return
-    blocks = []
-    for c in changes[:8]:
-        lines = "\n".join("➕ " + notify.esc(l[:160]) for l in c["added"][:3])
-        if not lines:
-            lines = "➖ " + notify.esc(c["removed"][0][:160])
-        badge = {"ouvert": " · 🟢 candidatures ouvertes", "bientôt": " · 🟡 bientôt", "fermé": " · 🔴 fermé"}.get(c.get("status"), "")
-        blocks.append(f'📄 <b>{notify.esc(c["company"])}</b> — <a href="{notify.esc(c["url"])}">{notify.esc(c["label"])}</a>{badge}\n{lines}')
-    notify.send("<b>Page étudiants modifiée</b>\n\n" + "\n\n".join(blocks) + dash_link(cfg))
 
 
 def fill_posted_dates(jobs, budget=300):  # noqa: E302
@@ -604,17 +581,43 @@ def welcome(cfg, jobs):
     notify.send(msg + dash_link(cfg))
 
 
-def instant(cfg, new):
+def notify_new(cfg, new, cibles):
+    """One message per scan with every new offer: targets first, then small firms, then the rest."""
     if not new:
         return
-    new = sorted(new, key=sort_key)
-    if len(new) <= MAX_INSTANT:
-        for j in new:
-            notify.send("🔥 <b>Nouvelle offre</b>\n" + notify.job_line(j))
-    else:
-        body = "\n\n".join(notify.job_line(j) for j in new[:30])
-        more = f"\n\n… et {len(new) - 30} autres." if len(new) > 30 else ""
-        notify.send(f"🔥 <b>{len(new)} nouvelles offres ciblées</b>\n\n{body}{more}{dash_link(cfg)}")
+    prof = cfg.get("profile", {})
+    base = cfg.get("dashboard_url", "")
+    mark = {"eligible": "✓ éligible", "check": "? à vérifier", "no": "✗ non éligible"}
+    groups = {"cible": [], "petite": [], "autre": []}
+    for j in sorted(new, key=sort_key):
+        jj = dict(j, country=country(j.get("location", ""), j["title"]) or (j.get("details") or {}).get("country", ""))
+        e = evaluate(jj, prof)["status"]
+        link = f"{base}offre.html?id={j['id']}" if base and j.get("text_saved") else j["url"]
+        line = f'• <b>{notify.esc(j["company"])}</b> — <a href="{notify.esc(link)}">{notify.esc(j["title"])}</a>\n   {mark[e]}' + \
+               (f' · {notify.esc(j.get("location") or "")}' if j.get("location") else "")
+        groups[section(jj, cibles)].append(line)
+    blocks = []
+    for key, title, cap in (("cible", "🎯 Mes cibles", 40), ("petite", "Petites boîtes", 30), ("autre", "Autres offres", 25)):
+        g = groups[key]
+        if g:
+            more = f"\n… et {len(g) - cap} autres sur le site" if len(g) > cap else ""
+            blocks.append(f"<b>{title}</b> ({len(g)})\n" + "\n".join(g[:cap]) + more)
+    notify.send(f"🆕 <b>{len(new)} nouvelle{'s' if len(new) > 1 else ''} offre{'s' if len(new) > 1 else ''}</b>\n\n"
+                + "\n\n".join(blocks) + dash_link(cfg))
+
+
+def keep_supabase_awake(cfg):
+    """Free Supabase projects pause after 7 days without traffic: one tiny request a day keeps the contacts online."""
+    sb = cfg.get("supabase") or {}
+    if not sb.get("url") or not sb.get("anon_key"):
+        return
+    try:
+        from .http import get_text
+        get_text(f'{sb["url"]}/rest/v1/notebook?select=updated_at&limit=1', headers={"apikey": sb["anon_key"]})
+    except Exception as e:
+        print(f"  Supabase : {e}")
+
+
 
 
 def _d(s):
@@ -624,46 +627,6 @@ def _d(s):
         return None
 
 
-def digest(cfg, state, companies):
-    lt = local_now(cfg)
-    today = lt.date()
-    since = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat()
-    fresh = [j for j in state["jobs"].values() if not j.get("seed") and j["first_seen"] >= since]
-    a = sorted([j for j in fresh if j["level"] == "A"], key=sort_key)
-    b = sorted([j for j in fresh if j["level"] == "B"], key=sort_key)
-    jours = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
-    msg = f"☀️ <b>Radar du {jours[today.weekday()]} {today.strftime('%d/%m')}</b>\n"
-    if a or b:
-        msg += f"{len(a)} nouvelle(s) offre(s) ciblée(s) et {len(b)} autre(s) stage(s) en 24 h."
-    else:
-        msg += "Rien de nouveau ces dernières 24 h."
-    if a:
-        msg += "\n\n<b>🎯 Ciblées</b>\n\n" + "\n\n".join(notify.job_line(j) for j in a[:20])
-    if b:
-        msg += "\n\n<b>Autres stages</b>\n" + "\n".join("• " + notify.job_line(j, False) for j in b[:10])
-
-    soon = []
-    for p in programme_status(load_programmes(state, companies), state["jobs"], companies, today, state["sources"], (state.get("l3vlup") or {}).get("rows")):
-        closes = _d(p.get("closes", ""))
-        label = f'<b>{notify.esc(p["company"])}</b> — {notify.esc(p["program"])}'
-        link = p.get("job_url") or p.get("url")
-        if link:
-            label = f'<a href="{notify.esc(link)}">{label}</a>'
-        if closes and 0 <= (closes - today).days <= 14:
-            soon.append(((closes - today).days, f"⏰ J-{(closes - today).days} · ferme le {closes.strftime('%d/%m')} · {label}"))
-        elif p["status"] in ("à venir", "non surveillée") and p["days"] is not None and 0 <= p["days"] <= 7:
-            soon.append((p["days"], f"🟡 attendue vers le {_d(p['expected_open']).strftime('%d/%m')} (l'an dernier : {_d(p['last_open']).strftime('%d/%m/%Y')}) · {label}"))
-    for j in state["jobs"].values():
-        dl = _d(j.get("deadline") or "")
-        if j["level"] == "A" and not j.get("closed") and dl and 0 <= (dl - today).days <= 7:
-            soon.append(((dl - today).days, f"⏰ J-{(dl - today).days} · {notify.job_line(j, False)}"))
-    if soon:
-        msg += "\n\n<b>Deadlines & ouvertures attendues</b>\n" + "\n".join(s for _, s in sorted(soon)[:20])
-
-    broken = sorted({k.split("#")[0] for k, s in state["sources"].items() if s.get("fails", 0) >= 4})
-    if broken:
-        msg += f"\n\n⚠️ {len(broken)} source(s) en panne : " + notify.esc(", ".join(broken[:12])) + ("…" if len(broken) > 12 else "")
-    notify.send(msg + dash_link(cfg))
 
 
 # ------------------------------------------------------------------ files
@@ -674,49 +637,65 @@ def save(state, companies, cfg):
         json.dump(state, f, ensure_ascii=False, indent=0, sort_keys=True)
     recent = (datetime.now(timezone.utc) - timedelta(days=14)).isoformat()
     jobs = [j for j in state["jobs"].values() if not j.get("closed") or j["closed"] >= recent]
-    comp, by_name = [], {}
-    for c in companies:
-        s = state["sources"].get(skey(c), {})
-        status = ("manuel" if c.get("source") not in FETCHERS else
-                  "ok" if s.get("ever_ok") and not s.get("fails") else
-                  "en panne" if s.get("fails") else "en attente")
-        if c["name"] in by_name:  # second source of the same firm
-            e = by_name[c["name"]]
-            e["source"] += " + " + c["source"]
-            if status == "en panne" or e["status"] == "manuel":
-                e["status"], e["error"] = status, s.get("error") or e["error"]
-            continue
-        e = {"name": c["name"], "category": c["category"], "tier": c["tier"], "hq": c.get("hq", ""),
-             "source": c.get("source", ""), "careers_url": c.get("careers_url", ""), "status": status,
-             "error": s.get("error"), "country": country(c.get("hq", "")),
-             "open": sum(1 for j in jobs if j["company"] == c["name"] and not j.get("closed"))}
-        by_name[c["name"]] = e
-        comp.append(e)
+    cibles = {c["name"] for c in companies if c.get("cible")}
     out, groups = [], {}
-    for j in sorted(jobs, key=lambda x: (x.get("source") == "aggregator", x["first_seen"])):
+    for j in sorted(jobs, key=lambda x: (x.get("source") in ("aggregator", "efc"), x["first_seen"])):
         g = (j["company"], norm_title(j["title"]), norm_title(j.get("location", "")))
         if g in groups and not j.get("closed"):
             continue  # same offer listed twice (two boards, aggregator...): keep the first one
         groups[g] = True
         det = j.get("details") or {}
-        j = {k: v for k, v in j.items() if k not in ("missing", "posted_tried", "details_tried", "skey", "key", "close_checked")}
+        j = {k: v for k, v in j.items() if k not in ("missing", "posted_tried", "details_tried", "text_tried", "skey", "key",
+                                                    "close_checked", "region", "hq", "upgraded", "seed_reason")}
         j["score"] = relevance(j)
         j["country"] = country(j.get("location", ""), j["title"]) or det.get("country", "")
         if not j.get("deadline") and det.get("deadline"):
             j["deadline"] = det["deadline"]
         if det.get("team"):
             j["team"] = det["team"]
+        j["domain"], j["sub"] = domain(j)
+        j["section"] = section(j, cibles)
         j["elig"] = evaluate(j, cfg.get("profile", {}))
-        # Publication date: the site's own date if known, else when the radar first saw it (unknown for launch-day offers).
         j["published"] = j.get("posted") or (None if j.get("seed") else j["first_seen"][:10])
+        j["details"] = {k: v for k, v in det.items() if k in ("duration", "start", "documents", "tests", "rolling", "grad_years")}
         out.append(j)
-    out.sort(key=lambda j: (j["published"] or "", j["score"]), reverse=True)
+    out.sort(key=lambda j: (j.get("first_seen") if not j.get("seed") else (j["published"] or ""), j["score"]), reverse=True)
+    # Big target firms the radar can't read (and no discovered platform either): to check by hand
+    auto_firms = {a["name"] for a in state.get("auto_sources", {}).values()}
+    shortlist = sorted(({"name": c["name"], "url": c.get("careers_url", ""), "category": c["category"]}
+                        for c in companies if c.get("cible") and c.get("source") == "manuel" and c["name"] not in auto_firms),
+                       key=lambda x: x["name"])
     today = local_now(cfg).date()
+    # Split for a light site: targets + small firms + the last 3 days of everything load first, the rest on demand.
+    recent3 = (datetime.now(timezone.utc) - timedelta(days=3)).isoformat()
+    main_jobs = [j for j in out if j["section"] != "autre" or (not j.get("seed") and j.get("first_seen", "") >= recent3)]
+    with open(os.path.join(os.path.dirname(DASH_PATH), "autres.json"), "w", encoding="utf-8") as f:
+        json.dump({"jobs": [j for j in out if j["section"] == "autre"]}, f, ensure_ascii=False, separators=(",", ":"))
     with open(DASH_PATH, "w", encoding="utf-8") as f:
-        json.dump({"updated": now_iso(), "jobs": out, "companies": comp, "perf": perf(state, companies),
-                   "programmes": programme_status(load_programmes(state, companies), state["jobs"], companies, today, state["sources"], (state.get("l3vlup") or {}).get("rows")),
-                   "pages": for_dashboard(state)},
+        json.dump({"updated": now_iso(), "jobs": main_jobs, "cibles": sorted(cibles), "shortlist": shortlist,
+                   "stats": stats(state, companies, out),
+                   "programmes": programme_status(load_programmes(state, companies), state["jobs"], companies, today,
+                                                  state["sources"], (state.get("l3vlup") or {}).get("rows")),
+                   "supabase": {k: v for k, v in (cfg.get("supabase") or {}).items() if k in ("url", "anon_key")}},
                   f, ensure_ascii=False, separators=(",", ":"))
+
+
+def stats(state, companies, out):
+    """The few figures shown in Stats."""
+    rows = all_sources(companies, state)
+    readable = [c for c in rows if c.get("source") in FETCHERS]
+    ok = [c for c in readable if state["sources"].get(skey(c), {}).get("ever_ok") and not state["sources"].get(skey(c), {}).get("fails")]
+    down = sorted({c["name"] for c in readable if state["sources"].get(skey(c), {}).get("fails")})
+    week = (datetime.now(timezone.utc) - timedelta(days=7)).isoformat()
+    fresh = [j for j in out if not j.get("seed") and j.get("first_seen", "") >= week]
+    lat = [(date.fromisoformat(j["first_seen"][:10]) - date.fromisoformat(j["posted"][:10])).days
+           for j in state["jobs"].values() if not j.get("seed") and j.get("posted") and j.get("first_seen")]
+    spotted = {j["company"] for j in out if not j.get("closed")}
+    return {"last_full": state.get("last_full"), "week_total": len(fresh),
+            "week_cibles": sum(1 for j in fresh if j["section"] == "cible"),
+            "sources_ok": len({c["name"] for c in ok}), "sources_total": len({c["name"] for c in readable}), "down": down,
+            "same_day": [sum(1 for x in lat if x <= 0), len(lat)],
+            "firms_spotted": len(spotted), "firms_checked": len({c["name"] for c in ok})}
 
 
 def perf(state, companies):
@@ -788,9 +767,6 @@ def main(argv):
         scan(argv[2].lstrip("-") if len(argv) > 2 else None)
     elif cmd == "test":
         test(argv[2:])
-    elif cmd == "digest":
-        cfg, state = load_config(), load_state()
-        digest(cfg, state, load_companies())
     elif cmd == "telegram" and len(argv) > 2:
         telegram_setup(argv[2])
     else:

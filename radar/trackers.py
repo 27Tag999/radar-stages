@@ -95,3 +95,49 @@ def yourfinancejob(src):
     if not out:
         raise ValueError("aucune offre lue (mise en page changée ?)")
     return out
+
+
+# ------------------------------------------------------------------ eFinancialCareers
+EFC_SITES = {"fr": "France", "co.uk": "UK", "com": "US", "ch": "Suisse", "de": "Allemagne", "sg": "Singapour", "hk": "Hong Kong"}
+EFC_INTERN = re.compile(r"stage|stagiaire|intern(ship)?|spring|insight|off.?cycle|summer|placement|praktik|werkstudent|graduate_program", re.I)
+EFC_TARGET = re.compile(r"fusion|acquisition|m_?a_|m_?&_?a|mergers|private_equity|capital.?invest|investment_bank|corporate_finance|\blbo|leveraged"
+                        r"|transaction|restructuring|debt|dette|financement|valuation|evaluation|ecm|dcm|capital_markets|buyout|investissement"
+                        r"|infrastructure|deal|advisory|conseil|banque_d.?affaires|ibd|coverage|credit|levfin", re.I)
+
+
+def efinancialcareers(src):
+    """Regional eFinancialCareers sites publish a sitemap of their latest offers (made for robots).
+    We keep internships in M&A / IB / PE-like titles and open only the NEW ones to get firm, date and description.
+    source_id: comma-separated site suffixes (fr,co.uk,com,ch...). src["known"] = {url: {title, company, location}}."""
+    from urllib.parse import unquote
+    known = src.get("known") or {}
+    budget = int(src.get("budget", 60))
+    out = []
+    for site in [s.strip() for s in (src.get("source_id") or "fr,co.uk,com,ch").split(",") if s.strip()]:
+        xml = get_text(f"https://www.efinancialcareers.{site}/sitemap-secure/latestjobs/xml")
+        for url, lastmod in re.findall(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", xml):
+            slug = unquote(unquote(url.rsplit("/", 1)[-1]))
+            if not (EFC_INTERN.search(slug) and EFC_TARGET.search(slug)):
+                continue
+            if url in known:
+                k = known[url]
+                out.append({"key": url, "title": k["title"], "company": k["company"], "location": k.get("location", ""),
+                            "url": url, "posted": None, "via": "eFinancialCareers"})
+                continue
+            if budget <= 0:
+                continue
+            budget -= 1
+            try:
+                page = get_text(url)
+            except Exception:
+                continue
+            title = _txt((re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S) or [None, ""])[1])
+            company = (re.search(r'"companyName"\s*:\s*"([^"]+)"', page) or [None, ""])[1]
+            loc = _txt((re.search(r'class="[^"]*location[^"]*"[^>]*>(.*?)</', page, re.S) or [None, ""])[1])
+            posted = (re.search(r'"datePosted"\s*:\s*"(\d{4}-\d{2}-\d{2})', page) or [None, None])[1] or lastmod[:10]
+            if not (title and company):
+                continue
+            text = re.sub(r"<(script|style|header|nav|footer)\b.*?</\1>", " ", page, flags=re.S)
+            out.append({"key": url, "title": title, "company": company, "location": loc or EFC_SITES.get(site, ""), "url": url,
+                        "posted": posted, "description": text, "via": "eFinancialCareers"})
+    return out

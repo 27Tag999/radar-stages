@@ -44,6 +44,17 @@ def clean(html):
 def fetch_description(j):
     """Return (description text, extra fields) for one job, using the cheapest endpoint of its platform."""
     src, url, key = j.get("source"), j.get("url", ""), str(j.get("key", ""))
+    if "myworkdayjobs.com" in url:
+        src = "workday"
+    elif re.search(r"greenhouse\.io/[^/]+/jobs/\d+", url):
+        m = re.search(r"greenhouse\.io/([^/]+)/jobs/(\d+)", url)
+        src, key = "greenhouse", f"{m.group(1)}-{m.group(2)}"
+    elif "lever.co/" in url:
+        src = "lever"
+    elif "smartrecruiters.com/" in url:
+        src = "smartrecruiters"
+    elif "oraclecloud.com/hcmUI" in url:
+        src = "oracle"
     if src == "workday":
         m = re.match(r"https://(([^.]+)\.wd\d+\.myworkdayjobs\.com)/en-US/([^/]+)(/.+)", url)
         if m:
@@ -142,6 +153,16 @@ def analyze(text, title=""):
     for m in re.finditer(r"(start\w*|begin\w*|commenc\w*|d[ée]but\w*|from|à partir d[eu']|dès|date de d[ée]marrage)[^.\n]{0,40}", t, I):
         starts += _month_year(m.group(0))
     starts += _month_year(title)
+    # "Date prévue de prise de fonction : 05/01/2027", "Start date 2027-01-05" (the value is often on the next line)
+    for m in re.finditer(r"(prise de fonction|start(ing)? date|date de d[ée]but|date d.entr[ée]e|date de d[ée]marrage|date de prise de poste)"
+                         r"\W{0,12}(?:(\d{1,2})[/.](\d{1,2})[/.](20\d\d)|(20\d\d)-(\d\d)-\d\d)", t, I):
+        if m.group(6):
+            y, mth = int(m.group(6)), int(m.group(7))
+        else:
+            a, b, y = int(m.group(3)), int(m.group(4)), int(m.group(5))
+            mth = a if b > 12 else b  # day/month (French order) unless impossible
+        if 1 <= mth <= 12:
+            starts.append((y, mth))
     if not starts:  # "2027 4-Month Off-Cycle Internship (February, Munich)"
         ys, ms = set(re.findall(r"\b(20\d\d)\b", title)), re.findall(MONTH_RX, title, I)
         if len(ys) == 1 and ms and _mon(ms[0]):
@@ -151,7 +172,10 @@ def analyze(text, title=""):
         d["start"] = f"{y}-{mth:02d}"
     if re.search(r"starting (now|asap|immediately)|d[èe]s que possible|asap", low):
         d["start_asap"] = True
-    dur = re.search(r"(\d{1,2})(?:\s*(?:to|à|-|–)\s*(\d{1,2}))?[\s-]*(month|mois|week|semaine)s?", low)
+    durs = [m for m in re.finditer(r"(\d{1,2})(?:\s*(?:to|à|-|–)\s*(\d{1,2}))?[\s-]*(month|mois|week|semaine)s?", low)
+            if int(m.group(2) or m.group(1)) >= (2 if m.group(3) in ("month", "mois") else 3)]  # "1 mois" is rarely the duration
+    title_dur = re.search(r"(\d{1,2})[\s-]*(month|mois)", (title or "").lower())
+    dur = title_dur and re.search(r"(\d{1,2})(?:\s*(?:to|à|-|–)\s*(\d{1,2}))?[\s-]*(month|mois)s?", (title or "").lower()) or (durs[0] if durs else None)
     if dur:
         n = int(dur.group(2) or dur.group(1))
         unit = "mois" if dur.group(3) in ("month", "mois") else "sem."
@@ -302,76 +326,96 @@ def is_closed(job):
 
 # ----------------------------------------------------------------- eligibility
 def evaluate(job, profile):
-    """Return {"status": "eligible" | "check" | "no", "reasons": [...], "flags": [...]}"""
+    """{"status": "eligible" | "check" | "no", "reasons": [...], "flags": [...], "checks": [{label, status, detail}]}
+    checks = one line per criterion, shown on the offer page (ok / no / ? )."""
     d = job.get("details") or analyze("", job.get("title", ""))
-    reasons, flags, verdicts = [], [], []
     grad = profile.get("graduation_year", 2029)
     is_spring = job.get("cycle") == "Spring / Insight"
+    checks = []
 
+    def add(label, status, detail):
+        checks.append({"label": label, "status": status, "detail": detail})
+
+    # 1. Graduation year
+    y = re.search(r"\b(202[6-9])\b", job.get("title", ""))
     if d.get("grad_years"):
-        if grad in d["grad_years"]:
-            reasons.append(f"Diplôme {grad} accepté")
-            verdicts.append("ok")
-        else:
-            ys = d["grad_years"]
-            reasons.append(f"Réservé aux diplômés {ys[0]}" + (f"–{ys[-1]}" if len(ys) > 1 else ""))
-            verdicts.append("no")
-
-    if not is_spring:
-        avail_from, avail_to = profile.get("available_from", "2027-06"), profile.get("available_to", "2028-08")
-        if d.get("start_asap"):
-            reasons.append("Démarrage immédiat (avant ta césure)")
-            verdicts.append("no")
-        elif d.get("start"):
-            if d["start"] < avail_from:
-                reasons.append(f"Commence en {_fmt_month(d['start'])}, avant ta césure")
-                verdicts.append("no")
-            elif d["start"] > avail_to:
-                reasons.append(f"Commence en {_fmt_month(d['start'])}, après ta césure")
-                verdicts.append("no")
-            else:
-                reasons.append(f"Début {_fmt_month(d['start'])} : pendant ta césure")
-                verdicts.append("ok")
-
-    if d.get("languages"):
-        spoken = {k for k, v in profile.get("languages", {}).items() if v in ("native", "fluent")}
-        missing = [l for l in d["languages"] if l not in spoken]
-        if missing:
-            reasons.append(f"{', '.join(missing).capitalize()} exigé")
-            verdicts.append("no" if "intermediate" not in [profile.get("languages", {}).get(m) for m in missing] else "check")
-
-    if not d.get("grad_years"):  # usual targets when the offer doesn't say
-        y = re.search(r"\b(202[6-9])\b", job.get("title", ""))
-        if y and job.get("cycle") == "Summer" and int(y.group(1)) + 1 != grad:
-            reasons.append(f"Les summers {y.group(1)} visent en général les diplômés {int(y.group(1)) + 1}")
-            verdicts.append("check")
-        elif y and job.get("cycle") == "Summer":
-            reasons.append(f"Les summers {y.group(1)} visent en général les diplômés {grad}")
-            verdicts.append("ok")
-        elif y and is_spring and int(y.group(1)) + 2 == grad:
-            reasons.append(f"Les springs {y.group(1)} visent en général les diplômés {grad}")
-            verdicts.append("ok")
-
-    if "1re année" in d.get("study", []) and not d.get("grad_years") and not is_spring:
-        reasons.append("Vise les étudiants de 1re année")
-        verdicts.append("check")
-
-    country = job.get("country", "")
-    if country in VISA_COUNTRIES:
-        flags.append("Visa à prévoir")
-        if d.get("no_sponsorship"):
-            reasons.append("Pas de sponsoring de visa indiqué")
-            verdicts.append("check")
-
-    if "no" in verdicts:
-        status = "no"
-    elif "check" in verdicts or "ok" not in verdicts:
-        status = "check"
+        ys = d["grad_years"]
+        rng = f"{ys[0]}" + (f"–{ys[-1]}" if len(ys) > 1 else "")
+        add("Année de diplôme", "ok" if grad in ys else "no",
+            f"L'offre vise les diplômés {rng} ; tu es diplômé en {grad}.")
+    elif y and job.get("cycle") == "Summer":
+        yy = int(y.group(1))
+        add("Année de diplôme", "ok" if yy + 1 == grad else "check",
+            f"Les summers {yy} visent en général les diplômés {yy + 1} (non précisé dans l'offre).")
+    elif y and is_spring:
+        yy = int(y.group(1))
+        add("Année de diplôme", "ok" if yy + 2 == grad else "check",
+            f"Les springs {yy} visent en général les diplômés {yy + 2} (non précisé dans l'offre).")
     else:
-        status = "eligible"
-    if status == "check" and not reasons:
-        reasons.append("Pas assez d'informations dans l'offre")
-    return {"status": status, "reasons": reasons, "flags": flags}
+        add("Année de diplôme", "check", "Non précisée dans l'offre.")
+
+    # 2. Dates vs gap year (springs are short programmes during the year: not concerned)
+    avail_from, avail_to = profile.get("available_from", "2027-06"), profile.get("available_to", "2028-08")
+    if is_spring:
+        add("Dates", "ok", "Programme court (spring / insight) : compatible avec ton M1.")
+    elif y and job.get("cycle") == "Summer" and y.group(1) == "2027":
+        add("Dates", "no", "Summer 2027 : hors de ta cible (tu privilégies ta césure et les springs).")
+    elif y and job.get("cycle") == "Summer" and y.group(1) == "2028":
+        add("Dates", "ok", "Summer 2028 (juin – août 2028) : pendant ta césure.")
+    elif d.get("start_asap"):
+        add("Dates", "no", "Démarrage immédiat : avant ta césure (juin 2027).")
+    elif d.get("start"):
+        st = d["start"]
+        if st < avail_from:
+            add("Dates", "no", f"Commence en {_fmt_month(st)}, avant ta césure (juin 2027 – août 2028).")
+        elif st > avail_to:
+            add("Dates", "no", f"Commence en {_fmt_month(st)}, après ta césure.")
+        else:
+            add("Dates", "ok", f"Début {_fmt_month(st)}{' · ' + d['duration'] if d.get('duration') else ''} : pendant ta césure.")
+    else:
+        add("Dates", "check", "Date de début non précisée." + (f" Durée : {d['duration']}." if d.get("duration") else ""))
+
+    # 3. Languages
+    spoken = {k for k, v in profile.get("languages", {}).items() if v in ("native", "fluent")}
+    missing = [l for l in d.get("languages", []) if l not in spoken]
+    if missing:
+        add("Langues", "no", f"{', '.join(missing).capitalize()} exigé.")
+    else:
+        add("Langues", "ok", "Aucune langue exigée en dehors du français, de l'anglais ou de l'espagnol."
+            if not d.get("languages") else f"{', '.join(d['languages']).capitalize()} : tu le parles.")
+
+    # 4. Level of study
+    study = d.get("study", [])
+    if "1re année" in study and not d.get("grad_years") and not is_spring:
+        add("Niveau d'études", "check", "Vise plutôt les étudiants de 1re année.")
+    elif "dernière année" in study and "césure / gap year" not in study:
+        add("Niveau d'études", "check", "Mentionne les étudiants en dernière année : ta césure peut convenir, à vérifier.")
+    elif "césure / gap year" in study:
+        add("Niveau d'études", "ok", "Ouvert aux étudiants en césure.")
+    else:
+        add("Niveau d'études", "ok", "Master / grande école : pas de restriction repérée.")
+
+    # 5. Work authorisation
+    flags = []
+    if job.get("country", "") in VISA_COUNTRIES:
+        flags.append("Visa à prévoir")
+        add("Visa", "check" if d.get("no_sponsorship") else "ok",
+            "L'offre précise qu'il n'y a pas de sponsoring de visa." if d.get("no_sponsorship")
+            else f"{job['country']} : visa à prévoir (n'empêche pas de postuler).")
+    else:
+        add("Visa", "ok", "Pas de visa nécessaire.")
+
+    by = {c["label"]: c["status"] for c in checks}
+    if "no" in by.values():
+        status = "no"
+    elif by["Dates"] == "ok" and (by["Année de diplôme"] == "ok" or (by["Année de diplôme"] == "check" and not is_spring
+                                                                     and job.get("cycle") != "Summer")):
+        status = "eligible"  # off-cycle / 6-month internship during the gap year: the dates are what matter
+    else:
+        status = "check"
+    want = {"no": "no", "check": "check", "eligible": "ok"}[status]
+    reasons = [c["detail"] for c in checks if c["status"] == want][:2]
+    return {"status": status, "reasons": reasons, "flags": flags, "checks": checks}
 
 
 def _fmt_month(ym):
@@ -379,11 +423,51 @@ def _fmt_month(ym):
     return ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."][int(m) - 1] + " " + y
 
 
-def fill_details(jobs, budget=150):
+SECTIONS = [
+    ("missions", r"responsibilit|what you.ll do|your role|the role|key tasks|missions?|vos missions|day.to.day|you will\b"),
+    ("profil", r"requirements|qualifications|profile|what we.re looking for|about you|who you are|profil|comp[ée]tences|skills|you have|ideal candidate|eligibility"),
+    ("process", r"recruitment process|application process|how to apply|selection process|processus|interview|assessment|next steps|déroulement"),
+]
+
+
+def sections_of(text):
+    """Extractive summary: bullet lines found under 'missions', 'profil' and 'process' headings."""
+    lines = [re.sub(r"\s+", " ", l).strip(" -•·*–\t") for l in text.split("\n")]
+    lines = [l for l in lines if 3 <= len(l) <= 400]
+    out, cur = {k: [] for k, _ in SECTIONS}, None
+    for l in lines:
+        head = next((k for k, rx in SECTIONS if len(l) < 70 and re.search(rx, l, I)), None)
+        if head:
+            cur = head
+            continue
+        if re.search(r"^(postuler|apply( now)?|sauvegarder|save|share|partager|r[ée]f[ée]rence\b|plus d.offres|similar jobs|offres similaires"
+                     r"|about us|à propos|qui sommes-nous|our commitment|equal opportunit|date de publication)", l, I):
+            cur = None  # end of the useful part of the page
+            continue
+        noise = (l.endswith(":") or l.endswith("?") or re.search(r"if blank|not specified|^(yes|no|n/a)$|posting end date|clearance required"
+                 r"|sponsorship\?|^\W*$", l, I) or (len(l.split()) < 4 and not re.search(r"\d", l)))
+        if cur and not noise and 8 <= len(l) <= 300 and len(out[cur]) < 7:
+            out[cur].append(l)
+    return {k: v for k, v in out.items() if v}
+
+
+def store_text(job, text, folder):
+    """docs/offers/<id>.json: cleaned description + extractive summary, read by the offer page."""
+    import os
+    os.makedirs(folder, exist_ok=True)
+    body = re.sub(r"\n{3,}", "\n\n", text).strip()[:15000]
+    with open(os.path.join(folder, f"{job['id']}.json"), "w", encoding="utf-8") as f:
+        json.dump({"id": job["id"], "text": body, "sections": sections_of(body)}, f, ensure_ascii=False)
+    job["text_saved"] = True
+
+
+def fill_details(jobs, budget=150, folder=None):
     """Fetch descriptions for target offers that don't have details yet (once per offer)."""
     from .classify import NON_TARGET
-    todo = [j for j in jobs.values() if not j.get("closed") and "details" not in j and not j.get("details_tried")
-            and (j["level"] == "A" or (j["level"] == "B" and not NON_TARGET.search(j["title"]) and not team_of(j["title"])))]
+    todo = [j for j in jobs.values() if not j.get("closed") and (
+                ("details" not in j and not j.get("details_tried")
+                 and (j["level"] == "A" or (j["level"] == "B" and not NON_TARGET.search(j["title"]) and not team_of(j["title"]))))
+                or (folder and j["level"] == "A" and "details" in j and not j.get("text_saved") and not j.get("text_tried")))]
     todo.sort(key=lambda j: (j.get("seed", False), j["level"], j.get("first_seen", "")), reverse=False)
     todo.sort(key=lambda j: (bool(j.get("seed")), j["level"]))  # new offers first, then target ones
     todo = todo[:budget]
@@ -400,10 +484,14 @@ def fill_details(jobs, budget=150):
     with cf.ThreadPoolExecutor(10) as ex:
         for j, (text, extra) in ex.map(one, todo):
             j["details_tried"] = True
+            if "details" in j:
+                j["text_tried"] = True
             if extra.get("posted") and not j.get("posted"):
                 j["posted"] = extra["posted"]
             if text:
                 j["details"] = analyze(text, j["title"])
+                if folder:
+                    store_text(j, text, folder)
                 done += 1
     print(f"  Descriptions lues : {done}/{len(todo)} offres ciblées.")
     return done

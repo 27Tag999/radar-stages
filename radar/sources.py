@@ -11,7 +11,7 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import quote, urljoin
 
 from .http import get_json, get_text, post_json
-from .trackers import yourfinancejob
+from .trackers import efinancialcareers, yourfinancejob
 
 # Used on big boards (thousands of jobs) instead of downloading everything.
 SEARCH_TERMS = ["intern", "internship", "summer", "spring", "insight", "off-cycle", "off cycle", "stage", "stagiaire",
@@ -396,5 +396,5 @@ FETCHERS = {
     "workday": workday, "oracle": oracle, "greenhouse": greenhouse, "lever": lever, "ashby": ashby,
     "smartrecruiters": smartrecruiters, "recruitee": recruitee, "workable": workable, "pinpoint": pinpoint,
     "rss": rss, "teamtailor": rss, "goldman": goldman, "eightfold": eightfold, "beesite": beesite,
-    "oleeo": oleeo, "html": html_links, "watch": watch, "aggregator": yourfinancejob,
+    "oleeo": oleeo, "html": html_links, "watch": watch, "aggregator": yourfinancejob, "efc": efinancialcareers,
 }

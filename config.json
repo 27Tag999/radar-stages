@@ -1,9 +1,5 @@
 {
   "timezone": "Europe/Paris",
-  "digest_hour": 7,
-  "instant_levels": [
-    "A"
-  ],
   "dashboard_url": "",
   "profile": {
     "graduation_year": 2029,
@@ -13,7 +9,11 @@
     "languages": {
       "français": "native",
       "anglais": "fluent",
-      "espagnol": "intermediate"
+      "espagnol": "fluent"
     }
+  },
+  "supabase": {
+    "url": "",
+    "anon_key": ""
   }
 }
