@@ -8,7 +8,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230e0d0b'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23ece7de' stroke-width='1.6'/><circle cx='16' cy='16' r='2.4' fill='%23ece7de'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612015">
+<link rel="stylesheet" href="style.css?v=202612016">
 </head>
 <body>
 <header>
@@ -43,7 +43,7 @@
 <dialog id="cdlg"></dialog>
 <input type="file" id="importfile" accept=".xlsx,.xls,.csv" hidden>
 
-<script src="common.js?v=202612015"></script>
+<script src="common.js?v=202612016"></script>
 <script>
 /* ============================================================ state */
 let VIEW = "home";
@@ -413,7 +413,8 @@ const VIEWS = {home: vHome, elig: vElig, startups: () => vJobs("startups"), bigt
 function render() {
   Object.keys(VIEWS).forEach(v => $("v-" + v).hidden = v !== VIEW);
   document.querySelectorAll(".tab").forEach(t => { t.classList.toggle("on", t.dataset.v === VIEW); if (t.dataset.v === VIEW) t.scrollIntoView({block: "nearest", inline: "center"}); });
-  VIEWS[VIEW]();
+  const fresh = window._lastView !== VIEW; window._lastView = VIEW;
+  Promise.resolve(VIEWS[VIEW]()).then(() => { moveInk(); if (fresh) animateIn($("v-" + VIEW)); });
   const J = DATA.jobs.filter(open);
   $("n-elig").textContent = J.filter(j => j.section !== "autre" && eligOf(j) === "eligible" && isNew(j)).length || "";
   $("n-startups").textContent = J.filter(j => j.section === "startup" && isNew(j)).length || "";

@@ -109,3 +109,31 @@ async function showLive() {
   const late = (Date.now() - d) / 6e4 > 45;
   $("live").innerHTML = `<span class="dot ${late ? "late" : ""}"></span><span class="t">dernier scan </span>${hhmm(d)}<span class="ago"> · ${ago(d)}</span>`;
 }
+
+/* ------------------------------------------------------------ motion helpers (v2 skin) */
+const REDUCED = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+function animateIn(root) {  // staggered entrance for cards and rows, count-up for big figures
+  if (!root || REDUCED) return;
+  root.querySelectorAll(".fig, .block, .firmcat, .toolbar, .doms, .rows > .row, .tablewrap tbody tr").forEach((el, i) => {
+    if (i > 40) return;
+    el.style.setProperty("--i", i);
+    el.classList.remove("anim-in"); void el.offsetWidth; el.classList.add("anim-in");
+  });
+  root.querySelectorAll(".fig .n").forEach(el => {
+    const m = el.textContent.trim().match(/^(\d+)(\s*%?)$/);
+    if (!m || +m[1] < 2) return;
+    const end = +m[1], suffix = m[2], t0 = performance.now(), dur = 700;
+    const step = t => { const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(end * e) + suffix; if (p < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  });
+}
+function moveInk() {  // sliding pill under the active tab
+  const nav = document.getElementById("tabs"), on = nav && nav.querySelector(".tab.on");
+  if (!nav || !on) return;
+  let ink = nav.querySelector(".tab-ink");
+  if (!ink) { ink = document.createElement("span"); ink.className = "tab-ink"; nav.prepend(ink); }
+  ink.style.width = on.offsetWidth + "px";
+  ink.style.transform = `translateX(${on.offsetLeft}px)`;
+}
+addEventListener("resize", () => moveInk());
