@@ -27,16 +27,24 @@ const ELIG = {eligible: "Éligible", check: "À vérifier", no: "Non éligible"}
 const eligOf = j => (j.elig || {}).status || "check";
 const DOMAIN_LABEL = {"IB": "Investment Banking", "M&A": "M&A", "PE": "Private Equity"};
 
+function initials(name) {  // "Crédit Agricole CIB" → "CA", "Lazard" → "LA"
+  const w = String(name || "?").replace(/\(.*?\)/g, "").replace(/[^\p{L}\p{N} ]/gu, " ").split(/\s+/)
+    .filter(x => x && !/^(the|de|du|des|la|le|and|et|group|groupe|partners|capital|&)$/i.test(x));
+  if (!w.length) return "?";
+  return (w.length > 1 ? w[0][0] + w[1][0] : w[0].slice(0, 2)).toUpperCase();
+}
+const logo = name => `<span class="logo" aria-hidden="true">${esc(initials(name))}</span>`;
+
 function offerRow(j, opts = {}) {
   const dl = j.deadline ? daysFrom(j.deadline) : null;
   const meta = [j.location || j.country, j.domain ? (j.sub ? `${DOMAIN_LABEL[j.domain]} · ${j.sub}` : DOMAIN_LABEL[j.domain]) : j.team, j.cycle]
     .filter(Boolean).join(" · ");
   return `<a class="row" href="offre.html?id=${encodeURIComponent(j.id)}">
-    <span class="when">${whenLabel(j)}</span>
+    ${logo(j.company)}
     <span><span class="firm">${esc(j.company)}</span>${isNew(j) ? '<span class="new">nouveau</span>' : ""}
       <span class="t">${esc(j.title)}</span>${opts.meta === false ? "" : `<span class="meta">${esc(meta)}</span>`}</span>
     <span class="right"><span class="el ${eligOf(j)}">${ELIG[eligOf(j)]}</span>
-      ${dl != null && dl >= 0 ? `<span class="dl ${dl <= 3 ? "urgent" : ""}">deadline ${dl === 0 ? "aujourd'hui" : "J-" + dl}</span>` : ""}</span>
+      ${dl != null && dl >= 0 ? `<span class="dl ${dl <= 3 ? "urgent" : ""}">deadline ${dl === 0 ? "aujourd'hui" : "J-" + dl}</span>` : `<span class="when">${whenLabel(j)}</span>`}</span>
   </a>`;
 }
 
@@ -66,5 +74,5 @@ async function showLive() {
   const d = await lastScan();
   if (!d || !$("live")) return;
   const late = (Date.now() - d) / 6e4 > 45;
-  $("live").innerHTML = `<span class="dot ${late ? "late" : ""}"></span><span class="t">dernier scan </span>${hhmm(d)} · ${ago(d)}`;
+  $("live").innerHTML = `<span class="dot ${late ? "late" : ""}"></span><span class="t">dernier scan </span>${hhmm(d)}<span class="ago"> · ${ago(d)}</span>`;
 }

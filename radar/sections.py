@@ -4,6 +4,8 @@
 """
 import re
 
+from .classify import NON_TARGET
+
 I = re.I
 IB_SUB = [  # sub-filters of the Investment Banking tab
     ("LevFin", re.compile(r"leveraged finance|lev ?fin|acquisition finance|financement d.acquisition|leveraged loan", I)),
@@ -28,7 +30,8 @@ def domain(job):
     t = f'{job.get("title", "")}'
     team = (job.get("details") or {}).get("team", "")
     text = f"{t} {team}"
-    if job.get("level") != "A" and not (MA.search(t) or PE.search(t) or any(rx.search(t) for _, rx in IB_SUB)):
+    explicit = MA.search(t) or PE.search(t) or any(rx.search(t) for _, rx in IB_SUB)
+    if not explicit and (job.get("level") != "A" or NON_TARGET.search(t)):  # e.g. "Stage Family Office" at an M&A firm
         return "", ""
     for name, rx in IB_SUB[:-1]:  # specific IB teams first (LevFin, Restructuring, Private Debt, ECM/DCM)
         if rx.search(text):

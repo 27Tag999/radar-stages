@@ -103,12 +103,12 @@ async function initStore() {
   try { [CONTACTS, NOTE, PREFS] = await Promise.all([Store.contacts(), Store.notebook(), Store.prefs()]); } catch (e) { console.error(e); }
 }
 function loginBox() {
-  if (!SB) return `<p class="sub">Pour l'instant, tout est enregistré <b>dans ce navigateur</b>. Une fois la base Supabase configurée, ce sera synchronisé entre ton Mac et ton téléphone.</p>`;
-  if (USER) return `<p class="sub">Synchronisé avec ta base (${esc(USER.email)}). <a class="link" data-logout>Se déconnecter</a></p>`;
-  return `<form id="login" style="display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 24px">
-    <input class="field" name="email" type="email" placeholder="E-mail" required autocomplete="username">
+  if (!SB) return `<div class="notice">Pour l'instant, tout est enregistré <b>dans ce navigateur</b>.</div>`;
+  if (USER) return `<div class="notice"><span class="live" style="margin:0"><span class="dot"></span>synchronisé</span><span>Connecté (${esc(USER.email)}) : tes données sont privées et synchronisées entre tes appareils.</span><span class="spacer"></span><a class="link" data-logout>Se déconnecter</a></div>`;
+  return `<div class="notice"><span>Connecte-toi pour retrouver tes données (privées) sur tous tes appareils.</span>
+    <form id="login"><input class="field" name="email" type="email" placeholder="E-mail" required autocomplete="username">
     <input class="field" name="pw" type="password" placeholder="Mot de passe" required autocomplete="current-password">
-    <button class="btn small">Se connecter</button><span class="sub" id="loginmsg"></span></form>`;
+    <button class="btn small">Se connecter</button><span class="sub" id="loginmsg"></span></form></div>`;
 }
 
 /* ============================================================ helpers */
@@ -145,34 +145,60 @@ const countries = jobs => [...new Set(jobs.map(j => j.country).filter(c => c && 
 const todayISO = () => new Date().toISOString().slice(0, 10);
 
 /* ============================================================ views */
+const fig = (k, n, l, go, cls = "") => `<div class="fig ${cls}" ${go ? `data-go="${go}"` : ""}><div class="k">${k}</div><div class="n">${n}</div><div class="l">${l}</div></div>`;
+
+function shortlistHTML() {  // firms the radar can't read, grouped by category, with "checked" memory
+  const checks = PREFS.checked || {};
+  const groups = {};
+  for (const s of DATA.shortlist || []) (groups[s.category || "Autres"] = groups[s.category || "Autres"] || []).push(s);
+  const cats = Object.keys(groups).sort((a, b) => groups[b].length - groups[a].length || a.localeCompare(b));
+  return `<div class="firms">${cats.map(c => `<div class="firmcat"><h3><span>${esc(c)}</span><span class="mono">${groups[c].length}</span></h3>
+    ${groups[c].sort((a, b) => a.name.localeCompare(b.name)).map(s => `<div class="firm-i">${logo(s.name)}
+      <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}<span>↗</span>${checks[s.name] ? `<div class="seen">vu ${ago(checks[s.name])}</div>` : ""}</a>
+      <button class="btn ghost small ${checks[s.name] && Date.now() - new Date(checks[s.name]) < 7 * 864e5 ? "done" : ""}" data-check="${esc(s.name)}">${checks[s.name] && Date.now() - new Date(checks[s.name]) < 7 * 864e5 ? "✓ Vu" : "Vérifié"}</button></div>`).join("")}
+  </div>`).join("")}</div>`;
+}
+
 function vHome() {
   const J = DATA.jobs.filter(open);
   const cib = J.filter(j => j.section === "cible");
   const day = J.filter(j => !j.seed && Date.now() - new Date(j.first_seen) < 864e5);
-  const springsOpen = (DATA.programmes || []).filter(p => p.status === "ouverte").length;
+  const P = DATA.programmes || [];
+  const springsOpen = P.filter(p => p.status === "ouverte");
   const due = CONTACTS.filter(c => c.next_followup && c.next_followup <= todayISO());
-  const latest = J.filter(j => j.section !== "autre").sort(sortNew).slice(0, 8);
+  const per = {}, latest = collapse(J.filter(j => j.section !== "autre").sort(sortNew)).filter(j => (per[j.company] = (per[j.company] || 0) + 1) <= 2).slice(0, 9);
+  const soon = J.filter(j => j.section !== "autre" && eligOf(j) !== "no" && j.deadline && daysFrom(j.deadline) >= 0 && daysFrom(j.deadline) <= 21)
+    .sort((a, b) => a.deadline.localeCompare(b.deadline)).slice(0, 5);
   const h = new Date().getHours();
   const hello = h < 6 ? "Bonne nuit" : h < 18 ? "Bonjour" : "Bonsoir";
   const excerpt = (NOTE || "").trim().split("\n").filter(Boolean).slice(0, 6);
+  const mini = (href, a, b, right) => `<li><a href="${esc(href)}" ${href.startsWith("http") ? 'target="_blank" rel="noopener"' : ""} style="flex:1;min-width:0">${a}<div class="sub">${b}</div></a>${right}</li>`;
   $("v-home").innerHTML = `
     <h1 class="display">${hello}, Adrien.</h1>
     <p class="lede">${new Date().toLocaleDateString("fr-FR", {weekday: "long", day: "numeric", month: "long"})} — ${day.length} nouvelle${day.length > 1 ? "s" : ""} offre${day.length > 1 ? "s" : ""} en 24 h, dont ${day.filter(j => j.section === "cible").length} dans tes cibles.</p>
     <div class="figures">
-      <div class="fig" data-go="cibles"><div class="n">${cib.filter(j => eligOf(j) === "eligible").length}</div><div class="l">offres éligibles dans tes cibles</div></div>
-      <div class="fig" data-go="petites"><div class="n">${J.filter(j => j.section === "petite" && eligOf(j) !== "no").length}</div><div class="l">offres pour t'entraîner</div></div>
-      <div class="fig" data-go="springs"><div class="n">${springsOpen}</div><div class="l">springs ouvertes</div></div>
-      <div class="fig" data-go="contacts"><div class="n">${due.length}</div><div class="l">relances à faire</div></div>
+      ${fig("Mes cibles", cib.filter(j => eligOf(j) === "eligible").length, `offres éligibles · ${cib.filter(j => eligOf(j) === "check").length} à vérifier`, "cibles", "accent")}
+      ${fig("Petites boîtes", J.filter(j => j.section === "petite" && eligOf(j) !== "no").length, "offres pour t'entraîner", "petites")}
+      ${fig("Springs", springsOpen.length, `ouvertes · ${P.filter(p => p.status === "à venir" && p.days <= 30).length} attendues sous 30 j`, "springs")}
+      ${fig("Contacts", due.length, `relance${due.length > 1 ? "s" : ""} à faire · ${CONTACTS.length} contact${CONTACTS.length > 1 ? "s" : ""}`, "contacts")}
     </div>
     <div class="cols">
       <div class="block"><div class="block-h"><h2>Dernières offres</h2><a data-go="cibles">Mes cibles →</a></div>${list("home", latest, {compact: true, meta: false})}</div>
       <div>
-        <div class="block"><div class="block-h"><h2>À relancer</h2><a data-go="contacts">Contacts →</a></div>
-          ${due.length ? `<ul class="list">${due.slice(0, 6).map(c => `<li><span class="mono sub">${fmt(c.next_followup)}</span><span>${esc(c.name)} <span class="sub">· ${esc(c.firm || "")}</span></span></li>`).join("")}</ul>`
-            : `<p class="sub">Personne à relancer aujourd'hui.</p>`}</div>
-        <div class="block"><div class="block-h"><h2>Mon suivi</h2><a data-go="suivi">Ouvrir →</a></div>
-          ${excerpt.length ? `<p style="font-family:var(--serif);font-size:17px;line-height:1.6;color:var(--ink-2);white-space:pre-line;margin:12px 0 0">${esc(excerpt.join("\n"))}</p>` : `<p class="sub">Ton carnet est vide.</p>`}</div>
+        <div class="block"><div class="block-h"><h2>Deadlines proches</h2><span class="sub">3 semaines</span></div>
+          ${soon.length ? `<ul class="list">${soon.map(j => mini(`offre.html?id=${encodeURIComponent(j.id)}`, esc(j.company), esc(j.title), `<span class="dl ${daysFrom(j.deadline) <= 3 ? "urgent" : ""}">J-${daysFrom(j.deadline)}</span>`)).join("")}</ul>`
+            : `<p class="sub">Aucune deadline connue dans les 3 prochaines semaines.</p>`}</div>
+        <div class="block"><div class="block-h"><h2>Springs ouvertes</h2><a data-go="springs">Toutes →</a></div>
+          ${springsOpen.length ? `<ul class="list">${springsOpen.slice(0, 5).map(p => mini(p.job_url || p.url || "#", esc(p.company), esc(p.program), p.closes ? `<span class="dl">ferme ${fmt(p.closes)}</span>` : `<span class="el eligible">Ouverte</span>`)).join("")}</ul>`
+            : `<p class="sub">Aucune spring ouverte pour l'instant.</p>`}</div>
       </div>
+    </div>
+    <div class="grid2">
+      <div class="block"><div class="block-h"><h2>À relancer</h2><a data-go="contacts">Contacts →</a></div>
+        ${due.length ? `<ul class="list">${due.slice(0, 6).map(c => `<li style="cursor:pointer" data-c="${esc(c.id)}"><span class="mono sub" style="color:var(--urgent)">${fmt(c.next_followup)}</span><span>${esc(c.name)} <span class="sub">· ${esc(c.firm || "")}</span></span></li>`).join("")}</ul>`
+          : `<p class="sub">Personne à relancer aujourd'hui.</p>`}</div>
+      <div class="block"><div class="block-h"><h2>Mon suivi</h2><a data-go="suivi">Ouvrir →</a></div>
+        ${excerpt.length ? `<p style="font-family:var(--serif);font-size:17px;line-height:1.6;color:var(--ink-2);white-space:pre-line;margin:12px 0 16px">${esc(excerpt.join("\n"))}</p>` : `<p class="sub">Ton carnet est vide.</p>`}</div>
     </div>`;
 }
 
@@ -180,37 +206,42 @@ function vCibles() {
   const f = F.cibles;
   const all = DATA.jobs.filter(j => open(j) && j.section === "cible");
   const doms = [["IB", "Investment Banking"], ["M&A", "M&A"], ["PE", "Private Equity"]];
-  const inDom = all.filter(j => j.domain === f.dom || (!j.domain && f.dom === "IB"));
+  const inD = k => all.filter(j => j.domain === k || (!j.domain && k === "IB"));
+  const inDom = inD(f.dom);
   const subs = f.dom === "IB" ? ["Coverage / IBD", "ECM / DCM", "LevFin", "Restructuring", "Private Debt"] : [];
   const jobs = inDom.filter(j => (!f.sub || j.sub === f.sub) && (!f.country || j.country === f.country) && matchQ(j, f.q)).sort(sortNew);
-  const checks = PREFS.checked || {};
   $("v-cibles").innerHTML = `
     <h1 class="title">Mes cibles</h1>
     <p class="lede">${DATA.cibles.length} grandes boîtes : bulge brackets, elite boutiques, M&A mid & large cap, top PE et dette privée.</p>
-    <div class="controls">
-      <div class="seg">${doms.map(([k, l]) => `<button data-dom="${k}" class="${f.dom === k ? "on" : ""}">${l}<sup>${all.filter(j => (j.domain === k || (!j.domain && k === "IB")) && eligOf(j) !== "no").length}</sup></button>`).join("")}</div>
-    </div>
-    <div class="controls" style="margin-top:0">
+    <div class="doms">${doms.map(([k, l]) => { const D = inD(k); return `<button class="dom ${f.dom === k ? "on" : ""}" data-dom="${k}">
+      <div class="name">${l}</div>
+      <div class="nums"><span><b>${D.filter(j => eligOf(j) === "eligible").length}</b>éligibles</span><span><b>${D.filter(j => eligOf(j) === "check").length}</b>à vérifier</span><span><b>${D.filter(isNew).length}</b>nouvelles</span></div></button>`; }).join("")}</div>
+    <div class="toolbar">
       ${subs.length ? `<div class="chips">${["", ...subs].map(s => `<button class="chip ${f.sub === s ? "on" : ""}" data-sub="${s}">${s || "Tout"}</button>`).join("")}</div>` : ""}
       <span class="spacer"></span>
       <select class="field" data-f="cibles.country"><option value="">Tous les pays</option>${countries(inDom).map(c => `<option ${c === f.country ? "selected" : ""}>${esc(c)}</option>`).join("")}</select>
       <input class="field search" type="search" placeholder="Rechercher" value="${esc(f.q)}" data-f="cibles.q">
     </div>
     ${eligSplit("cibles", jobs)}
-    <div class="block" style="margin-top:56px"><div class="block-h"><h2>À vérifier toi-même</h2><span class="sub">${DATA.shortlist.length} boîtes que le radar ne peut pas lire</span></div>
-      <ul class="list">${DATA.shortlist.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>
-        <span class="sub">${esc(s.category)}</span><span class="spacer"></span>
-        <span class="sub mono">${checks[s.name] ? "vu " + ago(checks[s.name]) : ""}</span><button class="btn ghost small" data-check="${esc(s.name)}">Vérifié</button></li>`).join("")}</ul></div>`;
+    <div class="section-h"><h2>À vérifier toi-même</h2><span class="sub">${DATA.shortlist.length} grandes boîtes que le radar ne peut pas lire</span></div>
+    ${shortlistHTML()}`;
 }
 
 function vPetites() {
   const f = F.petites;
   const all = DATA.jobs.filter(j => open(j) && j.section === "petite");
   const jobs = all.filter(j => (!f.dom || j.domain === f.dom) && matchQ(j, f.q)).sort(sortNew);
+  const ok = all.filter(j => eligOf(j) !== "no");
   $("v-petites").innerHTML = `
     <h1 class="title">Petites boîtes</h1>
     <p class="lede">Des offres en M&A, investment banking et private equity hors de tes cibles : idéal pour t'entraîner aux candidatures et aux entretiens.</p>
-    <div class="controls">
+    <div class="figures">
+      ${fig("Investment Banking", ok.filter(j => j.domain === "IB").length, "éligibles ou à vérifier")}
+      ${fig("M&A", ok.filter(j => j.domain === "M&A").length, "éligibles ou à vérifier")}
+      ${fig("Private Equity", ok.filter(j => j.domain === "PE").length, "éligibles ou à vérifier")}
+      ${fig("Boîtes", new Set(all.map(j => j.company)).size, `différentes · ${all.filter(isNew).length} offres nouvelles`)}
+    </div>
+    <div class="toolbar">
       <div class="chips">${[["", "Tout"], ["IB", "Investment Banking"], ["M&A", "M&A"], ["PE", "Private Equity"]].map(([k, l]) => `<button class="chip ${f.dom === k ? "on" : ""}" data-pdom="${k}">${l}</button>`).join("")}</div>
       <span class="spacer"></span><input class="field search" type="search" placeholder="Rechercher" value="${esc(f.q)}" data-f="petites.q">
     </div>
@@ -223,9 +254,16 @@ async function vToutes() {
   const autres = await loadAutres();
   if (VIEW !== "toutes") return;
   const byId = new Map([...DATA.jobs, ...autres].map(j => [j.id, j]));
-  const jobs = [...byId.values()].filter(j => open(j) && matchQ(j, f.q)).sort(sortNew);
-  $("v-toutes").innerHTML = `<h1 class="title">Toutes les offres</h1><p class="lede">${jobs.length} stages repérés, quelle que soit la boîte ou le métier.</p>
-    <div class="controls"><input class="field search" type="search" placeholder="Rechercher une boîte, un poste, une ville…" value="${esc(f.q)}" data-f="toutes.q"></div>
+  const allOpen = [...byId.values()].filter(open);
+  const jobs = allOpen.filter(j => matchQ(j, f.q)).sort(sortNew);
+  $("v-toutes").innerHTML = `<h1 class="title">Toutes les offres</h1><p class="lede">Tous les stages repérés, quelle que soit la boîte ou le métier.</p>
+    <div class="figures">
+      ${fig("Offres ouvertes", allOpen.length, "tous métiers confondus")}
+      ${fig("Nouvelles", allOpen.filter(isNew).length, "repérées ces dernières 24 h")}
+      ${fig("Éligibles", allOpen.filter(j => eligOf(j) === "eligible").length, `· ${allOpen.filter(j => eligOf(j) === "check").length} à vérifier`)}
+      ${fig("Boîtes", new Set(allOpen.map(j => j.company)).size, "différentes")}
+    </div>
+    <div class="toolbar"><input class="field search" type="search" placeholder="Rechercher une boîte, un poste, une ville…" value="${esc(f.q)}" data-f="toutes.q"></div>
     ${eligSplit("toutes", jobs)}`;
 }
 
@@ -235,37 +273,51 @@ function vSprings() {
   const st = {open: p => p.status === "ouverte", soon: p => p.status === "à venir", all: () => true};
   const rows = P.filter(st[f.st]).filter(p => !f.sector || (p.sectors || []).includes(f.sector))
     .sort((a, b) => f.st === "open" ? (b.opened || "").localeCompare(a.opened || "") : (a.expected_open || "").localeCompare(b.expected_open || ""));
-  const label = p => p.status === "ouverte" ? `<span class="el eligible">Ouverte</span>${p.closes ? `<span class="dl">ferme le ${fmt(p.closes)}</span>` : ""}`
-    : p.status === "à venir" ? `<span class="muted">${p.days === 0 ? "attendue aujourd'hui" : `dans ${p.days} j`}</span>`
-    : `<span class="muted">${p.status === "non surveillée" ? "à vérifier sur le site" : "pas encore repérée"}</span>`;
+  const label = p => p.status === "ouverte" ? `<span class="el eligible">Ouverte</span>${p.closes ? `<span class="dl" style="margin-top:4px">ferme le ${fmt(p.closes)}</span>` : ""}`
+    : p.status === "à venir" ? `<span class="el">${p.days === 0 ? "attendue aujourd'hui" : `dans ${p.days} j`}</span>`
+    : `<span class="muted sub">${p.status === "non surveillée" ? "à vérifier sur le site" : "pas encore repérée"}</span>`;
   $("v-springs").innerHTML = `
     <h1 class="title">Springs 2027</h1>
     <p class="lede">Tous les programmes de la frise TrackR, avec la date d'ouverture de l'an dernier. « Ouverte » est détecté par le radar ou par L3vlUp.</p>
-    <div class="controls">
+    <div class="figures">
+      ${fig("Ouvertes", P.filter(st.open).length, "candidatures possibles maintenant", "", "accent")}
+      ${fig("Sous 30 jours", P.filter(p => p.status === "à venir" && p.days <= 30).length, "ouvertures attendues")}
+      ${fig("Avec deadline", P.filter(p => p.status === "ouverte" && p.closes).length, "date de fermeture connue")}
+      ${fig("Programmes", P.length, "suivis au total")}
+    </div>
+    <div class="toolbar">
       <div class="seg">${[["open", "Ouvertes"], ["soon", "À venir"], ["all", "Toutes"]].map(([k, l]) => `<button data-sst="${k}" class="${f.st === k ? "on" : ""}">${l}<sup>${P.filter(st[k]).length}</sup></button>`).join("")}</div>
       <span class="spacer"></span>
       <select class="field" data-f="springs.sector"><option value="">Tous les secteurs</option>${[...new Set(P.flatMap(p => p.sectors || []))].sort().map(s => `<option ${s === f.sector ? "selected" : ""}>${esc(s)}</option>`).join("")}</select>
     </div>
-    <div class="tablewrap"><table><thead><tr><th>Boîte</th><th>Programme</th><th>Attendue</th><th>Statut</th></tr></thead>
+    <div class="tablewrap panel"><table><thead><tr><th></th><th>Boîte</th><th>Programme</th><th>Attendue</th><th>Statut</th></tr></thead>
     <tbody>${rows.map(p => `<tr class="click" data-href="${esc(p.job_url || p.url || "")}">
-      <td>${esc(p.company)}</td><td>${esc(p.program)}${(p.sectors || []).length ? `<div class="sub">${esc(p.sectors.join(" · "))}</div>` : ""}</td>
-      <td class="mono sub">${fmt(p.expected_open)}</td><td>${label(p)}</td></tr>`).join("") || `<tr><td colspan="4" class="empty">Rien ici.</td></tr>`}</tbody></table></div>`;
+      <td style="width:52px">${logo(p.company)}</td><td>${esc(p.company)}</td><td>${esc(p.program)}${(p.sectors || []).length ? `<div class="sub">${esc(p.sectors.join(" · "))}</div>` : ""}</td>
+      <td class="mono sub">${fmt(p.expected_open)}</td><td>${label(p)}</td></tr>`).join("") || `<tr><td colspan="5" class="empty">Rien ici.</td></tr>`}</tbody></table></div>`;
 }
 
 function vContacts() {
   const today = todayISO();
   const rows = [...CONTACTS].sort((a, b) => (a.next_followup || "9").localeCompare(b.next_followup || "9") || (a.name || "").localeCompare(b.name || ""));
+  const month = today.slice(0, 7);
   $("v-contacts").innerHTML = `
-    <h1 class="title">Contacts</h1>
-    <p class="lede">Les personnes que tu as contactées ou que tu veux contacter, et où tu en es avec chacune.</p>
+    <div class="head"><div><h1 class="title">Contacts</h1>
+    <p class="lede">Les personnes que tu as contactées ou que tu veux contacter, et où tu en es avec chacune.</p></div>
+    <button class="btn" data-newc>Ajouter un contact</button></div>
     ${loginBox()}
-    <div class="controls"><button class="btn" data-newc>Ajouter un contact</button></div>
-    <div class="tablewrap"><table><thead><tr><th>Nom</th><th>Boîte</th><th>Poste</th><th>Dernier échange</th><th>Relance</th></tr></thead>
+    <div class="figures">
+      ${fig("Contacts", CONTACTS.length, "dans ton réseau")}
+      ${fig("À relancer", CONTACTS.filter(c => c.next_followup && c.next_followup <= today).length, "aujourd'hui ou en retard")}
+      ${fig("Ce mois-ci", CONTACTS.filter(c => (c.last_exchange || "").startsWith(month)).length, "échanges")}
+      ${fig("Boîtes", new Set(CONTACTS.map(c => c.firm).filter(Boolean)).size, "différentes")}
+    </div>
+    <div class="tablewrap panel"><table><thead><tr><th></th><th>Nom</th><th>Boîte</th><th>Poste</th><th>Dernier échange</th><th>Relance</th></tr></thead>
     <tbody>${rows.map(c => { const late = c.next_followup && c.next_followup <= today; return `<tr class="click" data-c="${esc(c.id)}">
+      <td style="width:52px">${logo(c.name)}</td>
       <td>${esc(c.name)}<div class="sub">${esc(c.how_met || "")}</div></td><td>${esc(c.firm || "")}<div class="sub">${esc(c.team || "")}</div></td>
       <td>${esc(c.role || "")}</td><td class="mono sub">${c.last_exchange ? fmt(c.last_exchange, true) : "—"}</td>
       <td class="mono ${late ? "" : "sub"}" style="${late ? "color:var(--urgent)" : ""}">${c.next_followup ? fmt(c.next_followup) : "—"}</td></tr>`; }).join("")
-      || `<tr><td colspan="5" class="empty">Aucun contact pour l'instant.</td></tr>`}</tbody></table></div>`;
+      || `<tr><td colspan="6" class="empty">Aucun contact pour l'instant. Clique sur « Ajouter un contact ».</td></tr>`}</tbody></table></div>`;
 }
 function contactForm(c) {
   c = c || {notes: []};
@@ -290,28 +342,32 @@ function vSuivi() {
     <h1 class="title">Mon suivi</h1>
     <p class="lede">Ton carnet : où tu as postulé, où tu en es, ce qu'il te reste à faire. Écris comme tu veux, c'est enregistré automatiquement.</p>
     ${loginBox()}
-    <div style="display:flex;justify-content:flex-end"><span class="saved" id="saved"></span></div>
-    <textarea class="notebook" id="note" placeholder="Ex. 3 déc. — Lazard M&A Paris : candidature envoyée, test en ligne reçu…">${esc(NOTE)}</textarea>`;
+    <div class="paper"><div class="paper-h"><span class="eyebrow">Carnet de candidatures</span><span class="saved" id="saved">${USER ? "synchronisé" : "dans ce navigateur"}</span></div>
+    <textarea class="notebook" id="note" placeholder="Ex. 3 déc. — Lazard M&A Paris : candidature envoyée, test en ligne reçu…">${esc(NOTE)}</textarea></div>`;
 }
 
 function vStats() {
   const s = DATA.stats || {}, sd = s.same_day || [0, 0];
-  const n = (v, l) => `<div class="fig"><div class="n">${v}</div><div class="l">${l}</div></div>`;
+  const checks = PREFS.checked || {};
+  const seenWeek = (DATA.shortlist || []).filter(x => checks[x.name] && Date.now() - new Date(checks[x.name]) < 7 * 864e5).length;
   $("v-stats").innerHTML = `
     <h1 class="title">Stats</h1>
     <p class="lede">Le radar en un coup d'œil.</p>
     <div class="figures">
-      ${n(s.week_total ?? "—", `offres repérées cette semaine, dont ${s.week_cibles ?? 0} dans tes cibles`)}
-      ${n(sd[1] ? Math.round(100 * sd[0] / sd[1]) + " %" : "—", "repérées le jour de leur publication")}
-      ${n(s.firms_spotted ?? "—", "boîtes avec des offres repérées")}
-      ${n(s.firms_checked ?? "—", "boîtes vérifiées automatiquement")}
+      ${fig("Cette semaine", s.week_total ?? "—", `offres repérées, dont ${s.week_cibles ?? 0} dans tes cibles`, "", "accent")}
+      ${fig("Réactivité", sd[1] ? Math.round(100 * sd[0] / sd[1]) + " %" : "—", "repérées le jour de leur publication")}
+      ${fig("Boîtes repérées", s.firms_spotted ?? "—", "avec au moins une offre")}
+      ${fig("Boîtes vérifiées", s.firms_checked ?? "—", "automatiquement à chaque scan")}
     </div>
-    <ul class="list">
-      <li><span class="muted" style="min-width:220px">Dernier scan</span><span id="statscan" class="mono">—</span></li>
-      <li><span class="muted" style="min-width:220px">Sources qui répondent</span><span class="mono">${s.sources_ok ?? "—"} / ${s.sources_total ?? "—"}</span></li>
-      <li><span class="muted" style="min-width:220px">Sources en panne</span><span>${(s.down || []).length ? esc(s.down.join(", ")) : "aucune"}</span></li>
-      <li><span class="muted" style="min-width:220px">Boîtes à vérifier à la main</span><span class="mono">${DATA.shortlist.length}</span></li>
-    </ul>`;
+    <div class="block"><div class="block-h"><h2>Santé du radar</h2></div>
+      <ul class="list kv">
+        <li><span>Dernier scan</span><span id="statscan" class="mono">—</span></li>
+        <li><span>Sources qui répondent</span><span class="mono">${s.sources_ok ?? "—"} / ${s.sources_total ?? "—"}</span></li>
+        <li><span>Sources en panne</span><span>${(s.down || []).length ? esc(s.down.join(", ")) : "aucune"}</span></li>
+        <li><span>Boîtes à vérifier à la main</span><span class="mono">${(DATA.shortlist || []).length} · ${seenWeek} vues cette semaine</span></li>
+      </ul></div>
+    <div class="section-h"><h2>Boîtes à vérifier à la main</h2><span class="sub">Le radar ne peut pas lire leur site : ouvre-les de temps en temps, puis clique « Vérifié ».</span></div>
+    ${shortlistHTML()}`;
   lastScan().then(d => { if (d && $("statscan")) $("statscan").textContent = `${hhmm(d)} · ${ago(d)}`; });
 }
 
@@ -319,7 +375,7 @@ function vStats() {
 const VIEWS = {home: vHome, cibles: vCibles, petites: vPetites, toutes: vToutes, springs: vSprings, contacts: vContacts, suivi: vSuivi, stats: vStats};
 function render() {
   Object.keys(VIEWS).forEach(v => $("v-" + v).hidden = v !== VIEW);
-  document.querySelectorAll(".tab").forEach(t => t.classList.toggle("on", t.dataset.v === VIEW));
+  document.querySelectorAll(".tab").forEach(t => { t.classList.toggle("on", t.dataset.v === VIEW); if (t.dataset.v === VIEW) t.scrollIntoView({block: "nearest", inline: "center"}); });
   VIEWS[VIEW]();
   const J = DATA.jobs.filter(open);
   $("n-cibles").textContent = J.filter(j => j.section === "cible" && isNew(j)).length || "";
@@ -389,6 +445,7 @@ $("cdlg").addEventListener("close", async () => {
   await initStore();
   const h = location.hash.slice(1); if (VIEWS[h]) VIEW = h;
   render(); showLive();
+  if (document.fonts) document.fonts.ready.then(() => { const t = document.querySelector(".tab.on"); if (t) t.scrollIntoView({block: "nearest", inline: "center"}); });
   addEventListener("hashchange", () => { const v = location.hash.slice(1); if (VIEWS[v] && v !== VIEW) go(v); });
   setInterval(showLive, 60e3);
   const refresh = async () => { await loadData(); AUTRES = null; showLive(); if (VIEW !== "suivi" && !$("cdlg").open && document.activeElement.type !== "search") render(); };

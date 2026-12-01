@@ -35,7 +35,7 @@ NON_TARGET = re.compile(
     r"software|developer|d[ée]veloppeu|engineer|ing[ée]nieur|technolog|cyber|data scien|data engineer|devops|cloud"
     r"|human resources|\bhr\b|ressources humaines|recruit|talent acquisition|marketing|communication|graphic|design|legal"
     r"|juriste|juridique|compliance|conformit|internal audit|audit interne|operations|op[ée]rations|middle office"
-    r"|back office|accounting|comptab|\btax\b|fiscal|facilities|wealth|retail bank|branch|teller|client service"
+    r"|back office|accounting|comptab|\btax\b|fiscal|facilities|wealth|family office|patrimo|private bank|banque priv|retail bank|branch|teller|client service"
     r"|customer|call cent|payroll|procurement|achats|supply chain|administrative|assistant|architect|support|project manag"
     r"|projet|product|actuar|audit|risk|risque|contr[ôo]l|esg|fund admin|administration|client|intelligence artificielle"
     r"|\bai\b|data|analytics|quant|structured products|produits structur|sales|trading|research|recherche|repo\b"
