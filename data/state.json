@@ -4193,7 +4193,7 @@
 "key": "https://jobs.ca-cib.com/offre-de-emploi/emploi-12-month-internship-legal-operations_117631.aspx",
 "level": "B",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "Autre / NC",
 "seed": false,
@@ -13346,6 +13346,7 @@
 "2eedd1a569772b54": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:45:36+00:00",
 "company": "Jefferies",
 "cycle": "Summer",
 "details": {
@@ -13360,7 +13361,7 @@
 "key": "2056",
 "level": "A",
 "location": "",
-"missing": 2,
+"missing": 3,
 "posted": null,
 "region": "New York / US",
 "seed": false,
@@ -16176,6 +16177,7 @@
 "384e8036041ff7f4": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:45:36+00:00",
 "company": "Jefferies",
 "cycle": "Summer",
 "details": {
@@ -16195,7 +16197,7 @@
 "key": "2028",
 "level": "A",
 "location": "",
-"missing": 2,
+"missing": 3,
 "posted": null,
 "region": "New York / US",
 "seed": false,
@@ -16478,7 +16480,7 @@
 "key": "https://jobs.ca-cib.com/offre-de-emploi/emploi-12-month-internship-compliance-surveillance_117639.aspx",
 "level": "B",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "Autre / NC",
 "seed": false,
@@ -23166,6 +23168,7 @@
 "52281668e5db7152": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:45:36+00:00",
 "company": "Jefferies",
 "cycle": "Spring / Insight",
 "details": {
@@ -23188,7 +23191,7 @@
 "key": "1934",
 "level": "A",
 "location": "",
-"missing": 2,
+"missing": 3,
 "posted": null,
 "region": "London / UK",
 "seed": true,
@@ -28766,6 +28769,7 @@
 "66dc30a1fc40e404": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:45:36+00:00",
 "company": "Deutsche Bank",
 "cycle": "Stage",
 "first_seen": "2026-11-27T21:05:29+00:00",
@@ -28774,7 +28778,7 @@
 "key": "76888",
 "level": "B",
 "location": "Luxemburg",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-27",
 "region": "Autre / NC",
 "seed": true,
@@ -29618,6 +29622,7 @@
 "69537ff60dfcd9aa": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:45:36+00:00",
 "company": "Deutsche Bank",
 "cycle": "Stage",
 "details": {},
@@ -29628,7 +29633,7 @@
 "key": "76909",
 "level": "B",
 "location": "Pune",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-30",
 "region": "Autre / NC",
 "seed": true,
@@ -44708,6 +44713,7 @@
 "9bc74f4bf761248f": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:45:36+00:00",
 "company": "Morgan Stanley",
 "cycle": "Off-cycle",
 "details": {
@@ -44720,7 +44726,7 @@
 "key": "21829",
 "level": "A",
 "location": "",
-"missing": 2,
+"missing": 3,
 "posted": null,
 "region": "Europe (autre)",
 "seed": true,
@@ -46385,6 +46391,7 @@
 "a0b7475d99156a30": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:45:36+00:00",
 "company": "Goldman Sachs",
 "cycle": "Summer",
 "details": {},
@@ -46394,7 +46401,7 @@
 "key": "182635_GS_CAMPUS",
 "level": "B",
 "location": "Japan",
-"missing": 2,
+"missing": 3,
 "posted": null,
 "region": "Corée / Asie",
 "seed": true,
@@ -46459,6 +46466,7 @@
 "a11295d237c5e09c": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:45:36+00:00",
 "company": "Morgan Stanley",
 "cycle": "Off-cycle",
 "first_seen": "2026-11-02T20:14:15+00:00",
@@ -46467,7 +46475,7 @@
 "key": "21876",
 "level": "B",
 "location": "",
-"missing": 2,
+"missing": 3,
 "posted": null,
 "region": "Europe (autre)",
 "seed": false,
@@ -49498,6 +49506,7 @@
 "ac0b0c89c4b587af": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:45:36+00:00",
 "company": "Goldman Sachs",
 "cycle": "Off-cycle",
 "details": {},
@@ -49507,7 +49516,7 @@
 "key": "184906_GS_CAMPUS",
 "level": "A",
 "location": "Frankfurt",
-"missing": 2,
+"missing": 3,
 "posted": null,
 "region": "Europe (autre)",
 "seed": true,
@@ -52765,6 +52774,7 @@
 "b7f765cca92dadf6": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:45:36+00:00",
 "company": "Morgan Stanley",
 "cycle": "Off-cycle",
 "details": {
@@ -52779,7 +52789,7 @@
 "key": "22354",
 "level": "A",
 "location": "",
-"missing": 2,
+"missing": 3,
 "posted": null,
 "region": "London / UK",
 "seed": false,
@@ -56528,6 +56538,7 @@
 "c4f899c2daf9002b": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:45:36+00:00",
 "company": "Jefferies",
 "cycle": "Summer",
 "details": {
@@ -56550,7 +56561,7 @@
 "key": "2030",
 "level": "A",
 "location": "",
-"missing": 2,
+"missing": 3,
 "posted": null,
 "region": "New York / US",
 "seed": false,
@@ -56772,6 +56783,7 @@
 "c5b4f86960b8ff38": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:45:36+00:00",
 "company": "Goldman Sachs",
 "cycle": "Summer",
 "details": {},
@@ -56781,7 +56793,7 @@
 "key": "170821_GS_CAMPUS",
 "level": "B",
 "location": "Japan",
-"missing": 2,
+"missing": 3,
 "posted": null,
 "region": "Corée / Asie",
 "seed": true,
@@ -60400,6 +60412,7 @@
 "d1f4ae72800ef1e3": {
 "category": "Boutique M&A",
 "close_checked": true,
+"closed": "2026-12-01T12:45:36+00:00",
 "company": "Rothschild & Co",
 "cycle": "Off-cycle",
 "deadline": "2026-11-30",
@@ -60414,7 +60427,7 @@
 "key": "959",
 "level": "A",
 "location": "",
-"missing": 2,
+"missing": 3,
 "posted": null,
 "region": "Autre / NC",
 "seed": true,
@@ -69582,6 +69595,7 @@
 "eed1e3d5b5eb9677": {
 "category": "Banque BB",
 "close_checked": true,
+"closed": "2026-12-01T12:45:36+00:00",
 "company": "Jefferies",
 "cycle": "Summer",
 "first_seen": "2026-11-01T02:20:06+00:00",
@@ -69590,7 +69604,7 @@
 "key": "2038",
 "level": "B",
 "location": "",
-"missing": 2,
+"missing": 3,
 "posted": null,
 "region": "New York / US",
 "seed": false,
@@ -72275,6 +72289,7 @@
 "f99bdeff32d3a855": {
 "category": "Private Equity",
 "close_checked": true,
+"closed": "2026-12-01T12:45:36+00:00",
 "company": "KKR",
 "cycle": "Off-cycle",
 "details": {
@@ -72291,7 +72306,7 @@
 "key": "staged-6213029004",
 "level": "A",
 "location": "London, England, United Kingdom",
-"missing": 2,
+"missing": 3,
 "posted": "2026-10-07",
 "region": "London / UK",
 "seed": true,
@@ -75998,7 +76013,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-30T12:46:00+00:00"
@@ -76007,7 +76022,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 53,
 "raw": 49
 },
@@ -76039,7 +76054,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -76048,7 +76063,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -76057,7 +76072,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 64,
 "raw": 51
 },
@@ -76065,7 +76080,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 75,
 "raw": 60
 },
@@ -76073,7 +76088,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 251,
 "raw": 223
 },
@@ -76097,7 +76112,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 36,
 "raw": 34
 },
@@ -76105,7 +76120,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 125,
 "raw": 34
 },
@@ -76115,7 +76130,8 @@
 "fails": 0,
 "last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 2088,
-"raw": 2044
+"raw": 2044,
+"suspect": 1
 },
 "Barclays#workday#barclays.wd3/External_Career_Site_Barclays": {
 "error": null,
@@ -76123,7 +76139,8 @@
 "fails": 0,
 "last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 784,
-"raw": 551
+"raw": 551,
+"suspect": 1
 },
 "Barings#workday#barings.wd1/Early_Talent|Barings": {
 "error": null,
@@ -76153,7 +76170,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 203,
 "raw": 154
 },
@@ -76161,7 +76178,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 55,
 "raw": 53
 },
@@ -76169,7 +76186,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 146,
 "raw": 129
 },
@@ -76193,7 +76210,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 55,
 "raw": 31
 },
@@ -76225,7 +76242,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 77,
 "raw": 59
 },
@@ -76234,7 +76251,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T20:14:44+00:00"
@@ -76251,7 +76268,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -76261,7 +76278,8 @@
 "fails": 0,
 "last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 2000,
-"raw": 1998
+"raw": 1998,
+"suspect": 1
 },
 "Clipperton#workable#clipperton": {
 "error": null,
@@ -76283,7 +76301,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -76323,7 +76341,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 572,
 "raw": 551
 },
@@ -76333,7 +76351,8 @@
 "fails": 0,
 "last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 1201,
-"raw": 1151
+"raw": 1151,
+"suspect": 1
 },
 "Ducera Partners#greenhouse#ducerapartners|ducerapartnerscampus": {
 "error": null,
@@ -76347,7 +76366,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 17,
 "raw": 13
 },
@@ -76371,7 +76390,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -76387,7 +76406,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 126,
 "raw": 53
 },
@@ -76395,7 +76414,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 9,
 "raw": 1
 },
@@ -76435,7 +76454,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 14,
 "raw": 11
 },
@@ -76443,7 +76462,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 232,
 "raw": 176
 },
@@ -76483,7 +76502,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -76492,7 +76511,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 6,
 "raw": 0,
 "zero_since": "2026-11-10T10:52:10+00:00"
@@ -76525,7 +76544,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 86,
 "raw": 71
 },
@@ -76533,7 +76552,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 22,
 "raw": 19
 },
@@ -76559,13 +76578,14 @@
 "fails": 0,
 "last_ok": "2026-12-01T12:41:12+00:00",
 "max_raw": 5000,
-"raw": 4999
+"raw": 4999,
+"suspect": 1
 },
 "Jefferies#oleeo#jefferies": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 84,
 "raw": 55
 },
@@ -76573,7 +76593,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 19,
 "raw": 9
 },
@@ -76661,7 +76681,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 54,
 "raw": 39
 },
@@ -76669,7 +76689,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 85,
 "raw": 49
 },
@@ -76677,7 +76697,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 137,
 "raw": 88
 },
@@ -76685,7 +76705,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 137,
 "raw": 88
 },
@@ -76693,7 +76713,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 43,
 "raw": 43
 },
@@ -76773,7 +76793,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 37,
 "raw": 3
 },
@@ -76781,7 +76801,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 38,
 "raw": 27
 },
@@ -76789,7 +76809,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 138,
 "raw": 56
 },
@@ -76845,7 +76865,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 61,
 "raw": 53
 },
@@ -76853,7 +76873,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -76877,7 +76897,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 10,
 "raw": 6
 },
@@ -76894,7 +76914,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 56,
 "raw": 43
 },
@@ -76910,7 +76930,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -76926,7 +76946,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 15,
 "raw": 4
 },
@@ -76934,7 +76954,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 8,
 "raw": 3
 },
@@ -76942,7 +76962,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -77030,7 +77050,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 33,
 "raw": 16
 },
@@ -77038,7 +77058,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 122,
 "raw": 109
 },
@@ -77078,7 +77098,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 19,
 "raw": 19
 },
@@ -77142,7 +77162,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 21,
 "raw": 11
 },
@@ -77214,7 +77234,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T12:41:12+00:00",
+"last_ok": "2026-12-01T12:45:36+00:00",
 "max_raw": 5,
 "raw": 5
 },
