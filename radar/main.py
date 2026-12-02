@@ -34,6 +34,7 @@ OFFERS_DIR = os.path.join(ROOT, "docs", "offers")
 MISSING_BEFORE_CLOSED = 3     # scans in a row without the posting before we call it closed
 KEEP_CLOSED_DAYS = 30
 SCHEMA = 1                    # bump when sources change a lot, to re-seed silently once
+SITE_V = 2                    # bump when the site data format changes, to rewrite docs/*.json once
 DETAILS_V = 4                # bump when details.analyze() improves, to re-read saved descriptions once
 
 
@@ -273,6 +274,8 @@ def scan(force=None):
         remote.favourite_alerts(state, synced, cfg, local_now(cfg).date())
         health_alerts(cfg, state, companies)
 
+    if state.get("site_v") != SITE_V:
+        state["site_v"] = SITE_V
     if fingerprint(state) != before or not os.path.exists(DASH_PATH):
         save(state, companies, cfg)
         print(f"État mis à jour ({len(new)} nouvelles offres) en {time.time() - t0:.0f} s.")
@@ -463,7 +466,7 @@ def morning_digest(cfg, state, cibles, force=False):
         state["last_digest"] = today
     prof, base = cfg.get("profile", {}), cfg.get("dashboard_url", "")
     since = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat()
-    fresh, soon = [], []
+    fresh, soon, eligible = [], [], []
     for j in state["jobs"].values():
         if j.get("closed"):
             continue
@@ -472,19 +475,26 @@ def morning_digest(cfg, state, cibles, force=False):
             continue
         ev = evaluate(jj, prof)
         dl = j.get("deadline") or (j.get("details") or {}).get("deadline")
-        if ev["status"] == "eligible" and not j.get("seed") and j.get("first_seen", "") >= since:
-            fresh.append(j)
-        if dl and ev["status"] != "no" and 0 <= (date.fromisoformat(dl) - now.date()).days <= 7:
+        if ev["status"] == "eligible":
+            eligible.append(j)
+            if not j.get("seed") and j.get("first_seen", "") >= since:
+                fresh.append(j)
+        if dl and ev["status"] != "no" and 0 <= (date.fromisoformat(dl[:10]) - now.date()).days <= 7:
             soon.append((dl, j))
-    if not fresh and not soon:
-        if force:
-            notify.send("☀️ Rien de neuf : aucune nouvelle offre éligible en 24 h et aucune deadline dans les 7 jours." + dash_link(cfg))
-        return
     link = lambda j: f"{base}offre.html?id={j['id']}" if base else j["url"]
-    msg = f"☀️ <b>Ton résumé du {now.day} {['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'][now.month - 1]}</b>"
+    line = lambda j: f'• <b>{notify.esc(j["company"])}</b> — <a href="{notify.esc(link(j))}">{notify.esc(j["title"])}</a>'
+    mois = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'][now.month - 1]
+    in_fr = [j for j in eligible if j.get("region") == "Paris / France"]
+    msg = (f"☀️ <b>Ton résumé du {now.day} {mois}</b>\n"
+           f"{len(eligible)} stages business où tu es éligible en ce moment, dont {len(in_fr)} en France.")
     if fresh:
         msg += f"\n\n<b>✓ {len(fresh)} nouvelle{'s' if len(fresh) > 1 else ''} offre{'s' if len(fresh) > 1 else ''} éligible{'s' if len(fresh) > 1 else ''} (24 h)</b>\n" + "\n".join(
-            f'• <b>{notify.esc(j["company"])}</b> — <a href="{notify.esc(link(j))}">{notify.esc(j["title"])}</a>' for j in sorted(fresh, key=sort_key)[:25])
+            line(j) for j in sorted(fresh, key=sort_key)[:25])
+    else:
+        msg += "\n\nRien de nouveau d'éligible ces dernières 24 h."
+        best = sorted(in_fr or eligible, key=lambda j: (-relevance(j), j.get("first_seen", "")))[:5]
+        if best:  # keep the message useful: a few good ones still open
+            msg += "\n\n<b>🎯 Toujours ouvertes, à ne pas rater</b>\n" + "\n".join(line(j) for j in best)
     if soon:
         msg += "\n\n<b>⏰ Deadlines dans les 7 jours</b>\n" + "\n".join(
             f'• {dl[8:10]}/{dl[5:7]} — <b>{notify.esc(j["company"])}</b> — <a href="{notify.esc(link(j))}">{notify.esc(j["title"])}</a>'

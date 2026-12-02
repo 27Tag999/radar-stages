@@ -40,6 +40,10 @@ jobs:
             echo "Rien à sauvegarder."
           else
             git commit -m "radar: mise à jour des offres" -q
-            git pull --rebase -q || true
-            git push -q
+            for i in 1 2 3 4; do  # another push may land in between: rebase (our new data wins) and retry
+              git pull --rebase -X theirs -q origin main && git push -q origin HEAD:main && exit 0
+              git rebase --abort 2>/dev/null || true
+              sleep $((i * 5))
+            done
+            exit 1
           fi
