@@ -2226,6 +2226,32 @@
 "title": "DEU Program Manager Intern 6 Months - 2027 ",
 "url": "https://www.amazon.jobs/en/jobs/10570135/deu-program-manager-intern-6-months-2027"
 },
+"157c9b9b92dc24bb": {
+"category": "Deeptech & Hardware",
+"company": "Loft Orbital",
+"cycle": "Stage",
+"details": {
+"country": "France",
+"duration": "6 mois",
+"pay": "€1,300 gross/month",
+"team": "Strategy & BizOps"
+},
+"first_seen": "2026-12-02T09:31:00+00:00",
+"hq": "Toulouse",
+"id": "157c9b9b92dc24bb",
+"key": "fc7d15c8-5055-48d7-8569-fd7668ed8ee2",
+"level": "B",
+"location": "Toulouse, Occitanie",
+"missing": 0,
+"posted": "2026-11-10",
+"region": "Paris / France",
+"seed": true,
+"skey": "Loft Orbital#lever#loftorbital",
+"source": "lever",
+"tier": "2",
+"title": "Image Processing Intern: AI-Assisted Tools for CalVal",
+"url": "https://jobs.lever.co/loftorbital/fc7d15c8-5055-48d7-8569-fd7668ed8ee2"
+},
 "15b41e3f5eef314a": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -3791,6 +3817,31 @@
 "title": "Program Manager Intern 6M- 2027",
 "url": "https://www.amazon.jobs/en/jobs/10562002/program-manager-intern-6m-2027"
 },
+"29169fa4a3ee2e15": {
+"category": "Marketplace & E-commerce",
+"company": "Gojob",
+"cycle": "Stage",
+"details": {
+"convention": true,
+"duration": "6 mois",
+"team": "People & RH"
+},
+"first_seen": "2026-12-02T09:31:00+00:00",
+"hq": "Aix-en-Provence",
+"id": "29169fa4a3ee2e15",
+"key": "6e2801c7-e1dd-430c-8fac-6381caf7caa8",
+"level": "B",
+"location": "Aix-en-Provence",
+"missing": 0,
+"posted": "2026-10-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "Gojob#lever#gojob",
+"source": "lever",
+"tier": "2",
+"title": "Stage - Software Engineer (basé à Aix-en-Provence) (H/F)",
+"url": "https://jobs.lever.co/gojob/6e2801c7-e1dd-430c-8fac-6381caf7caa8"
+},
 "296d94b8bc4ec693": {
 "category": "SaaS B2B",
 "company": "Figma",
@@ -4527,6 +4578,35 @@
 "title": "Operations Engineer- V.I.E- New York- Blitz",
 "url": "https://jobs.ashbyhq.com/voodoo/cdbc5d64-684b-469b-afc2-8a8c5a29f759"
 },
+"3219abd59d998178": {
+"category": "SaaS B2B",
+"company": "Scaleway",
+"cycle": "Stage",
+"details": {
+"country": "France",
+"start": "2027-01",
+"team": "Product & Projet",
+"tests": [
+"Case study"
+]
+},
+"first_seen": "2026-12-02T09:31:00+00:00",
+"hq": "Paris",
+"id": "3219abd59d998178",
+"key": "112d06fe-2f0a-4b8c-972d-c7414a0a6344",
+"level": "A",
+"location": "Paris",
+"missing": 0,
+"posted": "2026-11-26",
+"region": "Paris / France",
+"seed": true,
+"skey": "Scaleway#lever#scaleway",
+"source": "lever",
+"text_saved": true,
+"tier": "2",
+"title": "PMO - Internship",
+"url": "https://jobs.lever.co/scaleway/112d06fe-2f0a-4b8c-972d-c7414a0a6344"
+},
 "324048e46e8dcffa": {
 "category": "SaaS B2B",
 "company": "Adobe",
@@ -5123,6 +5203,31 @@
 "tier": "2",
 "title": "Analytics & Process Engineer - Intern",
 "url": "https://careers.descartesunderwriting.com/jobs/8614565-analytics-process-engineer-intern"
+},
+"3a325fa6cfee67d0": {
+"category": "Marketplace & E-commerce",
+"company": "Gojob",
+"cycle": "Stage",
+"details": {
+"convention": true,
+"duration": "6 mois",
+"team": "People & RH"
+},
+"first_seen": "2026-12-02T09:31:00+00:00",
+"hq": "Aix-en-Provence",
+"id": "3a325fa6cfee67d0",
+"key": "103076b3-3c50-4e92-a5ef-3e70a8d85bbc",
+"level": "B",
+"location": "Aix-en-Provence",
+"missing": 0,
+"posted": "2026-10-14",
+"region": "Autre / NC",
+"seed": true,
+"skey": "Gojob#lever#gojob",
+"source": "lever",
+"tier": "2",
+"title": "Stage - Platform Engineer (basé à Aix-en-Provence) (H/F)",
+"url": "https://jobs.lever.co/gojob/103076b3-3c50-4e92-a5ef-3e70a8d85bbc"
 },
 "3a34d61ce4b431a1": {
 "category": "IA & Data",
@@ -8372,6 +8477,31 @@
 "title": "Intern, Talent Acquisition",
 "url": "https://jobs.smartrecruiters.com/deliveryhero/744000139910349"
 },
+"5ebcfa4bcace4601": {
+"category": "Deeptech & Hardware",
+"company": "Loft Orbital",
+"cycle": "Stage",
+"details": {
+"duration": "6 mois",
+"pay": "€1,300 gross/month",
+"team": "Sales & BizDev"
+},
+"first_seen": "2026-12-02T09:31:00+00:00",
+"hq": "Toulouse",
+"id": "5ebcfa4bcace4601",
+"key": "1c4e1078-48ef-4942-a9c6-acf242fed4cb",
+"level": "B",
+"location": "Toulouse, Occitanie",
+"missing": 0,
+"posted": "2026-11-10",
+"region": "Paris / France",
+"seed": true,
+"skey": "Loft Orbital#lever#loftorbital",
+"source": "lever",
+"tier": "2",
+"title": "Antenna Design Intern: X-band Antenna Array Design for DOA applications",
+"url": "https://jobs.lever.co/loftorbital/1c4e1078-48ef-4942-a9c6-acf242fed4cb"
+},
 "5eed8b07c5f47fad": {
 "category": "Gaming, Média & Conso",
 "company": "Ubisoft",
@@ -8936,6 +9066,36 @@
 "title": "Retail Vendor Manager Intern ITA",
 "url": "https://www.amazon.jobs/en/jobs/10570158/retail-vendor-manager-intern-ita"
 },
+"64e0aa4e0faf1248": {
+"category": "Marketplace & E-commerce",
+"company": "Too Good To Go",
+"cycle": "Stage",
+"details": {
+"languages": [
+"néerlandais"
+],
+"remote": "Hybride (rythme non précisé)",
+"start": "2027-03",
+"start_asap": true,
+"team": "Sales & BizDev"
+},
+"first_seen": "2026-12-02T09:31:00+00:00",
+"hq": "Copenhague",
+"id": "64e0aa4e0faf1248",
+"key": "707539dd-9cff-4e3e-8800-94e1ec0fbb5e",
+"level": "A",
+"location": "Amsterdam, Netherlands",
+"missing": 0,
+"posted": "2026-11-12",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Too Good To Go#ashby#toogoodtogo",
+"source": "ashby",
+"text_saved": true,
+"tier": "2",
+"title": "Key Account OOH - Sales Intern",
+"url": "https://jobs.ashbyhq.com/toogoodtogo/707539dd-9cff-4e3e-8800-94e1ec0fbb5e"
+},
 "653431139136542b": {
 "category": "Mobilité, Énergie & Climat",
 "company": "Hiflow",
@@ -9039,6 +9199,30 @@
 "tier": "2",
 "title": "AI Researcher II (Intern) - United States",
 "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Francisco-California-US/AI-Researcher-II--Intern----United-States_2032589"
+},
+"65f61e3525af186f": {
+"category": "Marketplace & E-commerce",
+"company": "Too Good To Go",
+"cycle": "Stage",
+"details": {
+"team": "Sales & BizDev"
+},
+"first_seen": "2026-12-02T09:31:00+00:00",
+"hq": "Copenhague",
+"id": "65f61e3525af186f",
+"key": "dbf424be-4310-4972-8272-6c9c5428cd57",
+"level": "A",
+"location": "Amsterdam, Netherlands",
+"missing": 0,
+"posted": "2026-11-12",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Too Good To Go#ashby#toogoodtogo",
+"source": "ashby",
+"text_saved": true,
+"tier": "2",
+"title": "Key Account OOH - Sales Intern",
+"url": "https://jobs.ashbyhq.com/toogoodtogo/dbf424be-4310-4972-8272-6c9c5428cd57"
 },
 "662be3491c1190af": {
 "category": "Mobilité, Énergie & Climat",
@@ -11778,6 +11962,35 @@
 "title": "Stage - Bras droit CEO / Chief of Staff  (Paris)",
 "url": "https://matera.recruitee.com/o/stage-bras-droit-ceo-chief-of-staff-paris"
 },
+"88f5bb5ebbabbb81": {
+"category": "Marketplace & E-commerce",
+"company": "Malt",
+"cycle": "Stage",
+"details": {
+"remote": "Hybride (rythme non précisé)",
+"start": "2027-01",
+"study": [
+"dernière année"
+],
+"team": "Strategy & BizOps"
+},
+"first_seen": "2026-12-02T09:31:00+00:00",
+"hq": "Paris",
+"id": "88f5bb5ebbabbb81",
+"key": "a59030a3-22de-483e-814a-084bdb1e8496",
+"level": "A",
+"location": "Paris",
+"missing": 0,
+"posted": "2026-12-02",
+"region": "Paris / France",
+"seed": false,
+"skey": "Malt#lever#malt",
+"source": "lever",
+"text_saved": true,
+"tier": "1",
+"title": "Revenue Operations - Intern (January 2027)",
+"url": "https://jobs.lever.co/malt/a59030a3-22de-483e-814a-084bdb1e8496"
+},
 "8914c3ea20fc855d": {
 "category": "SaaS B2B",
 "company": "Adobe",
@@ -11823,6 +12036,30 @@
 "tier": "2",
 "title": "Strategy & Corporate Development Internship",
 "url": "https://careers.pasqal.com/jobs/7052865-strategy-corporate-development-internship"
+},
+"897b2e7a36581dca": {
+"category": "SaaS B2B",
+"company": "Scaleway",
+"cycle": "Stage",
+"details": {
+"team": "Marketing & Growth"
+},
+"first_seen": "2026-12-02T09:31:00+00:00",
+"hq": "Paris",
+"id": "897b2e7a36581dca",
+"key": "de5e8b4c-0d13-4bea-8d51-2d3636d67ad8",
+"level": "A",
+"location": "Paris",
+"missing": 0,
+"posted": "2026-11-23",
+"region": "Paris / France",
+"seed": true,
+"skey": "Scaleway#lever#scaleway",
+"source": "lever",
+"text_saved": true,
+"tier": "2",
+"title": "Partner Marketing - Intern",
+"url": "https://jobs.lever.co/scaleway/de5e8b4c-0d13-4bea-8d51-2d3636d67ad8"
 },
 "89b27b31996e189f": {
 "category": "IA & Data",
@@ -11940,6 +12177,36 @@
 "tier": "1",
 "title": "Brand Content Sales Assistant Intern - French-speaking mandatory (m/f/d)",
 "url": "https://deezer.teamtailor.com/jobs/7632045-brand-content-sales-assistant-intern-french-speaking-mandatory-m-f-d"
+},
+"8c1d04db8583dced": {
+"category": "Deeptech & Hardware",
+"company": "Loft Orbital",
+"cycle": "Stage",
+"details": {
+"country": "France",
+"duration": "6 mois",
+"pay": "€1,300 gross/month",
+"remote": "Hybride (rythme non précisé)",
+"study": [
+"dernière année"
+],
+"team": "Customer & Ops"
+},
+"first_seen": "2026-12-02T09:31:00+00:00",
+"hq": "Toulouse",
+"id": "8c1d04db8583dced",
+"key": "7e9d723a-6afa-495c-a3ac-4f89ef5400b5",
+"level": "B",
+"location": "Toulouse, Occitanie",
+"missing": 0,
+"posted": "2026-11-10",
+"region": "Paris / France",
+"seed": true,
+"skey": "Loft Orbital#lever#loftorbital",
+"source": "lever",
+"tier": "2",
+"title": "AI/ML Engineering Intern: System 1 Models for Reactive Space Operations",
+"url": "https://jobs.lever.co/loftorbital/7e9d723a-6afa-495c-a3ac-4f89ef5400b5"
 },
 "8c3969aa24af091b": {
 "category": "SaaS B2B",
@@ -12687,6 +12954,34 @@
 "tier": "1",
 "title": "LATAM Internship Program | Scale Program LATAM Intern [Colombia]",
 "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Colombia---Bogota/LATAM-Internship-Program---Scale-Program-LATAM-Intern--Colombia-_JR361231-1"
+},
+"97c1ef0069292f91": {
+"category": "IA & Data",
+"company": "Vizzia",
+"cycle": "Stage",
+"details": {
+"convention": true,
+"duration": "6 mois",
+"remote": "1 jour de télétravail / semaine",
+"start": "2027-01",
+"team": "Sales & BizDev"
+},
+"first_seen": "2026-12-02T09:31:00+00:00",
+"hq": "Paris",
+"id": "97c1ef0069292f91",
+"key": "145a3f4c-3569-411c-bf6a-5bd4c6a5127e",
+"level": "A",
+"location": "Paris",
+"missing": 0,
+"posted": "2026-11-20",
+"region": "Paris / France",
+"seed": true,
+"skey": "Vizzia#ashby#vizzia",
+"source": "ashby",
+"text_saved": true,
+"tier": "2",
+"title": "Business Development Representative (BDR) Intern (Jan-Jun 2027)",
+"url": "https://jobs.ashbyhq.com/vizzia/145a3f4c-3569-411c-bf6a-5bd4c6a5127e"
 },
 "98bae94dfc2fd0c1": {
 "category": "Marketplace & E-commerce",
@@ -14003,6 +14298,31 @@
 "tier": "1",
 "title": "Software Engineering Intern (2027)",
 "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002"
+},
+"aa5cf0d7e4bfed47": {
+"category": "SaaS B2B",
+"company": "Ringover",
+"cycle": "Stage",
+"details": {
+"duration": "6 mois",
+"team": "Finance"
+},
+"first_seen": "2026-12-02T09:31:00+00:00",
+"hq": "Montrouge",
+"id": "aa5cf0d7e4bfed47",
+"key": "a959ce1c-45ff-427c-b216-113430a19449",
+"level": "A",
+"location": "Montrouge, France",
+"missing": 0,
+"posted": "2026-11-30",
+"region": "Paris / France",
+"seed": true,
+"skey": "Ringover#teamtailor#ringover",
+"source": "teamtailor",
+"text_saved": true,
+"tier": "2",
+"title": "Stagiaire comptable H/F",
+"url": "https://careers.ringover.com/jobs/8813994-stagiaire-comptable-h-f"
 },
 "aa5d4ba8a546bc45": {
 "category": "HealthTech",
@@ -16738,6 +17058,29 @@
 "tier": "1",
 "title": "2027 Intern - Marketing Operations",
 "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/London/XMLNAME-2027-Intern---Marketing-Operations_R173217"
+},
+"cbb9db9ba547e484": {
+"category": "IA & Data",
+"company": "Linkup",
+"cycle": "Stage",
+"details": {
+"team": "Sales & BizDev"
+},
+"first_seen": "2026-12-02T09:31:00+00:00",
+"hq": "Paris",
+"id": "cbb9db9ba547e484",
+"key": "d6bc7da0-9b4e-47d1-bd2c-de6ef71e8bff",
+"level": "B",
+"location": "New York",
+"missing": 0,
+"posted": "2026-10-23",
+"region": "New York / US",
+"seed": true,
+"skey": "Linkup#ashby#linkup",
+"source": "ashby",
+"tier": "2",
+"title": "MTS Intern",
+"url": "https://jobs.ashbyhq.com/Linkup/d6bc7da0-9b4e-47d1-bd2c-de6ef71e8bff"
 },
 "cc1e9dbc02fefd98": {
 "category": "IA & Data",
@@ -19733,6 +20076,30 @@
 "title": "Software Engineer Intern (2027) - London, UK",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211"
 },
+"f155559625303c9e": {
+"category": "SaaS B2B",
+"company": "Scaleway",
+"cycle": "Stage",
+"details": {
+"team": "Customer & Ops"
+},
+"first_seen": "2026-12-02T09:31:00+00:00",
+"hq": "Paris",
+"id": "f155559625303c9e",
+"key": "c35a0a61-e30d-406f-955d-3455eb203a24",
+"level": "A",
+"location": "Paris",
+"missing": 0,
+"posted": "2026-11-18",
+"region": "Paris / France",
+"seed": true,
+"skey": "Scaleway#lever#scaleway",
+"source": "lever",
+"text_saved": true,
+"tier": "2",
+"title": "Administrative Customer Care Officer - Internship",
+"url": "https://jobs.lever.co/scaleway/c35a0a61-e30d-406f-955d-3455eb203a24"
+},
 "f167d8474fdb453a": {
 "category": "Paiement",
 "company": "PayPal",
@@ -20041,6 +20408,36 @@
 "tier": "2",
 "title": "Stage - Brand Marketing & Communications (H/F)",
 "url": "https://apply.workable.com/withings/j/CD9C1E1B0B/"
+},
+"f482b51ca379d46c": {
+"category": "Deeptech & Hardware",
+"company": "Loft Orbital",
+"cycle": "Stage",
+"details": {
+"country": "France",
+"duration": "6 mois",
+"pay": "€1,300 gross/month",
+"study": [
+"dernière année"
+],
+"team": "Product & Projet"
+},
+"first_seen": "2026-12-02T09:31:00+00:00",
+"hq": "Toulouse",
+"id": "f482b51ca379d46c",
+"key": "db34d1e1-bcdd-4f4e-8126-33b4869f01c7",
+"level": "A",
+"location": "Toulouse, Occitanie",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Paris / France",
+"seed": true,
+"skey": "Loft Orbital#lever#loftorbital",
+"source": "lever",
+"text_saved": true,
+"tier": "2",
+"title": "Satellite Program Management Intern: Ways of Working & Program Execution",
+"url": "https://jobs.lever.co/loftorbital/db34d1e1-bcdd-4f4e-8126-33b4869f01c7"
 },
 "f4bb622857f8bec4": {
 "category": "Marketplace & E-commerce",
@@ -21155,9 +21552,9 @@
 "url": "https://www.amazon.jobs/en/jobs/10575484/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
 }
 },
-"last_deep": "2026-12-02T08:31:02+00:00",
+"last_deep": "2026-12-02T09:31:00+00:00",
 "last_digest": "2026-12-02",
-"last_full": "2026-12-02T09:15:48+00:00",
+"last_full": "2026-12-02T09:31:00+00:00",
 "schema": 1,
 "site_v": 2,
 "sources": {
@@ -21165,7 +21562,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 43,
 "raw": 43
 },
@@ -21173,7 +21570,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 7,
 "raw": 7
 },
@@ -21181,16 +21578,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 14,
 "raw": 14
 },
 "Adobe#workday#adobe.wd5/external_experienced": {
-"cooldown_until": "2026-12-02T09:27:02+00:00",
+"cooldown_until": "2026-12-02T09:41:34+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-01T23:15:39+00:00",
-"fails": 40,
+"fails": 41,
 "last_ok": "2026-12-01T23:01:09+00:00",
 "max_raw": 269,
 "raw": 268
@@ -21199,7 +21596,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 242,
 "raw": 242
 },
@@ -21207,7 +21604,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -21215,7 +21612,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 191,
 "raw": 188
 },
@@ -21223,7 +21620,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 92,
 "raw": 91
 },
@@ -21231,7 +21628,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 513,
 "raw": 509
 },
@@ -21239,7 +21636,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 7,
 "raw": 7
 },
@@ -21247,7 +21644,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 12,
 "raw": 12
 },
@@ -21255,7 +21652,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 143,
 "raw": 143
 },
@@ -21263,7 +21660,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 4,
 "raw": 4
 },
@@ -21271,7 +21668,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 27,
 "raw": 27
 },
@@ -21279,7 +21676,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 44,
 "raw": 44
 },
@@ -21287,7 +21684,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 30,
 "raw": 30
 },
@@ -21295,7 +21692,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 244,
 "raw": 243
 },
@@ -21303,7 +21700,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -21311,7 +21708,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 643,
 "raw": 636
 },
@@ -21319,7 +21716,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -21327,7 +21724,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -21335,7 +21732,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 28,
 "raw": 28
 },
@@ -21343,7 +21740,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -21351,7 +21748,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 27,
 "raw": 27
 },
@@ -21359,15 +21756,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 40,
-"raw": 40
+"raw": 39
 },
 "BlaBlaCar#lever#blablacar": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -21375,7 +21772,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 19,
 "raw": 19
 },
@@ -21383,7 +21780,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -21391,7 +21788,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -21399,7 +21796,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 3,
 "raw": 3
 },
@@ -21407,7 +21804,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 33,
 "raw": 32
 },
@@ -21415,7 +21812,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 256,
 "raw": 255
 },
@@ -21423,7 +21820,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 165,
 "raw": 165
 },
@@ -21431,16 +21828,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 2,
 "raw": 2
 },
 "Cisco#workday#cisco.wd5/Cisco_Careers": {
-"cooldown_until": "2026-12-02T09:27:02+00:00",
+"cooldown_until": "2026-12-02T09:41:34+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-01T23:15:39+00:00",
-"fails": 40,
+"fails": 41,
 "last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 1355,
 "raw": 1355,
@@ -21450,7 +21847,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 544,
 "raw": 543
 },
@@ -21458,7 +21855,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 119,
 "raw": 118
 },
@@ -21466,7 +21863,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 48,
 "raw": 48
 },
@@ -21474,7 +21871,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 26,
 "raw": 26
 },
@@ -21482,7 +21879,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 12,
 "raw": 12
 },
@@ -21490,7 +21887,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 887,
 "raw": 883
 },
@@ -21498,7 +21895,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 388,
 "raw": 387
 },
@@ -21506,7 +21903,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -21514,7 +21911,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -21522,7 +21919,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -21530,7 +21927,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 15,
 "raw": 15
 },
@@ -21538,7 +21935,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 787,
 "raw": 786
 },
@@ -21546,7 +21943,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 7,
 "raw": 7
 },
@@ -21554,7 +21951,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 4,
 "raw": 4
 },
@@ -21562,7 +21959,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 146,
 "raw": 145
 },
@@ -21570,15 +21967,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 42,
-"raw": 42
+"raw": 41
 },
 "Dropbox#greenhouse#dropbox": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 55,
 "raw": 55
 },
@@ -21586,7 +21983,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 34,
 "raw": 34
 },
@@ -21594,7 +21991,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 175,
 "raw": 175
 },
@@ -21602,7 +21999,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 30,
 "raw": 30
 },
@@ -21610,15 +22007,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 26,
 "raw": 26
+},
+"Ekwateur#teamtailor#ekwateur": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 1,
+"raw": 1
 },
 "Elastic#greenhouse#elastic": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 364,
 "raw": 364
 },
@@ -21626,15 +22031,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 107,
-"raw": 107
+"raw": 106
 },
 "Exotec#workable#exotec": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 65,
 "raw": 65
 },
@@ -21642,7 +22047,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 16,
 "raw": 16
 },
@@ -21650,7 +22055,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 137,
 "raw": 137
 },
@@ -21658,7 +22063,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -21666,15 +22071,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
-"max_raw": 16,
-"raw": 16
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 17,
+"raw": 17
 },
 "Giskard#workable#giskard": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -21682,7 +22087,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -21690,7 +22095,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 114,
 "raw": 114
 },
@@ -21698,15 +22103,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 22,
 "raw": 22
+},
+"Gojob#lever#gojob": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 86,
+"raw": 86
 },
 "Gong#greenhouse#gongio": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 80,
 "raw": 79
 },
@@ -21714,7 +22127,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -21722,7 +22135,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 15,
 "raw": 15
 },
@@ -21730,7 +22143,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 26,
 "raw": 26
 },
@@ -21738,7 +22151,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 379,
 "raw": 379
 },
@@ -21746,7 +22159,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 31,
 "raw": 31
 },
@@ -21754,7 +22167,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 175,
 "raw": 175
 },
@@ -21762,15 +22175,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 2,
 "raw": 2
+},
+"Hivebrite#teamtailor#hivebrite": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 0,
+"raw": 0
 },
 "HomeExchange#teamtailor#homeexchange": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -21778,7 +22199,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 26,
 "raw": 26
 },
@@ -21786,7 +22207,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 9,
 "raw": 9
 },
@@ -21794,7 +22215,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -21802,7 +22223,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 132,
 "raw": 130
 },
@@ -21810,15 +22231,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 33,
 "raw": 33
+},
+"Kili Technology#teamtailor#kilitechnology": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 1,
+"raw": 1
 },
 "Ledger#ashby#ledger": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 19,
 "raw": 19
 },
@@ -21826,7 +22255,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 16,
 "raw": 16
 },
@@ -21834,7 +22263,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 336,
 "raw": 335
 },
@@ -21842,23 +22271,39 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 2,
 "raw": 2
+},
+"Linkup#ashby#linkup": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 14,
+"raw": 14
 },
 "Livestorm#recruitee#livestorm": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 2,
 "raw": 2
+},
+"Loft Orbital#lever#loftorbital": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 85,
+"raw": 85
 },
 "Lovable#ashby#lovable": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 77,
 "raw": 77
 },
@@ -21866,7 +22311,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 4,
 "raw": 4
 },
@@ -21874,15 +22319,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
-"max_raw": 33,
-"raw": 33
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 34,
+"raw": 34
 },
 "Mangopay#teamtailor#mangopay": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 12,
 "raw": 12
 },
@@ -21890,15 +22335,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 17,
 "raw": 17
+},
+"Meilisearch#teamtailor#meilisearch": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 9,
+"raw": 9
 },
 "Mirakl#greenhouse#mirakl": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 23,
 "raw": 23
 },
@@ -21906,7 +22359,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 14,
 "raw": 14
 },
@@ -21914,7 +22367,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -21922,7 +22375,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 274,
 "raw": 272
 },
@@ -21930,7 +22383,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 48,
 "raw": 48
 },
@@ -21938,7 +22391,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 425,
 "raw": 423
 },
@@ -21946,7 +22399,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 61,
 "raw": 61
 },
@@ -21954,7 +22407,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -21962,7 +22415,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -21970,16 +22423,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 22,
 "raw": 22
 },
 "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite": {
-"cooldown_until": "2026-12-02T09:27:02+00:00",
+"cooldown_until": "2026-12-02T09:41:34+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-01T23:15:39+00:00",
-"fails": 40,
+"fails": 41,
 "last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 2000,
 "raw": 2000,
@@ -21989,7 +22442,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -21997,7 +22450,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 180,
 "raw": 180
 },
@@ -22005,23 +22458,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 367,
-"raw": 366
+"raw": 367
 },
 "OpenAI#ashby#openai": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 867,
-"raw": 862
+"raw": 864
 },
 "Ornikar#teamtailor#ornikar": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -22029,7 +22482,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -22037,7 +22490,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 34,
 "raw": 34
 },
@@ -22045,25 +22498,33 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 9,
 "raw": 9
 },
 "PayPal#workday#paypal.wd1/jobs": {
-"cooldown_until": "2026-12-02T09:27:02+00:00",
+"cooldown_until": "2026-12-02T09:41:34+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-01T23:15:39+00:00",
-"fails": 40,
+"fails": 41,
 "last_ok": "2026-12-01T23:01:09+00:00",
 "max_raw": 402,
 "raw": 292
+},
+"Payflows#recruitee#payflows": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 5,
+"raw": 5
 },
 "Payplug#teamtailor#payplug": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 12,
 "raw": 12
 },
@@ -22071,7 +22532,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 205,
 "raw": 205
 },
@@ -22079,7 +22540,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 148,
 "raw": 146
 },
@@ -22087,7 +22548,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 7,
 "raw": 7
 },
@@ -22095,7 +22556,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 124,
 "raw": 123
 },
@@ -22103,15 +22564,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 157,
 "raw": 155
+},
+"Pivot#ashby#pivot": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 5,
+"raw": 5
 },
 "Pleo#ashby#pleo": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 24,
 "raw": 22
 },
@@ -22119,7 +22588,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 4,
 "raw": 4
 },
@@ -22127,15 +22596,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 3,
 "raw": 3
+},
+"Qevlar AI#teamtailor#qevlar-1721317262": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 22,
+"raw": 22
 },
 "Qonto#ashby#qonto": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 69,
 "raw": 69
 },
@@ -22143,16 +22620,24 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 18,
+"raw": 18
+},
+"Ringover#teamtailor#ringover": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 18,
 "raw": 18
 },
 "Salesforce#workday#salesforce.wd12/External_Career_Site": {
-"cooldown_until": "2026-12-02T09:27:02+00:00",
+"cooldown_until": "2026-12-02T09:41:34+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-01T23:01:09+00:00",
-"fails": 41,
+"fails": 42,
 "last_ok": "2026-12-01T22:31:01+00:00",
 "max_raw": 1549,
 "raw": 1549,
@@ -22162,7 +22647,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 79,
 "raw": 79
 },
@@ -22170,15 +22655,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 160,
 "raw": 160
+},
+"Scaleway#lever#scaleway": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 37,
+"raw": 37
 },
 "ServiceNow#smartrecruiters#servicenow": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 956,
 "raw": 952
 },
@@ -22186,7 +22679,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -22194,7 +22687,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 12,
 "raw": 12
 },
@@ -22202,7 +22695,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 32,
 "raw": 31
 },
@@ -22210,7 +22703,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -22218,7 +22711,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 37,
 "raw": 37
 },
@@ -22226,7 +22719,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 386,
 "raw": 384
 },
@@ -22234,7 +22727,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -22242,7 +22735,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -22250,7 +22743,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 105,
 "raw": 104
 },
@@ -22258,7 +22751,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 23,
 "raw": 23
 },
@@ -22266,7 +22759,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 765,
 "raw": 764
 },
@@ -22274,7 +22767,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 351,
 "raw": 351
 },
@@ -22282,7 +22775,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 9,
 "raw": 9
 },
@@ -22290,7 +22783,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 13,
 "raw": 13
 },
@@ -22298,7 +22791,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 32,
 "raw": 32
 },
@@ -22306,7 +22799,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -22314,7 +22807,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 23,
 "raw": 23
 },
@@ -22322,7 +22815,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -22330,23 +22823,31 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
-"max_raw": 6,
-"raw": 6
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 7,
+"raw": 7
 },
 "Tomorro#teamtailor#tomorro": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 10,
 "raw": 10
+},
+"Too Good To Go#ashby#toogoodtogo": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 61,
+"raw": 61
 },
 "TrueLayer#ashby#truelayer": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -22354,7 +22855,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 116,
 "raw": 116
 },
@@ -22362,7 +22863,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 226,
 "raw": 225
 },
@@ -22370,7 +22871,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -22378,7 +22879,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 9,
 "raw": 9
 },
@@ -22386,7 +22887,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 41,
 "raw": 41
 },
@@ -22394,15 +22895,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 12,
 "raw": 12
+},
+"Vizzia#ashby#vizzia": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 10,
+"raw": 10
 },
 "Voodoo#ashby#voodoo": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 108,
 "raw": 108
 },
@@ -22410,7 +22919,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -22418,7 +22927,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -22426,7 +22935,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 151,
 "raw": 151
 },
@@ -22434,24 +22943,24 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 409,
-"raw": 406
+"raw": 405
 },
 "Withings#workable#withings": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 34,
 "raw": 34
 },
 "Workday#workday#workday.wd5/Workday": {
-"cooldown_until": "2026-12-02T09:27:02+00:00",
+"cooldown_until": "2026-12-02T09:41:34+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-01T23:15:39+00:00",
-"fails": 40,
+"fails": 41,
 "last_ok": "2026-12-01T23:01:09+00:00",
 "max_raw": 333,
 "raw": 333
@@ -22460,7 +22969,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -22468,7 +22977,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -22476,7 +22985,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 21,
 "raw": 21
 },
@@ -22484,15 +22993,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 7,
 "raw": 7
+},
+"Zenchef#recruitee#zenchef": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-02T09:31:00+00:00",
+"max_raw": 0,
+"raw": 0
 },
 "lemlist#ashby#lemlist": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -22500,7 +23017,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T09:15:48+00:00",
+"last_ok": "2026-12-02T09:31:00+00:00",
 "max_raw": 87,
 "raw": 87
 }
