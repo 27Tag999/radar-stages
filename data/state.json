@@ -182,6 +182,46 @@
 "title": "AI Identity Intern",
 "url": "https://jobs.smartrecruiters.com/servicenow/744000161594249"
 },
+"0108f29d792e13f8": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "0108f29d792e13f8",
+"key": "/job/China-Shanghai/Software-Engineering-Intern--AI-CI-CD-Infrastructure---2027_JR2026869",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Software Engineering Intern, AI CI/CD Infrastructure – 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--AI-CI-CD-Infrastructure---2027_JR2026869"
+},
+"011842818f3c0925": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "011842818f3c0925",
+"key": "/job/Taiwan-Taipei/System-Software-Engineer---Embedded-Power-Management--RDSS-Intern-_JR2023967",
+"level": "B",
+"location": "Taiwan, Taipei",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "System Software Engineer – Embedded Power Management (RDSS Intern)",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer---Embedded-Power-Management--RDSS-Intern-_JR2023967"
+},
 "01634b274486325c": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -286,6 +326,26 @@
 "tier": "2",
 "title": "Stage - Product Manager B2B (H/F)",
 "url": "https://apply.workable.com/withings/j/766EE66EB2/"
+},
+"02dec12683f45a84": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "02dec12683f45a84",
+"key": "/job/China-Shanghai/Deep-Learning-Software-Engineering-Intern--Test-Development---2027_JR2023656",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Deep Learning Software Engineering Intern, Test Development - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Software-Engineering-Intern--Test-Development---2027_JR2023656"
 },
 "03569a4ed0ad25d0": {
 "category": "Marketplace & E-commerce",
@@ -490,7 +550,6 @@
 "04e707ced1ec6afc": {
 "category": "IA & Data",
 "close_checked": true,
-"closed": "2026-12-03T20:31:00+00:00",
 "company": "NVIDIA",
 "cycle": "Stage",
 "details": {
@@ -503,7 +562,7 @@
 "key": "/job/China-Shanghai/ASIC-TOP-Floorplan-Intern--2027_JR2027469",
 "level": "B",
 "location": "China, Shanghai",
-"missing": 3,
+"missing": 0,
 "posted": "2026-11-01",
 "region": "Asie / Autre",
 "seed": true,
@@ -1218,6 +1277,26 @@
 "title": "2027 - Tax Intern, New York City",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8301842"
 },
+"0ad8f7813ef49a6d": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "0ad8f7813ef49a6d",
+"key": "/job/China-Shanghai/Software-QA-Developer-Intern---2027_JR2023654",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Software QA Developer Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Software-QA-Developer-Intern---2027_JR2023654"
+},
 "0af7da04e9bb1527": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -1891,6 +1970,26 @@
 "title": "Public Policy Manager Intern - Q1 2027, EU Public Policy team ",
 "url": "https://www.amazon.jobs/en/jobs/10531455/public-policy-manager-intern-q1-2027-eu-public-policy-team"
 },
+"110d82687005520d": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "110d82687005520d",
+"key": "/job/Taiwan-Taipei/Silicon-Software-Engineer---System-and-AI--RDSS-Intern-_JR2025538",
+"level": "B",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Silicon Software Engineer - System and AI (RDSS Intern)",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Silicon-Software-Engineer---System-and-AI--RDSS-Intern-_JR2025538"
+},
 "112c6af0c87f5ee1": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -1951,6 +2050,26 @@
 "title": "Procurement intern ",
 "url": "https://job-boards.greenhouse.io/mirakl/jobs/6271872004"
 },
+"1131ef44dabd48fd": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "1131ef44dabd48fd",
+"key": "/job/China-Shanghai/Test-Development-Software-Engineering-Intern--Aerial---2027_JR2023852",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Test Development Software Engineering Intern, Aerial - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Test-Development-Software-Engineering-Intern--Aerial---2027_JR2023852"
+},
 "11615c95ae4f6238": {
 "category": "SaaS B2B",
 "company": "MongoDB",
@@ -1970,6 +2089,26 @@
 "tier": "2",
 "title": "2027 - AI and People Transformation Intern, NYC",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8346138"
+},
+"1184c4160659cc4e": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "1184c4160659cc4e",
+"key": "/job/China-Shanghai/Performance-Software-Intern--Deep-Learning-Libraries---2027_JR2026171",
+"level": "B",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Performance Software Intern, Deep Learning Libraries - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Performance-Software-Intern--Deep-Learning-Libraries---2027_JR2026171"
 },
 "119cc661d7d17d6c": {
 "category": "Deeptech & Hardware",
@@ -2274,6 +2413,47 @@
 "tier": "1",
 "title": "Sales Development Representative Intern (Summer 2027, Toronto) ",
 "url": "https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221"
+},
+"14bcbac05ae398dd": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "14bcbac05ae398dd",
+"key": "/job/China-Shanghai/Deep-Learning-Compiler-Intern---2027_JR2026262",
+"level": "B",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Deep Learning Compiler Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Compiler-Intern---2027_JR2026262"
+},
+"14e138c22ffe2a32": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "14e138c22ffe2a32",
+"key": "/job/China-Shanghai/Humanoid-Robot-Learning-Intern--Isaac-Loco-Manipulation---2027_JR2025542",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Humanoid Robot Learning Intern, Isaac Loco-Manipulation - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Humanoid-Robot-Learning-Intern--Isaac-Loco-Manipulation---2027_JR2025542"
 },
 "151fca3a59c72074": {
 "category": "Gaming, Média & Conso",
@@ -2787,6 +2967,47 @@
 "title": "Data Analyst - Stage",
 "url": "https://homeexchange.teamtailor.com/jobs/8692807-data-analyst-stage"
 },
+"18db6e2547e81f9b": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "18db6e2547e81f9b",
+"key": "/job/China-Beijing/Solution-Architect-Manager---Intern-Program_JR2021277",
+"level": "B",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Solution Architect Manager - Intern Program",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Beijing/Solution-Architect-Manager---Intern-Program_JR2021277"
+},
+"19073158a946ec9b": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "19073158a946ec9b",
+"key": "/job/China-Beijing/Developer-Technology-Engineering-Intern--AI---2027_JR2024258",
+"level": "B",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Developer Technology Engineering Intern, AI - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Beijing/Developer-Technology-Engineering-Intern--AI---2027_JR2024258"
+},
 "19763e093d59b866": {
 "category": "IA & Data",
 "company": "NVIDIA",
@@ -2928,6 +3149,27 @@
 "tier": "2",
 "title": "어카운트 매니저 인턴 (Account Manager Intern)",
 "url": "https://jobs.adikteev.com/o/account-manager-intern-1"
+},
+"1ae1093718d86f9a": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "1ae1093718d86f9a",
+"key": "/job/China-Shanghai/ASIC-Design-and-Verification-Intern--SOC---2027_JR2024860",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "ASIC Design and Verification Intern, SOC - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Design-and-Verification-Intern--SOC---2027_JR2024860"
 },
 "1b6ba5e9cbd7f37d": {
 "category": "Marketplace & E-commerce",
@@ -3136,6 +3378,26 @@
 "title": "VLSI Timing Methodology Intern - Summer 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-Timing-Methodology-Intern---Summer-2027_JR2026798"
 },
+"1cd597823615bdc5": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "1cd597823615bdc5",
+"key": "/job/China-Shanghai/CUDA-Full-Stack---AI-Test-Dev-Intern---2027_JR2023666-1",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "CUDA Full Stack & AI Test Dev Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/CUDA-Full-Stack---AI-Test-Dev-Intern---2027_JR2023666-1"
+},
 "1d48a90b831f7c34": {
 "category": "Paiement",
 "company": "Stripe",
@@ -3343,6 +3605,26 @@
 "title": "Operations Human Resources Partner Intern (6 Months) - 2027",
 "url": "https://www.amazon.jobs/en/jobs/10572027/operations-human-resources-partner-intern-6-months-2027"
 },
+"1f18bd6909b11ca9": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Summer",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "1f18bd6909b11ca9",
+"key": "/job/Taiwan-Taipei/System-Software-Engineering-Intern--GPU-and-SOC---Summer-2027_JR2026406",
+"level": "B",
+"location": "Taiwan, Taipei",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "System Software Engineering Intern, GPU and SOC - Summer 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineering-Intern--GPU-and-SOC---Summer-2027_JR2026406"
+},
 "1f3a3957393ea729": {
 "category": "IA & Data",
 "close_checked": true,
@@ -3389,6 +3671,26 @@
 "tier": "1",
 "title": "GPU Compiler Intern",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Switzerland-Zurich/GPU-Compiler-Intern_JR2029779"
+},
+"1fb914acb5641a9c": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "1fb914acb5641a9c",
+"key": "/job/China-Beijing/Business-Development-Management-Intern---2027_JR2026580",
+"level": "B",
+"location": "China, Beijing",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Business Development Management Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Beijing/Business-Development-Management-Intern---2027_JR2026580"
 },
 "1fe63c68a7fbce00": {
 "category": "SaaS B2B",
@@ -3485,6 +3787,26 @@
 "title": "Strategy & Project Management Intern",
 "url": "https://jobs.smartrecruiters.com/deliveryhero/744000164023431"
 },
+"206e366413cb8e78": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "206e366413cb8e78",
+"key": "/job/Taiwan-Taipei/Firmware-Application-Engineer--RDSS-Intern-_JR2024884",
+"level": "B",
+"location": "Taiwan, Taipei",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Firmware Application Engineer (RDSS Intern)",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Firmware-Application-Engineer--RDSS-Intern-_JR2024884"
+},
 "20782d04b8bd9487": {
 "category": "Marketplace & E-commerce",
 "close_checked": true,
@@ -3566,6 +3888,26 @@
 "tier": "1",
 "title": "Software Engineering Intern, NCCL - 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--NCCL---2027_JR2029488"
+},
+"210f8ea421c99aa4": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "210f8ea421c99aa4",
+"key": "/job/Taiwan-Taipei/System-Software-Engineer--RDSS-Intern-_JR2024500",
+"level": "B",
+"location": "Taiwan, Taipei",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "System Software Engineer (RDSS Intern)",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer--RDSS-Intern-_JR2024500"
 },
 "211eb473f0fa98ad": {
 "category": "Marketplace & E-commerce",
@@ -4928,6 +5270,26 @@
 "title": "Financial Analyst Intern 2027",
 "url": "https://www.amazon.jobs/en/jobs/10554485/financial-analyst-intern-2027"
 },
+"3099a55dbbe2a4f0": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "3099a55dbbe2a4f0",
+"key": "/job/China-Shanghai/Test-Development-Software-Engineering-Intern---2027_JR2027472",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Test Development Software Engineering Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Test-Development-Software-Engineering-Intern---2027_JR2027472"
+},
 "30b50b88655153d3": {
 "category": "Paiement",
 "company": "Stripe",
@@ -5527,6 +5889,26 @@
 "tier": "1",
 "title": "Research Internship - Music Version Identification",
 "url": "https://deezer.teamtailor.com/jobs/8790678-research-internship-music-version-identification"
+},
+"37061ac047c9a0e5": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "37061ac047c9a0e5",
+"key": "/job/Taiwan-Taipei/DFT-Engineer--RDSS-Intern----2027_JR2026180",
+"level": "B",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "DFT Engineer (RDSS Intern) - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/DFT-Engineer--RDSS-Intern----2027_JR2026180"
 },
 "382b5ade5a1bb731": {
 "category": "Marketplace & E-commerce",
@@ -6853,6 +7235,27 @@
 "title": "Data Governance Project Manager Assistant - Stage (6 mois) Mars 2027 (F/H/NB)",
 "url": "https://jobs.smartrecruiters.com/ubisoft2/744000163644910"
 },
+"4570ad3f59253432": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "4570ad3f59253432",
+"key": "/job/China-Shanghai/TPC-Arch-Intern--GPU-SM---2027_JR2024486",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "TPC Arch Intern, GPU SM - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/TPC-Arch-Intern--GPU-SM---2027_JR2024486"
+},
 "457d3990ccb58431": {
 "category": "Paiement",
 "company": "Stripe",
@@ -7119,6 +7522,27 @@
 "tier": "1",
 "title": "Security Associate - Internship",
 "url": "https://jobs.ashbyhq.com/alan/a725479a-de87-45d9-afe6-e3273dc6d704"
+},
+"474d947aba4dd252": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "474d947aba4dd252",
+"key": "/job/China-Shanghai/AI-Computing-Software-Intern--GPU-Kernel-Libraries---2027_JR2026170",
+"level": "B",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "AI Computing Software Intern, GPU Kernel Libraries - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/AI-Computing-Software-Intern--GPU-Kernel-Libraries---2027_JR2026170"
 },
 "480193665180ba94": {
 "category": "Marketplace & E-commerce",
@@ -7816,6 +8240,27 @@
 "tier": "1",
 "title": "Credit & Collections Intern",
 "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/Credit---Collections-Intern_JR366260"
+},
+"4e50893f7a3b1f56": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "4e50893f7a3b1f56",
+"key": "/job/China-Shanghai/AI-Infra-Development-Intern---2027_JR2026402",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "AI Infra Development Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/AI-Infra-Development-Intern---2027_JR2026402"
 },
 "4eb31644d2e04150": {
 "category": "Marketplace & E-commerce",
@@ -8688,6 +9133,26 @@
 "title": "Category Management Intern",
 "url": "https://jobs.smartrecruiters.com/deliveryhero/744000162312919"
 },
+"5a4649cb83184260": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "5a4649cb83184260",
+"key": "/job/Taiwan-Taipei/System-Software-Engineer---USB--RDSS-Intern-_JR2025914-1",
+"level": "B",
+"location": "Taiwan, Taipei",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "System Software Engineer - USB (RDSS Intern)",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer---USB--RDSS-Intern-_JR2025914-1"
+},
 "5a51eaa1113f624c": {
 "category": "HealthTech",
 "company": "Doctolib",
@@ -8892,6 +9357,26 @@
 "title": "Developer Technology Intern, AI SoC Performance - 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1"
 },
+"5b663c338305596d": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "5b663c338305596d",
+"key": "/job/China-Shanghai/Deep-Learning-Performance-Intern---2027_JR2026880",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Deep Learning Performance Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Performance-Intern---2027_JR2026880"
+},
 "5b684a399379204b": {
 "category": "SaaS B2B",
 "company": "Salesforce",
@@ -8925,7 +9410,6 @@
 "5bb82d7951721d78": {
 "category": "IA & Data",
 "close_checked": true,
-"closed": "2026-12-04T18:30:55+00:00",
 "company": "NVIDIA",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -8934,7 +9418,7 @@
 "key": "/job/China-Shanghai/System-Software-Engineer-Intern--Embedded---2027_JR2028298",
 "level": "B",
 "location": "China, Shanghai",
-"missing": 3,
+"missing": 0,
 "posted": "2026-11-01",
 "region": "Asie / Autre",
 "seed": true,
@@ -9485,7 +9969,6 @@
 "61278370318e65d3": {
 "category": "IA & Data",
 "close_checked": true,
-"closed": "2026-12-03T20:31:00+00:00",
 "company": "NVIDIA",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -9494,7 +9977,7 @@
 "key": "/job/China-Shanghai/AI-Developer-Intern---Interconnect-Hardware-Frontend--2027_JR2027468",
 "level": "B",
 "location": "China, Shanghai",
-"missing": 3,
+"missing": 0,
 "posted": "2026-11-01",
 "region": "Asie / Autre",
 "seed": true,
@@ -9576,6 +10059,26 @@
 "tier": "2",
 "title": "Splunk Solutions Engineer Intern",
 "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/London-United-Kingdom/Splunk-Solutions-Engineer-Intern_2025977"
+},
+"61a179397ec86dac": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "61a179397ec86dac",
+"key": "/job/China-Shanghai/Software-Engineering-Intern--Test-Development---2027_JR2023649-1",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Software Engineering Intern, Test Development - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--Test-Development---2027_JR2023649-1"
 },
 "61d42d6411a48dea": {
 "category": "SaaS B2B",
@@ -9679,6 +10182,27 @@
 "tier": "1",
 "title": "Data Engineer Internship ",
 "url": "https://www.amazon.jobs/en/jobs/10602204/data-engineer-internship"
+},
+"62f145e8af477385": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "62f145e8af477385",
+"key": "/job/China-Beijing/AI-Infrastructure-and-Frameworks-Intern--Cosmos-Lab---2027_JR2025559",
+"level": "B",
+"location": "3 Locations",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "AI Infrastructure and Frameworks Intern, Cosmos Lab - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Beijing/AI-Infrastructure-and-Frameworks-Intern--Cosmos-Lab---2027_JR2025559"
 },
 "62fc71e1166b4f25": {
 "category": "Marketplace & E-commerce",
@@ -9825,6 +10349,26 @@
 "tier": "1",
 "title": "GPU Computing Software Engineering Intern, Autonomous Driving - 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/GPU-Computing-Software-Engineering-Intern--Autonomous-Driving---2027_JR2026546"
+},
+"64adc7b9ac20559d": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "64adc7b9ac20559d",
+"key": "/job/China-Shanghai/Circuit-Validation-Engineer-Intern---2027_JR2024949",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Circuit Validation Engineer Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Circuit-Validation-Engineer-Intern---2027_JR2024949"
 },
 "64b5345046b3747f": {
 "category": "Marketplace & E-commerce",
@@ -10700,6 +11244,26 @@
 "title": "2027 Intern - Emerging Technology & Innovation",
 "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Data--AI---Innovation_R172997"
 },
+"6d19648d85d8b80b": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "6d19648d85d8b80b",
+"key": "/job/China-Shanghai/Software-Engineer-Intern--AI-and-DL-Kernel-Libraries---2027_JR2026307",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Software Engineer Intern, AI and DL Kernel Libraries - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineer-Intern--AI-and-DL-Kernel-Libraries---2027_JR2026307"
+},
 "6d1d72c9bbec8191": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -10836,6 +11400,31 @@
 "tier": "2",
 "title": "Stagiaire Operation Agent - Gestionnaire de Flotte VTC (H/F)",
 "url": "https://jobs.lever.co/heetch/9423fae2-b334-4bdd-9f53-3e45aa05dc5c"
+},
+"6e678a86a5e0d4b5": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details": {
+"team": "Sales & BizDev"
+},
+"details_tried": true,
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "6e678a86a5e0d4b5",
+"key": "/job/China-Shanghai/AI-Computing-Development-Intern--TensorRT-LLM---2027_JR2026160",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"text_saved": true,
+"tier": "1",
+"title": "AI Computing Development Intern, TensorRT-LLM - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/AI-Computing-Development-Intern--TensorRT-LLM---2027_JR2026160"
 },
 "6e91b2dabc8ec449": {
 "category": "Marketplace & E-commerce",
@@ -10986,6 +11575,26 @@
 "title": "Intern, Data Engineering",
 "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/4999438101"
 },
+"70df110be25793a3": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "70df110be25793a3",
+"key": "/job/China-Shanghai/GPU-Compiler-LLVM-Backend-Intern---2027_JR2026567",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "GPU Compiler LLVM Backend Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/GPU-Compiler-LLVM-Backend-Intern---2027_JR2026567"
+},
 "7148e69d4a17e114": {
 "category": "SaaS B2B",
 "company": "Adobe",
@@ -11012,6 +11621,27 @@
 "tier": "1",
 "title": "2027 Intern - AI & Architecture",
 "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998"
+},
+"72017a80e303d11a": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "72017a80e303d11a",
+"key": "/job/China-Shanghai/Compute-System-Arch-AI-Infra-Intern---2027_JR2023889",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Compute System Arch AI Infra Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Compute-System-Arch-AI-Infra-Intern---2027_JR2023889"
 },
 "726b459cbe0e36fa": {
 "category": "Mobilité, Énergie & Climat",
@@ -11340,6 +11970,26 @@
 "tier": "2",
 "title": "Sales I (Intern) - United States",
 "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/RTP-North-Carolina-US/Field-Sales-I--Intern----United-States_2032668"
+},
+"75d66bb6e20cd576": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "75d66bb6e20cd576",
+"key": "/job/Taiwan-Taipei/Silicon-Validation-Engineer--RDSS-Intern-_JR2026767",
+"level": "B",
+"location": "Taiwan, Taipei",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Silicon Validation Engineer (RDSS Intern)",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Silicon-Validation-Engineer--RDSS-Intern-_JR2026767"
 },
 "761a1ded75bd76d8": {
 "category": "Marketplace & E-commerce",
@@ -12922,6 +13572,31 @@
 "title": "Stage - Bras droit CEO / Chief of Staff  (Paris)",
 "url": "https://matera.recruitee.com/o/stage-bras-droit-ceo-chief-of-staff-paris"
 },
+"88e21cb4bd5d869d": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details": {
+"team": "Strategy & BizOps"
+},
+"details_tried": true,
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "88e21cb4bd5d869d",
+"key": "/job/China-Shanghai/DFT-Intern---2027_JR2027176",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"text_saved": true,
+"tier": "1",
+"title": "DFT Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/DFT-Intern---2027_JR2027176"
+},
 "88f5bb5ebbabbb81": {
 "category": "Marketplace & E-commerce",
 "company": "Malt",
@@ -14269,6 +14944,26 @@
 "title": "2027 Intern — Employee Communications",
 "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Employee-Communications_R173412"
 },
+"9c87450dd5dd5ed8": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "9c87450dd5dd5ed8",
+"key": "/job/China-Shanghai/Software-Engineering-Intern--Multi-Agent-Systems---2027_JR2027701-1",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Software Engineering Intern, Multi-Agent Systems - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--Multi-Agent-Systems---2027_JR2027701-1"
+},
 "9cb202092b715a23": {
 "category": "IA & Data",
 "company": "NVIDIA",
@@ -14526,7 +15221,6 @@
 "9f1f496ff68541f3": {
 "category": "IA & Data",
 "close_checked": true,
-"closed": "2026-12-03T22:30:56+00:00",
 "company": "NVIDIA",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -14535,7 +15229,7 @@
 "key": "/job/China-Shanghai/Software-Engineering-Intern---2027_JR2026972",
 "level": "B",
 "location": "China, Shanghai",
-"missing": 3,
+"missing": 0,
 "posted": "2026-11-01",
 "region": "Asie / Autre",
 "seed": true,
@@ -14848,6 +15542,27 @@
 "title": "(VIE) Business Operations Analyst — Barcelona",
 "url": "https://jobs.lever.co/heetch/1aa04563-c94c-4955-9803-0bdb9042e7ef"
 },
+"a290cd9be236727e": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "a290cd9be236727e",
+"key": "/job/China-Shanghai/SOC-Design-Team-Methodology-Intern---2027_JR2024861",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "SOC Design Team Methodology Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/SOC-Design-Team-Methodology-Intern---2027_JR2024861"
+},
 "a2bc5b5e0e1ab7be": {
 "category": "Deeptech & Hardware",
 "close_checked": true,
@@ -14873,6 +15588,27 @@
 "tier": "2",
 "title": "RF Sub Systems Design & Characterization Intern M/F",
 "url": "https://jobs.lever.co/alice-bob/89c25130-6786-45de-a28d-59ce2cae7ed9"
+},
+"a309199d73dc8066": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "a309199d73dc8066",
+"key": "/job/China-Shanghai/Accelerated-Compute-Systems-Performance-Architect-Intern---2027_JR2024823",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Accelerated Compute Systems Performance Architect Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Accelerated-Compute-Systems-Performance-Architect-Intern---2027_JR2024823"
 },
 "a311f4b7f1075a5c": {
 "category": "Marketplace & E-commerce",
@@ -14927,6 +15663,26 @@
 "tier": "2",
 "title": "Technical Sales I (Intern) - United States",
 "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/RTP-North-Carolina-US/Technical-Sales-I--Intern----United-States_2032790"
+},
+"a33527f8e151d461": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "a33527f8e151d461",
+"key": "/job/China-Shanghai/ASIC-Physical-Design-Intern---2027_JR2023914",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "ASIC Physical Design Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Physical-Design-Intern---2027_JR2023914"
 },
 "a37a9dc6cfa638da": {
 "category": "IA & Data",
@@ -15016,7 +15772,6 @@
 "a3eafe1d18fec760": {
 "category": "IA & Data",
 "close_checked": true,
-"closed": "2026-12-03T20:31:00+00:00",
 "company": "NVIDIA",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -15025,7 +15780,7 @@
 "key": "/job/China-Shanghai/Software-Engineering-Intern--Test-Development---2027_JR2027707",
 "level": "B",
 "location": "China, Shanghai",
-"missing": 3,
+"missing": 0,
 "posted": "2026-11-01",
 "region": "Asie / Autre",
 "seed": true,
@@ -15034,6 +15789,26 @@
 "tier": "1",
 "title": "Software Engineering Intern, Test Development - 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--Test-Development---2027_JR2027707"
+},
+"a442ee1ed41ce409": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "a442ee1ed41ce409",
+"key": "/job/China-Shanghai/Software-Engineering-Intern--CUDA-Test-Development---2027_JR2023645",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Software Engineering Intern, CUDA Test Development - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--CUDA-Test-Development---2027_JR2023645"
 },
 "a47263b1bf87397a": {
 "category": "Gaming, Média & Conso",
@@ -15408,6 +16183,26 @@
 "title": "Data Center Infra Engineer - 2027 Internship, Logistics Team",
 "url": "https://www.amazon.jobs/en/jobs/10576957/data-center-infra-engineer-2027-internship-logistics-team"
 },
+"a9952f63cf2750a6": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "a9952f63cf2750a6",
+"key": "/job/China-Shanghai/AI-Computing-Software-Development-Intern--LLM-Inference---2027_JR2026173",
+"level": "B",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "AI Computing Software Development Intern, LLM Inference - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/AI-Computing-Software-Development-Intern--LLM-Inference---2027_JR2026173"
+},
 "aa02894e73461544": {
 "category": "IA & Data",
 "company": "Databricks",
@@ -15770,6 +16565,26 @@
 "title": "Operations Human Resources Partner Intern (6 Months) - 2027",
 "url": "https://www.amazon.jobs/en/jobs/10561400/operations-human-resources-partner-intern-6-months-2027"
 },
+"acfe104a0b40cfa3": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "acfe104a0b40cfa3",
+"key": "/job/China-Shanghai/Software-Engineering-Intern--DLFW-Comms---2027_JR2025701",
+"level": "B",
+"location": "3 Locations",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Software Engineering Intern, DLFW Comms - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--DLFW-Comms---2027_JR2025701"
+},
 "ad06cf15bd03cb71": {
 "category": "SaaS B2B",
 "company": "MongoDB",
@@ -16022,6 +16837,26 @@
 "title": "Royalties - Stage (H/F/N)",
 "url": "https://jobs.smartrecruiters.com/believe/744000163443750"
 },
+"ae868f36b9c5d620": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "ae868f36b9c5d620",
+"key": "/job/China-Shanghai/Deep-Learning-Software-Engineering-Intern--Test-Development---2027_JR2023658",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Deep Learning Software Engineering Intern, Test Development - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Software-Engineering-Intern--Test-Development---2027_JR2023658"
+},
 "af19cb1eb13b535d": {
 "category": "SaaS B2B",
 "company": "Salesforce",
@@ -16246,6 +17081,27 @@
 "tier": "1",
 "title": "Stage - Social Media Manager (x/f/m) - janvier 2027 ",
 "url": "https://jobs.ashbyhq.com/doctolib/4d728688-f3ce-446a-9164-d3d9f008abe8"
+},
+"b1b7b64bc4061beb": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "b1b7b64bc4061beb",
+"key": "/job/China-Beijing/Planning-and-Control-Adaptation-Intern--Autonomous-Driving---2027_JR2027182",
+"level": "B",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Planning and Control Adaptation Intern, Autonomous Driving - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Beijing/Planning-and-Control-Adaptation-Intern--Autonomous-Driving---2027_JR2027182"
 },
 "b1de4db3df740fe3": {
 "category": "Gaming, Média & Conso",
@@ -16761,6 +17617,26 @@
 "title": "Stage - Ingénieur Développement Mécanique (H/F)",
 "url": "https://apply.workable.com/withings/j/98B082B561/"
 },
+"b46f4cf37f48ffcf": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "b46f4cf37f48ffcf",
+"key": "/job/China-Shanghai/Silicon-Co-design-Intern---2027_JR2025055-1",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Silicon Co-design Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Silicon-Co-design-Intern---2027_JR2025055-1"
+},
 "b47cfdd993a2046b": {
 "category": "IA & Data",
 "company": "NVIDIA",
@@ -16824,6 +17700,26 @@
 "title": "Stagiaire Business Developer – Croissance Yango Partner",
 "url": "https://jobs.lever.co/heetch/b8cbc164-a0aa-4f69-bc83-83383357563d"
 },
+"b533f71720641d61": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "b533f71720641d61",
+"key": "/job/China-Beijing/AI-Developer-Technology-Engineer-Intern--AI---2027_JR2024002",
+"level": "B",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "AI Developer Technology Engineer Intern, AI - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Beijing/AI-Developer-Technology-Engineer-Intern--AI---2027_JR2024002"
+},
 "b53f1cad77461b78": {
 "category": "SaaS B2B",
 "closed": "2026-12-04T18:30:55+00:00",
@@ -16849,6 +17745,27 @@
 "tier": "2",
 "title": "Project Specialist I (Intern) - United States",
 "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/RTP-North-Carolina-US/Project-Specialist-I--Intern----United-States_2029711-1"
+},
+"b5c2ee295de0ceca": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "b5c2ee295de0ceca",
+"key": "/job/China-Shanghai/MLOps-Physical-AI-Data-Intern---2027_JR2026544",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "MLOps Physical AI Data Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/MLOps-Physical-AI-Data-Intern---2027_JR2026544"
 },
 "b6e9bdab5501b004": {
 "category": "Gaming, Média & Conso",
@@ -16879,6 +17796,46 @@
 "tier": "1",
 "title": "Event Production Internship (m/f/d)",
 "url": "https://deezer.teamtailor.com/jobs/8584295-event-production-internship-m-f-d"
+},
+"b72205151c3e2389": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "b72205151c3e2389",
+"key": "/job/China-Beijing/Software-Engineering-Intern--Compiler-Verification---Spring-2027_JR2026177",
+"level": "B",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Software Engineering Intern, Compiler Verification - Spring 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Beijing/Software-Engineering-Intern--Compiler-Verification---Spring-2027_JR2026177"
+},
+"b72b5e5646d118ed": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "b72b5e5646d118ed",
+"key": "/job/Taiwan-Hsinchu/Physical-Design-Engineer--RDSS-Intern-_JR2025027",
+"level": "B",
+"location": "Taiwan, Hsinchu",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Physical Design Engineer (RDSS Intern)",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Physical-Design-Engineer--RDSS-Intern-_JR2025027"
 },
 "b7489c3a9618d8fd": {
 "category": "SaaS B2B",
@@ -17485,6 +18442,26 @@
 "title": "Stage - Chargé de Communication Globale (x/f/m) - janvier 2027",
 "url": "https://jobs.ashbyhq.com/doctolib/0051914f-d7bf-4ceb-8c1f-d382560454b0"
 },
+"bf3793dec9ee4a40": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "bf3793dec9ee4a40",
+"key": "/job/China-Shanghai/SWQA-Test-Development-Intern--GPU-Communications-Libraries---2027_JR2023690",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "SWQA Test Development Intern, GPU Communications Libraries - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/SWQA-Test-Development-Intern--GPU-Communications-Libraries---2027_JR2023690"
+},
 "bf9393b81e281d9b": {
 "category": "IA & Data",
 "company": "Cohere",
@@ -17753,7 +18730,6 @@
 },
 "c1f79642c1cdea52": {
 "category": "IA & Data",
-"closed": "2026-12-04T18:30:55+00:00",
 "company": "NVIDIA",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -17762,7 +18738,7 @@
 "key": "/job/China-Beijing/Software-Engineer-Intern---NVEX--2027_JR2028186",
 "level": "B",
 "location": "China, Beijing",
-"missing": 3,
+"missing": 0,
 "posted": "2026-11-01",
 "region": "Asie / Autre",
 "seed": true,
@@ -18201,6 +19177,26 @@
 "title": "NVIDIA 2027 Internships: Systems Software Engineering",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492"
 },
+"c9a6ece72c471454": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "c9a6ece72c471454",
+"key": "/job/China-Shanghai/ASIC-Engineering-Intern--Networking-Chip-Design---2027_JR2023920-1",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "ASIC Engineering Intern, Networking Chip Design - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Engineering-Intern--Networking-Chip-Design---2027_JR2023920-1"
+},
 "c9ced9f4ee9a8c31": {
 "category": "SaaS B2B",
 "company": "Adobe",
@@ -18275,6 +19271,47 @@
 "tier": "1",
 "title": "Partnerships Enablement Intern",
 "url": "https://careers.airbnb.com/positions/8406333?gh_jid=8406333"
+},
+"ca94806bf6d9c8e5": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "ca94806bf6d9c8e5",
+"key": "/job/China-Shanghai/Infrastructure-Tool-Development-Intern---2027_JR2025040",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Infrastructure Tool Development Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Infrastructure-Tool-Development-Intern---2027_JR2025040"
+},
+"cb13aa77921a4780": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "cb13aa77921a4780",
+"key": "/job/China-Shanghai/Deep-Learning-Software-Engineering-Intern--Test-Development---2027_JR2023641",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Deep Learning Software Engineering Intern, Test Development - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Software-Engineering-Intern--Test-Development---2027_JR2023641"
 },
 "cb688651d3b0d11c": {
 "category": "IA & Data",
@@ -18775,6 +19812,26 @@
 "tier": "1",
 "title": "2027 Software Dev Engineer Intern (Embedded Systems) - UK",
 "url": "https://www.amazon.jobs/en/jobs/10588998/2027-software-dev-engineer-intern-embedded-systems-uk"
+},
+"d1a4415553209715": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "d1a4415553209715",
+"key": "/job/Taiwan-Taipei/System-Design-Intern--LDE---2027_JR2021952",
+"level": "B",
+"location": "Taiwan, Taipei",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "System Design Intern, LDE - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Design-Intern--LDE---2027_JR2021952"
 },
 "d22fb6a6e86a9bb6": {
 "category": "IA & Data",
@@ -19537,6 +20594,26 @@
 "title": "Software Engineering Intern - Fullstack (x/f/m) - Paris",
 "url": "https://jobs.ashbyhq.com/doctolib/89f0374d-48e3-4774-8a46-edfeb0657e8a"
 },
+"dc1e804d6593b0ea": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "dc1e804d6593b0ea",
+"key": "/job/China-Shanghai/Deep-Learning-Performance-Intern---2027_JR2027348",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Deep Learning Performance Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Performance-Intern---2027_JR2027348"
+},
 "dc9ade90d1b05a68": {
 "category": "HealthTech",
 "company": "Doctolib",
@@ -20063,7 +21140,6 @@
 "e1895ab209e380c0": {
 "category": "IA & Data",
 "close_checked": true,
-"closed": "2026-12-04T16:30:59+00:00",
 "company": "NVIDIA",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -20072,7 +21148,7 @@
 "key": "/job/Taiwan-Taipei/System-Software-Engineer---Base-OS--RDSS-Intern-_JR2025948",
 "level": "B",
 "location": "Taiwan, Taipei",
-"missing": 3,
+"missing": 0,
 "posted": "2026-11-01",
 "region": "Asie / Autre",
 "seed": true,
@@ -20180,6 +21256,26 @@
 "tier": "1",
 "title": "Stage - Hardware Robotics - 2027",
 "url": "https://apply.workable.com/exotec/j/0F2FD59603/"
+},
+"e36855b80eef0edb": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "e36855b80eef0edb",
+"key": "/job/China-Shanghai/Deep-Learning-Software-Engineering-Intern--Test-Development---2027_JR2023639",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Deep Learning Software Engineering Intern, Test Development - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Software-Engineering-Intern--Test-Development---2027_JR2023639"
 },
 "e38f054a8271a218": {
 "category": "SaaS B2B",
@@ -20812,6 +21908,26 @@
 "title": "C&B Data Analyst Intern F/M",
 "url": "https://jobs.lever.co/alice-bob/65e91543-1a98-4702-8a0d-9ea22ab9cd88"
 },
+"e9fbc44c7eeed1a5": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "e9fbc44c7eeed1a5",
+"key": "/job/Taiwan-Hsinchu/ASIC-Physical-Design-Engineer--RDSS-Intern-_JR2024046",
+"level": "B",
+"location": "Taiwan, Hsinchu",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "ASIC Physical Design Engineer (RDSS Intern)",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/ASIC-Physical-Design-Engineer--RDSS-Intern-_JR2024046"
+},
 "e9fc37644e04c415": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -21254,6 +22370,26 @@
 "title": "Chargé.e de Marketing & Communication H/F - Stage",
 "url": "https://careers.deepki.com/jobs/8607030-charge-e-de-marketing-communication-h-f-stage"
 },
+"ed6ba16759d487de": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "ed6ba16759d487de",
+"key": "/job/China-Shanghai/Applied-Deep-Learning-Algorithm-Intern--Autonomous-Driving---2027_JR2027181",
+"level": "B",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Applied Deep Learning Algorithm Intern, Autonomous Driving - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Applied-Deep-Learning-Algorithm-Intern--Autonomous-Driving---2027_JR2027181"
+},
 "ee94e06a03ab2c60": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -21514,6 +22650,26 @@
 "tier": "1",
 "title": "Financial Analyst Intern, Hardware FP&A - Summer 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Financial-Analyst-Intern--Hardware-FP-A---Summer-2027_JR2029523-1"
+},
+"f040d474b86ba9a7": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "f040d474b86ba9a7",
+"key": "/job/China-Shanghai/Managed-Language-Compiler-Engineering-Intern---2027_JR2026437",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Managed Language Compiler Engineering Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Managed-Language-Compiler-Engineering-Intern---2027_JR2026437"
 },
 "f09c18362137aab3": {
 "category": "SaaS B2B",
@@ -21837,6 +22993,26 @@
 "title": "Product Design Intern (USA)",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8350814"
 },
+"f1be20ccbd8ff4d7": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "f1be20ccbd8ff4d7",
+"key": "/job/Taiwan-Taipei/Artificial-Intelligence-Research-Intern---Deep-Learning_JR2023646",
+"level": "B",
+"location": "Taiwan, Taipei",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Artificial Intelligence Research Intern - Deep Learning",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Artificial-Intelligence-Research-Intern---Deep-Learning_JR2023646"
+},
 "f1cec10ad0bc0c5e": {
 "category": "SaaS B2B",
 "company": "Upsun",
@@ -22003,6 +23179,26 @@
 "tier": "1",
 "title": "System Level Test Engineer (RDSS Intern)",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/System-Level-Test-Engineer--RDSS-Intern-_JR2025554"
+},
+"f34658bf9195f5c0": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "f34658bf9195f5c0",
+"key": "/job/Taiwan-Taipei/System-Software-Engineer---GPU-and-SOC--2027-RDSS-Intern-_JR2023628",
+"level": "B",
+"location": "Taiwan, Taipei",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "System Software Engineer – GPU and SOC (2027 RDSS Intern)",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer---GPU-and-SOC--2027-RDSS-Intern-_JR2023628"
 },
 "f3d654bf01de428b": {
 "category": "IA & Data",
@@ -22776,6 +23972,26 @@
 "title": "Assistant.e chef.fe de projet AllPoints - Stage ( H/F/N)",
 "url": "https://jobs.smartrecruiters.com/believe/744000164794020"
 },
+"fab771372cbbb128": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "fab771372cbbb128",
+"key": "/job/China-Shanghai/AI-Computing-Software-Development-Intern---2027_JR2026164",
+"level": "B",
+"location": "2 Locations",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "AI Computing Software Development Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/AI-Computing-Software-Development-Intern---2027_JR2026164"
+},
 "fabfdfb5101b8f6b": {
 "category": "SaaS B2B",
 "company": "Cisco",
@@ -23208,6 +24424,26 @@
 "title": "2027 - Software Engineer Intern, Dublin - 6 Month Internship",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8258279"
 },
+"fee78ad4c779b9d2": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "fee78ad4c779b9d2",
+"key": "/job/Taiwan-Hsinchu/ASIC-Physical-Design-Intern---2027_JR2024050",
+"level": "B",
+"location": "Taiwan, Hsinchu",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Autre / NC",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "ASIC Physical Design Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/ASIC-Physical-Design-Intern---2027_JR2024050"
+},
 "fef31b62532269f6": {
 "category": "Gaming, Média & Conso",
 "closed": "2026-12-04T12:45:38+00:00",
@@ -23243,7 +24479,6 @@
 "ff46cf8277bc2425": {
 "category": "IA & Data",
 "close_checked": true,
-"closed": "2026-12-03T20:31:00+00:00",
 "company": "NVIDIA",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -23252,7 +24487,7 @@
 "key": "/job/China-Shanghai/Software-Engineer-Intern--Robotics---2027_JR2027630",
 "level": "B",
 "location": "China, Shanghai",
-"missing": 3,
+"missing": 0,
 "posted": "2026-11-01",
 "region": "Asie / Autre",
 "seed": true,
@@ -23261,6 +24496,27 @@
 "tier": "1",
 "title": "Software Engineer Intern, Robotics - 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineer-Intern--Robotics---2027_JR2027630"
+},
+"ff5ba6017a2b5214": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-06T11:01:05+00:00",
+"hq": "Santa Clara",
+"id": "ff5ba6017a2b5214",
+"key": "/job/China-Shanghai/Power-Analysis-and-Optimization-Intern---2027_JR2025535",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-06",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Power Analysis and Optimization Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Power-Analysis-and-Optimization-Intern---2027_JR2025535"
 },
 "ff6f73c43cfe21ce": {
 "category": "Marketplace & E-commerce",
@@ -23328,7 +24584,7 @@
 },
 "last_deep": "2026-12-06T10:45:43+00:00",
 "last_digest": "2026-12-06",
-"last_full": "2026-12-06T10:45:43+00:00",
+"last_full": "2026-12-06T11:01:05+00:00",
 "schema": 1,
 "site_v": 2,
 "sources": {
@@ -23336,7 +24592,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 43,
 "raw": 41
 },
@@ -23344,7 +24600,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 7,
 "raw": 7
 },
@@ -23352,17 +24608,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 14,
 "raw": 12
 },
 "Adobe#workday#adobe.wd5/external_experienced": {
-"cooldown_until": "2026-12-06T10:56:39+00:00",
-"error": "HTTPError: HTTP Error 429: Too Many Requests",
+"error": null,
 "ever_ok": true,
-"fail_since": "2026-12-06T09:30:53+00:00",
-"fails": 6,
-"last_ok": "2026-12-06T09:15:38+00:00",
+"fails": 0,
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 280,
 "raw": 277
 },
@@ -23370,7 +24624,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 251,
 "raw": 247
 },
@@ -23378,7 +24632,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -23386,7 +24640,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 191,
 "raw": 191
 },
@@ -23394,7 +24648,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 95,
 "raw": 94
 },
@@ -23402,7 +24656,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 519,
 "raw": 519
 },
@@ -23410,7 +24664,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -23418,7 +24672,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 14,
 "raw": 14
 },
@@ -23426,7 +24680,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 145,
 "raw": 143
 },
@@ -23434,7 +24688,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -23442,7 +24696,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 27,
 "raw": 26
 },
@@ -23450,7 +24704,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 44,
 "raw": 42
 },
@@ -23458,7 +24712,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 35,
 "raw": 35
 },
@@ -23466,7 +24720,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 248,
 "raw": 248
 },
@@ -23474,7 +24728,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -23482,7 +24736,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 668,
 "raw": 667
 },
@@ -23490,7 +24744,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -23498,7 +24752,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 23,
 "raw": 23
 },
@@ -23506,7 +24760,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 30,
 "raw": 30
 },
@@ -23514,7 +24768,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 22,
 "raw": 17
 },
@@ -23522,7 +24776,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 28,
 "raw": 28
 },
@@ -23530,7 +24784,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 40,
 "raw": 26
 },
@@ -23538,7 +24792,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 9,
 "raw": 9
 },
@@ -23546,7 +24800,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 21,
 "raw": 21
 },
@@ -23554,7 +24808,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 17,
 "raw": 14
 },
@@ -23562,7 +24816,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 17,
 "raw": 16
 },
@@ -23570,7 +24824,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -23578,7 +24832,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 35,
 "raw": 35
 },
@@ -23586,7 +24840,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 256,
 "raw": 234
 },
@@ -23594,7 +24848,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 166,
 "raw": 165
 },
@@ -23602,7 +24856,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -23615,13 +24869,13 @@
 "last_ok": "2026-12-06T08:45:38+00:00",
 "max_raw": 1418,
 "raw": 1402,
-"suspect": 2
+"suspect": 3
 },
 "Cloudflare#greenhouse#cloudflare": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 552,
 "raw": 539
 },
@@ -23629,7 +24883,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 119,
 "raw": 113
 },
@@ -23637,7 +24891,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 48,
 "raw": 48
 },
@@ -23645,7 +24899,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 29,
 "raw": 28
 },
@@ -23653,7 +24907,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 16,
 "raw": 16
 },
@@ -23661,7 +24915,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 887,
 "raw": 846
 },
@@ -23669,7 +24923,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 392,
 "raw": 392
 },
@@ -23677,7 +24931,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -23685,7 +24939,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 10,
 "raw": 9
 },
@@ -23693,7 +24947,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -23701,7 +24955,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 15,
 "raw": 9
 },
@@ -23709,7 +24963,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 790,
 "raw": 784
 },
@@ -23717,7 +24971,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 7,
 "raw": 4
 },
@@ -23725,7 +24979,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 4,
 "raw": 2
 },
@@ -23733,7 +24987,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 146,
 "raw": 137
 },
@@ -23741,7 +24995,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 42,
 "raw": 41
 },
@@ -23749,7 +25003,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 78,
 "raw": 78
 },
@@ -23757,7 +25011,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 34,
 "raw": 34
 },
@@ -23765,7 +25019,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 181,
 "raw": 180
 },
@@ -23773,7 +25027,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 30,
 "raw": 28
 },
@@ -23781,7 +25035,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 29,
 "raw": 29
 },
@@ -23789,7 +25043,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -23797,7 +25051,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 374,
 "raw": 366
 },
@@ -23805,7 +25059,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 107,
 "raw": 95
 },
@@ -23813,7 +25067,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 65,
 "raw": 62
 },
@@ -23821,7 +25075,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 19,
 "raw": 18
 },
@@ -23829,7 +25083,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 137,
 "raw": 132
 },
@@ -23837,7 +25091,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -23845,7 +25099,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -23853,7 +25107,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -23861,7 +25115,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 21,
 "raw": 21
 },
@@ -23869,7 +25123,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 118,
 "raw": 116
 },
@@ -23877,7 +25131,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 22,
 "raw": 21
 },
@@ -23885,7 +25139,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 89,
 "raw": 89
 },
@@ -23893,7 +25147,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 80,
 "raw": 76
 },
@@ -23901,7 +25155,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -23909,7 +25163,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 15,
 "raw": 11
 },
@@ -23917,7 +25171,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 28,
 "raw": 27
 },
@@ -23925,7 +25179,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 379,
 "raw": 366
 },
@@ -23933,7 +25187,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 31,
 "raw": 31
 },
@@ -23941,7 +25195,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 177,
 "raw": 173
 },
@@ -23949,7 +25203,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -23957,7 +25211,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -23965,7 +25219,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 10,
 "raw": 9
 },
@@ -23973,7 +25227,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 26,
 "raw": 25
 },
@@ -23981,7 +25235,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 9,
 "raw": 9
 },
@@ -23989,7 +25243,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 10,
 "raw": 9
 },
@@ -23997,7 +25251,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 132,
 "raw": 130
 },
@@ -24005,7 +25259,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 35,
 "raw": 34
 },
@@ -24013,7 +25267,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -24021,7 +25275,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 19,
 "raw": 19
 },
@@ -24029,7 +25283,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 18,
 "raw": 18
 },
@@ -24037,7 +25291,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 336,
 "raw": 322
 },
@@ -24045,7 +25299,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 3,
 "raw": 3
 },
@@ -24053,7 +25307,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 14,
 "raw": 14
 },
@@ -24061,7 +25315,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -24069,7 +25323,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 85,
 "raw": 81
 },
@@ -24077,7 +25331,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 77,
 "raw": 72
 },
@@ -24085,7 +25339,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 4,
 "raw": 4
 },
@@ -24093,7 +25347,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 34,
 "raw": 29
 },
@@ -24101,7 +25355,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 16,
 "raw": 15
 },
@@ -24109,7 +25363,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 18,
 "raw": 18
 },
@@ -24117,7 +25371,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 9,
 "raw": 9
 },
@@ -24125,7 +25379,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 25,
 "raw": 23
 },
@@ -24133,7 +25387,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 14,
 "raw": 13
 },
@@ -24141,7 +25395,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 21,
 "raw": 21
 },
@@ -24149,7 +25403,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 288,
 "raw": 288
 },
@@ -24157,7 +25411,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 49,
 "raw": 44
 },
@@ -24165,7 +25419,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 434,
 "raw": 432
 },
@@ -24173,7 +25427,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 66,
 "raw": 66
 },
@@ -24181,7 +25435,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 21,
 "raw": 21
 },
@@ -24189,7 +25443,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 8,
 "raw": 7
 },
@@ -24197,27 +25451,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 28,
 "raw": 27
 },
 "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite": {
-"alerted": "2026-12-06T10:31:55+00:00",
-"cooldown_until": "2026-12-06T10:56:39+00:00",
-"error": "HTTPError: HTTP Error 429: Too Many Requests",
+"error": null,
 "ever_ok": true,
-"fail_since": "2026-12-05T10:30:55+00:00",
-"fails": 94,
-"last_ok": "2026-12-05T09:45:38+00:00",
+"fails": 0,
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 2000,
-"raw": 2000,
-"suspect": 6
+"raw": 622
 },
 "Nabla#ashby#nabla": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 10,
 "raw": 9
 },
@@ -24225,7 +25475,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 180,
 "raw": 177
 },
@@ -24233,7 +25483,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 369,
 "raw": 358
 },
@@ -24241,7 +25491,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 886,
 "raw": 884
 },
@@ -24249,7 +25499,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -24257,7 +25507,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 9,
 "raw": 9
 },
@@ -24265,7 +25515,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 34,
 "raw": 31
 },
@@ -24273,17 +25523,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 10,
 "raw": 10
 },
 "PayPal#workday#paypal.wd1/jobs": {
-"cooldown_until": "2026-12-06T10:56:39+00:00",
-"error": "HTTPError: HTTP Error 429: Too Many Requests",
+"error": null,
 "ever_ok": true,
-"fail_since": "2026-12-06T09:30:53+00:00",
-"fails": 6,
-"last_ok": "2026-12-06T09:15:38+00:00",
+"fails": 0,
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 416,
 "raw": 308
 },
@@ -24291,7 +25539,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -24299,7 +25547,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 12,
 "raw": 10
 },
@@ -24307,7 +25555,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 210,
 "raw": 210
 },
@@ -24315,7 +25563,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 148,
 "raw": 143
 },
@@ -24323,7 +25571,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 9,
 "raw": 9
 },
@@ -24331,7 +25579,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 130,
 "raw": 124
 },
@@ -24339,7 +25587,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 157,
 "raw": 145
 },
@@ -24347,7 +25595,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 7,
 "raw": 7
 },
@@ -24355,7 +25603,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 24,
 "raw": 19
 },
@@ -24363,7 +25611,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 4,
 "raw": 4
 },
@@ -24371,7 +25619,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 3,
 "raw": 3
 },
@@ -24379,7 +25627,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 22,
 "raw": 20
 },
@@ -24387,7 +25635,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 69,
 "raw": 60
 },
@@ -24395,7 +25643,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 18,
 "raw": 15
 },
@@ -24403,7 +25651,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 19,
 "raw": 18
 },
@@ -24413,13 +25661,14 @@
 "fails": 0,
 "last_ok": "2026-12-06T10:45:43+00:00",
 "max_raw": 1559,
-"raw": 1520
+"raw": 1520,
+"suspect": 1
 },
 "Satispay#ashby#satispay": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 80,
 "raw": 79
 },
@@ -24427,7 +25676,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 163,
 "raw": 160
 },
@@ -24435,7 +25684,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 37,
 "raw": 35
 },
@@ -24444,7 +25693,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 956,
 "raw": 0,
 "zero_since": "2026-12-03T17:15:40+00:00"
@@ -24453,7 +25702,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -24461,7 +25710,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 14,
 "raw": 14
 },
@@ -24469,7 +25718,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 32,
 "raw": 30
 },
@@ -24477,7 +25726,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -24485,7 +25734,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 38,
 "raw": 36
 },
@@ -24493,7 +25742,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 401,
 "raw": 399
 },
@@ -24501,7 +25750,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -24509,7 +25758,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -24517,7 +25766,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 110,
 "raw": 110
 },
@@ -24525,7 +25774,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 23,
 "raw": 18
 },
@@ -24533,7 +25782,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 765,
 "raw": 750
 },
@@ -24541,7 +25790,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 356,
 "raw": 355
 },
@@ -24549,7 +25798,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -24557,7 +25806,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 13,
 "raw": 13
 },
@@ -24565,7 +25814,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 32,
 "raw": 32
 },
@@ -24573,7 +25822,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -24581,7 +25830,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 23,
 "raw": 23
 },
@@ -24589,7 +25838,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 22,
 "raw": 21
 },
@@ -24597,7 +25846,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 7,
 "raw": 7
 },
@@ -24605,7 +25854,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 10,
 "raw": 9
 },
@@ -24613,7 +25862,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 61,
 "raw": 55
 },
@@ -24621,7 +25870,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -24629,7 +25878,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 116,
 "raw": 103
 },
@@ -24637,7 +25886,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 240,
 "raw": 238
 },
@@ -24645,7 +25894,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 1,
 "raw": 0
 },
@@ -24653,7 +25902,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 9,
 "raw": 9
 },
@@ -24661,7 +25910,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 43,
 "raw": 43
 },
@@ -24669,7 +25918,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 12,
 "raw": 11
 },
@@ -24677,7 +25926,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 10,
 "raw": 9
 },
@@ -24685,7 +25934,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 108,
 "raw": 105
 },
@@ -24693,7 +25942,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -24701,7 +25950,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -24709,7 +25958,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 153,
 "raw": 146
 },
@@ -24717,7 +25966,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 409,
 "raw": 399
 },
@@ -24725,16 +25974,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 35,
 "raw": 35
 },
 "Workday#workday#workday.wd5/Workday": {
-"cooldown_until": "2026-12-06T10:56:39+00:00",
+"cooldown_until": "2026-12-06T11:11:51+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-06T09:30:53+00:00",
-"fails": 6,
+"fails": 7,
 "last_ok": "2026-12-06T09:15:38+00:00",
 "max_raw": 356,
 "raw": 347
@@ -24743,7 +25992,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -24751,7 +26000,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 13,
 "raw": 13
 },
@@ -24759,7 +26008,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 21,
 "raw": 19
 },
@@ -24767,7 +26016,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 7,
 "raw": 7
 },
@@ -24775,7 +26024,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -24783,7 +26032,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -24791,7 +26040,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-06T10:45:43+00:00",
+"last_ok": "2026-12-06T11:01:05+00:00",
 "max_raw": 90,
 "raw": 87
 }
