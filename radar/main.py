@@ -158,7 +158,7 @@ def scan(force=None):
     names = {c["name"] for c in companies}
     for k in [k for k, a in state.get("auto_sources", {}).items() if a["name"] not in names]:
         del state["auto_sources"][k]
-    active = []
+    active, wd_ready = [], []
     for r in rows:
         if deep and r["source"] == "oracle":
             r["deep"] = True
@@ -167,8 +167,13 @@ def scan(force=None):
         s = state["sources"].get(skey(r), {})
         if s.get("cooldown_until", "") > now:  # backing off after an anti-robot check
             continue
-        if r["source"] == "workday" and force not in ("full", "deep") and minutes_since(s.get("last_ok")) < 55 and not s.get("fails"):
-            continue  # Workday: once an hour is enough (they rate-limit GitHub's shared servers)
+        if r["source"] == "workday" and force not in ("full", "deep"):
+            wd_ready.append(r)  # Workday: one board per scan, in turn (they rate-limit GitHub's shared servers)
+            continue
+        active.append(r)
+    if wd_ready:
+        r = min(wd_ready, key=lambda r: state["sources"].get(skey(r), {}).get("last_try", ""))
+        state["sources"].setdefault(skey(r), {"fails": 0})["last_try"] = now
         active.append(r)
     print(f"Scan {mode} : {len(active)} sources")
 
@@ -253,7 +258,7 @@ def scan(force=None):
                     j["details"] = analyze(json.load(f).get("text", ""), j["title"])
         state["details_v"] = DETAILS_V
     confirm_closures(to_check, now)
-    fill_posted_dates(jobs, budget=30)  # one Workday request per offer: keep it small
+    fill_posted_dates(jobs, budget=8)  # one Workday request per offer: keep it small
     fill_details(jobs, budget=150 if full else 40, folder=OFFERS_DIR)
     if full:
         state["last_full"] = now
@@ -317,17 +322,17 @@ def fill_posted_dates(jobs, budget=300):
     if not todo:
         return
 
-    def one(j):
+    for j in todo:  # one at a time: Workday rate-limits GitHub's servers
         try:
-            return j, workday_posted(j["url"])
-        except Exception:
-            return j, None
-
-    with cf.ThreadPoolExecutor(12) as ex:
-        for j, d in ex.map(one, todo):
-            j["posted_tried"] = True
-            if d:
-                j["posted"] = d
+            time.sleep(1)
+            d = workday_posted(j["url"])
+        except Exception as e:
+            if "429" in str(e):
+                return  # try again at a later scan
+            d = None
+        j["posted_tried"] = True
+        if d:
+            j["posted"] = d
 
 
 # ------------------------------------------------------------------ messages
@@ -431,7 +436,8 @@ def health_alerts(cfg, state, companies):
             continue
         since = s.get("fail_since") if s.get("fails") else s.get("zero_since")
         why = (s.get("error") or "")[:70] if s.get("fails") else "ne renvoie plus aucune offre (site changé, ou plus aucun poste ouvert)"
-        if since and (now - iso_to_dt(since)).total_seconds() > 24 * 3600:
+        limit = 72 if "429" in (s.get("error") or "") and s.get("fails") else 24  # rate limits often clear by themselves
+        if since and (now - iso_to_dt(since)).total_seconds() > limit * 3600:
             if not s.get("alerted"):
                 broken.append((firm, why))
                 s["alerted"] = now.replace(microsecond=0).isoformat()
@@ -562,8 +568,8 @@ def stats(state, companies, out):
     def broken(s):
         if not s.get("fails"):
             return False
-        recent_429 = "429" in (s.get("error") or "") and minutes_since(s.get("fail_since")) < 24 * 60
-        return not recent_429  # a rate limit that clears within the day is not a breakdown
+        limited = "429" in (s.get("error") or "") and minutes_since(s.get("fail_since")) < 72 * 60
+        return not limited  # rate limited (works from a PC, blocked from GitHub for a while): not a breakdown
     down = sorted({c["name"] for c in readable if broken(state["sources"].get(skey(c), {}))})
     slowed = sorted({c["name"] for c in readable if state["sources"].get(skey(c), {}).get("fails") and not broken(state["sources"].get(skey(c), {}))})
     week = (datetime.now(timezone.utc) - timedelta(days=7)).isoformat()

@@ -90,7 +90,7 @@ def workday(src):
         api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
 
         def page(term, offset):
-            time.sleep(0.8)  # be gentle: Workday answers 429 when hit too fast
+            time.sleep(1.5)  # be gentle: Workday answers 429 when hit too fast
             return post_json(api, {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term})
 
         def collect(term, max_items):
