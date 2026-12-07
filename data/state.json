@@ -708,6 +708,31 @@
 "title": "Product Owner Intern",
 "url": "https://homeexchange.teamtailor.com/jobs/8700791-product-owner-intern"
 },
+"062e398cfcbe8e2b": {
+"category": "Marketplace & E-commerce",
+"company": "Veepee",
+"cycle": "Stage",
+"details": {
+"start": "2027-01",
+"team": "Customer & Ops"
+},
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Saint-Denis",
+"id": "062e398cfcbe8e2b",
+"key": "954ee146-7e58-40c6-b6da-76433b48ca59",
+"level": "A",
+"location": "Saint-Denis",
+"missing": 0,
+"posted": "2026-10-28",
+"region": "Autre / NC",
+"seed": true,
+"skey": "Veepee#lever#veepee",
+"source": "lever",
+"text_saved": true,
+"tier": "1",
+"title": "Stage - E-Merchandiser H/F/X - Janvier 2027",
+"url": "https://jobs.lever.co/veepee/954ee146-7e58-40c6-b6da-76433b48ca59"
+},
 "064da2735627c21b": {
 "category": "Marketplace & E-commerce",
 "company": "Delivery Hero",
@@ -1288,6 +1313,31 @@
 "title": "Relational Foundation Model Intern, Modern Data Stack – 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Remote/Relational-Foundation-Model-Intern--Modern-Data-Stack---2027_JR2027829"
 },
+"0a42cbfe2e2c352d": {
+"category": "Marketplace & E-commerce",
+"company": "Veepee",
+"cycle": "Stage",
+"details": {
+"start": "2027-01",
+"team": "Sales & BizDev"
+},
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Saint-Denis",
+"id": "0a42cbfe2e2c352d",
+"key": "10962e41-4863-4c01-bd3c-bb8bcef2e5d2",
+"level": "A",
+"location": "Saint-Denis",
+"missing": 0,
+"posted": "2026-10-15",
+"region": "Autre / NC",
+"seed": true,
+"skey": "Veepee#lever#veepee",
+"source": "lever",
+"text_saved": true,
+"tier": "1",
+"title": "Stage – Assistant(e) commercial(e) Pôle voyage international H/F/X - Janvier 2027",
+"url": "https://jobs.lever.co/veepee/10962e41-4863-4c01-bd3c-bb8bcef2e5d2"
+},
 "0a56d7109123e220": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -1839,6 +1889,26 @@
 "tier": "1",
 "title": "B2B Accounting - Intern (m/f/d)",
 "url": "https://deezer.teamtailor.com/jobs/8570633-b2b-accounting-intern-m-f-d"
+},
+"0eb075d4a5405bd8": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "0eb075d4a5405bd8",
+"key": "coinbase-8175453",
+"level": "B",
+"location": "Hybrid - New York, NY",
+"missing": 0,
+"posted": "2026-09-08",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "Tax Operations Intern",
+"url": "https://www.coinbase.com/careers/positions/8175453?gh_jid=8175453"
 },
 "0eb366da076c8edd": {
 "category": "IA & Data",
@@ -3143,6 +3213,26 @@
 "title": "Software Engineering Intern, AI Agent Test Development - 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--AI-Agent-Test-Development---2027_JR2027478"
 },
+"197cb7327eb0c767": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "197cb7327eb0c767",
+"key": "coinbase-8168315",
+"level": "B",
+"location": "Hybrid - San Francisco, CA",
+"missing": 0,
+"posted": "2026-09-08",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "Software Engineer Intern",
+"url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315"
+},
 "19f8a3988ad969c4": {
 "category": "Gaming, Média & Conso",
 "company": "Pinterest",
@@ -3189,6 +3279,32 @@
 "tier": "1",
 "title": "Consolidation Intern",
 "url": "https://jobs.ashbyhq.com/ledger/a2e9f3c2-10c8-4e42-8849-c470d7d1c4e1"
+},
+"1a84dc8aa406b6d9": {
+"category": "Fintech & Assurance",
+"company": "Raisin",
+"cycle": "Stage",
+"details": {
+"remote": "Hybride (rythme non précisé)",
+"team": "Strategy & BizOps"
+},
+"details_tried": true,
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Berlin",
+"id": "1a84dc8aa406b6d9",
+"key": "raisin-4953669101",
+"level": "A",
+"location": "Berlin, Berlin, Germany",
+"missing": 0,
+"posted": "2026-09-25",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Raisin#greenhouse#raisin",
+"source": "greenhouse",
+"text_saved": true,
+"tier": "2",
+"title": "Working Student - Business Analyst, Growth & Operations (m/f/d) – Dutch Market",
+"url": "https://job-boards.eu.greenhouse.io/raisin/jobs/4953669101"
 },
 "1a8dd5e776200502": {
 "category": "Marketplace & E-commerce",
@@ -3626,6 +3742,26 @@
 "title": "Intern Brands Ads Global HQ",
 "url": "https://jobs.smartrecruiters.com/deliveryhero/744000156554419"
 },
+"1e373cbdec035fe2": {
+"category": "Marketplace & E-commerce",
+"company": "Deliveroo",
+"cycle": "Summer",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "London",
+"id": "1e373cbdec035fe2",
+"key": "deliveroo-8398982",
+"level": "B",
+"location": "London, United Kingdom - Deliveroo",
+"missing": 0,
+"posted": "2026-11-19",
+"region": "London / UK",
+"seed": true,
+"skey": "Deliveroo#greenhouse#deliveroo",
+"source": "greenhouse",
+"tier": "1",
+"title": "Software Engineering Summer Internship 2027 (London)",
+"url": "https://job-boards.greenhouse.io/deliveroo/jobs/8398982"
+},
 "1e78fe9f9f25595c": {
 "category": "SaaS B2B",
 "close_checked": true,
@@ -3698,6 +3834,34 @@
 "tier": "1",
 "title": "Operations Human Resources Partner Intern (6 Months) - 2027",
 "url": "https://www.amazon.jobs/en/jobs/10572027/operations-human-resources-partner-intern-6-months-2027"
+},
+"1f18808930eed627": {
+"category": "Marketplace & E-commerce",
+"company": "Wolt",
+"cycle": "Stage",
+"details": {
+"study": [
+"dernière année"
+],
+"team": "Sales & BizDev"
+},
+"details_tried": true,
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Helsinki",
+"id": "1f18808930eed627",
+"key": "wolt-8405424",
+"level": "A",
+"location": "Berlin, Germany",
+"missing": 0,
+"posted": "2026-11-20",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Wolt#greenhouse#wolt",
+"source": "greenhouse",
+"text_saved": true,
+"tier": "2",
+"title": "Intern Merchant Account Management ENT",
+"url": "https://job-boards.greenhouse.io/wolt/jobs/8405424"
 },
 "1f18bd6909b11ca9": {
 "category": "IA & Data",
@@ -4173,6 +4337,32 @@
 "tier": "2",
 "title": "Software Engineer Intern",
 "url": "https://jobs.lever.co/bigblue/e1b64777-c220-4e9d-b5cc-32ce4863a0b2"
+},
+"22f219b3a0a8249b": {
+"category": "Fintech & Assurance",
+"company": "Raisin",
+"cycle": "Stage",
+"details": {
+"remote": "Hybride (rythme non précisé)",
+"team": "Customer & Ops"
+},
+"details_tried": true,
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Berlin",
+"id": "22f219b3a0a8249b",
+"key": "raisin-4987560101",
+"level": "A",
+"location": "Berlin, Berlin, Germany",
+"missing": 0,
+"posted": "2026-09-29",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Raisin#greenhouse#raisin",
+"source": "greenhouse",
+"text_saved": true,
+"tier": "2",
+"title": "Working Student Deposit Operations (m/f/d)",
+"url": "https://job-boards.eu.greenhouse.io/raisin/jobs/4987560101"
 },
 "242c185a2409a854": {
 "category": "SaaS B2B",
@@ -4873,6 +5063,32 @@
 "tier": "1",
 "title": "Software Engineering Intern (2027 Start) - Belgrade",
 "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002"
+},
+"2ac5492fdf098b1e": {
+"category": "Marketplace & E-commerce",
+"company": "Veepee",
+"cycle": "Stage",
+"details": {
+"documents": [
+"CV"
+],
+"team": "People & RH"
+},
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Saint-Denis",
+"id": "2ac5492fdf098b1e",
+"key": "8541c79a-10ae-4268-b47c-8fad60bf2768",
+"level": "B",
+"location": "Saint-Denis",
+"missing": 0,
+"posted": "2026-10-14",
+"region": "Autre / NC",
+"seed": true,
+"skey": "Veepee#lever#veepee",
+"source": "lever",
+"tier": "1",
+"title": "Stage - Chargé(e) de Recrutement & Projet RH (H/F/X)",
+"url": "https://jobs.lever.co/veepee/8541c79a-10ae-4268-b47c-8fad60bf2768"
 },
 "2afd58c2c629b3bd": {
 "category": "Gaming, Média & Conso",
@@ -5691,6 +5907,35 @@
 "title": "Retail Vendor Manager Intern GBR",
 "url": "https://www.amazon.jobs/en/jobs/10560398/retail-vendor-manager-intern-gbr"
 },
+"34512578077dbc4b": {
+"category": "Fintech & Assurance",
+"company": "Raisin",
+"cycle": "Stage",
+"details": {
+"languages": [
+"allemand"
+],
+"remote": "Hybride (rythme non précisé)",
+"team": "Marketing & Growth"
+},
+"details_tried": true,
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Berlin",
+"id": "34512578077dbc4b",
+"key": "raisin-5044829101",
+"level": "A",
+"location": "Berlin, Berlin, Germany",
+"missing": 0,
+"posted": "2026-11-24",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Raisin#greenhouse#raisin",
+"source": "greenhouse",
+"text_saved": true,
+"tier": "2",
+"title": "Intern Communications & PR (m/f/d)",
+"url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5044829101"
+},
 "3469f3f6293e5a17": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -6165,6 +6410,26 @@
 "title": "Data Center Infra Engineer - 2027 Internship, Logistics Team",
 "url": "https://www.amazon.jobs/en/jobs/10576883/data-center-infra-engineer-2027-internship-logistics-team"
 },
+"39906bdd9be5ac0a": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "39906bdd9be5ac0a",
+"key": "coinbase-8173991",
+"level": "B",
+"location": "Hybrid - New York, NY",
+"missing": 0,
+"posted": "2026-09-08",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "Accounting Intern",
+"url": "https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991"
+},
 "39a6e5e523df9cf9": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -6367,6 +6632,80 @@
 "tier": "1",
 "title": " Construction Manager Intern (6 months) - 2027",
 "url": "https://www.amazon.jobs/en/jobs/10553696/construction-manager-intern-6-months-2027"
+},
+"3bac06bf36640e8f": {
+"category": "Fintech & Assurance",
+"company": "Wakam",
+"cycle": "Stage 6 mois",
+"details": {
+"country": "France",
+"duration": "6 mois",
+"study": [
+"1re année"
+],
+"team": "Sales & BizDev"
+},
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Paris",
+"id": "3bac06bf36640e8f",
+"key": "705fb269-ad87-417b-ae04-0e783ef83abb",
+"level": "B",
+"location": "Paris, France",
+"missing": 0,
+"posted": "2026-09-07",
+"region": "Paris / France",
+"seed": true,
+"skey": "Wakam#teamtailor#wakam",
+"source": "teamtailor",
+"tier": "2",
+"title": "Corporate Legal Intern — 6-Month Internship",
+"url": "https://careers.wakam.com/jobs/8334290-corporate-legal-intern-6-month-internship"
+},
+"3bbbb91e2a9a2329": {
+"category": "Fintech & Assurance",
+"company": "Raisin",
+"cycle": "Stage",
+"details": {
+"remote": "Hybride (rythme non précisé)",
+"team": "Strategy & BizOps"
+},
+"details_tried": true,
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Berlin",
+"id": "3bbbb91e2a9a2329",
+"key": "raisin-5054820101",
+"level": "B",
+"location": "Berlin, Berlin, Germany",
+"missing": 0,
+"posted": "2026-11-30",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Raisin#greenhouse#raisin",
+"source": "greenhouse",
+"text_saved": true,
+"tier": "2",
+"title": "Intern Bank Intelligence (m/f/d)",
+"url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5054820101"
+},
+"3c3d19e7f384afd9": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "3c3d19e7f384afd9",
+"key": "coinbase-8221241",
+"level": "B",
+"location": "Hybrid - New York, NY",
+"missing": 0,
+"posted": "2026-09-21",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "Tax Information Reporting Intern",
+"url": "https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241"
 },
 "3d62c642c255ae36": {
 "category": "Marketplace & E-commerce",
@@ -8385,6 +8724,26 @@
 "title": "Credit & Collections Intern",
 "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/Credit---Collections-Intern_JR366260"
 },
+"4e195fe73ad7729f": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "4e195fe73ad7729f",
+"key": "coinbase-8175510",
+"level": "B",
+"location": "Hybrid - New York, NY",
+"missing": 0,
+"posted": "2026-10-09",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "Forward Deployed Engineer Intern (HR Technology)",
+"url": "https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510"
+},
 "4e50893f7a3b1f56": {
 "category": "IA & Data",
 "company": "NVIDIA",
@@ -8405,6 +8764,26 @@
 "tier": "1",
 "title": "AI Infra Development Intern - 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/AI-Infra-Development-Intern---2027_JR2026402"
+},
+"4e5f5967927f5522": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "4e5f5967927f5522",
+"key": "coinbase-8187551",
+"level": "B",
+"location": "Hybrid - New York, NY",
+"missing": 0,
+"posted": "2026-09-08",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "Sales Intern",
+"url": "https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551"
 },
 "4eb31644d2e04150": {
 "category": "Marketplace & E-commerce",
@@ -9302,6 +9681,26 @@
 "title": "Category Management Intern",
 "url": "https://jobs.smartrecruiters.com/deliveryhero/744000162312919"
 },
+"5a185a2d39653e73": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "5a185a2d39653e73",
+"key": "coinbase-8168322",
+"level": "B",
+"location": "Hybrid - San Francisco, CA",
+"missing": 0,
+"posted": "2026-09-08",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "Associate Product Manager Intern",
+"url": "https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322"
+},
 "5a4649cb83184260": {
 "category": "IA & Data",
 "company": "NVIDIA",
@@ -9324,6 +9723,7 @@
 },
 "5a51eaa1113f624c": {
 "category": "HealthTech",
+"closed": "2026-12-07T17:45:39+00:00",
 "company": "Doctolib",
 "cycle": "Stage",
 "details": {
@@ -10682,6 +11082,32 @@
 "title": "Stage 2027 - IA/ML Engineer 50% R&D 50% Produit - Statistiques Bayésiennes",
 "url": "https://jobs.lever.co/ekimetrics/a728950b-e131-442f-98d2-7a527dd1b82b"
 },
+"65513ea14b1b6532": {
+"category": "Marketplace & E-commerce",
+"company": "Veepee",
+"cycle": "Stage",
+"details": {
+"pay": "800Euro/month",
+"remote": "Hybride (rythme non précisé)",
+"team": "Customer & Ops"
+},
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Saint-Denis",
+"id": "65513ea14b1b6532",
+"key": "b6c86376-e132-47ad-be2c-c5ebcd435e32",
+"level": "A",
+"location": "Milan",
+"missing": 0,
+"posted": "2026-11-17",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Veepee#lever#veepee",
+"source": "lever",
+"text_saved": true,
+"tier": "1",
+"title": "E-Merchandiser - Internship",
+"url": "https://jobs.lever.co/veepee/b6c86376-e132-47ad-be2c-c5ebcd435e32"
+},
 "657be290359e855d": {
 "category": "SaaS B2B",
 "closed": "2026-12-04T18:30:55+00:00",
@@ -10948,6 +11374,26 @@
 "title": "Business Developer Partenariats - Stage",
 "url": "https://careers.ornikar.com/jobs/8844936-business-developer-partenariats-stage"
 },
+"67dc371c0b271ce0": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "67dc371c0b271ce0",
+"key": "coinbase-8221238",
+"level": "B",
+"location": "Hybrid - New York, NY",
+"missing": 0,
+"posted": "2026-09-21",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "Internal Audit Analytics Intern",
+"url": "https://www.coinbase.com/careers/positions/8221238?gh_jid=8221238"
+},
 "6831c694d2d6e870": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -11097,6 +11543,26 @@
 "tier": "1",
 "title": "Mixed Signal Design Verification Engineer (RDSS Intern)",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Verification-Engineer--RDSS-Intern-_JR2030816"
+},
+"68c444a5ba08cd36": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "68c444a5ba08cd36",
+"key": "coinbase-8175339",
+"level": "B",
+"location": "Hybrid - San Francisco, CA",
+"missing": 0,
+"posted": "2026-09-08",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "Product Design Intern",
+"url": "https://www.coinbase.com/careers/positions/8175339?gh_jid=8175339"
 },
 "68dce98a88a94d6f": {
 "category": "Marketplace & E-commerce",
@@ -11791,6 +12257,26 @@
 "tier": "1",
 "title": "2027 Intern - AI & Architecture",
 "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998"
+},
+"715975ee9fbce7f4": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "715975ee9fbce7f4",
+"key": "coinbase-8376084",
+"level": "B",
+"location": "Hybrid - New York, NY",
+"missing": 0,
+"posted": "2026-11-10",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "Strategic Sourcing Intern",
+"url": "https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084"
 },
 "72017a80e303d11a": {
 "category": "IA & Data",
@@ -12702,6 +13188,31 @@
 "title": "Product Design Intern (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9"
 },
+"7a658864035b7e68": {
+"category": "Marketplace & E-commerce",
+"company": "Veepee",
+"cycle": "Stage",
+"details": {
+"start": "2027-01",
+"team": "Marketing & Growth"
+},
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Saint-Denis",
+"id": "7a658864035b7e68",
+"key": "7abf8a79-9c0a-48a9-8f1c-3755b0153440",
+"level": "A",
+"location": "Saint-Denis",
+"missing": 0,
+"posted": "2026-10-14",
+"region": "Autre / NC",
+"seed": true,
+"skey": "Veepee#lever#veepee",
+"source": "lever",
+"text_saved": true,
+"tier": "1",
+"title": "Stage -Chargé de contenu e-commerce Secteur voyage - H/F/X - Janvier 2027",
+"url": "https://jobs.lever.co/veepee/7abf8a79-9c0a-48a9-8f1c-3755b0153440"
+},
 "7a7bdd944feaf526": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -13159,6 +13670,32 @@
 "title": "Forward Deployed Engineer Intern",
 "url": "https://jobs.lever.co/brevo/68d1927e-c983-49e3-8f17-ac2576dcb5ae"
 },
+"80dcb2238ba5029c": {
+"category": "Marketplace & E-commerce",
+"company": "Wolt",
+"cycle": "Stage",
+"details": {
+"country": "Allemagne",
+"team": "People & RH"
+},
+"details_tried": true,
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Helsinki",
+"id": "80dcb2238ba5029c",
+"key": "wolt-8395841",
+"level": "B",
+"location": "Berlin, Germany",
+"missing": 0,
+"posted": "2026-11-18",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Wolt#greenhouse#wolt",
+"source": "greenhouse",
+"text_saved": true,
+"tier": "2",
+"title": "People Associate - Working Student",
+"url": "https://job-boards.greenhouse.io/wolt/jobs/8395841"
+},
 "8138057e99e56aeb": {
 "category": "IA & Data",
 "company": "NVIDIA",
@@ -13372,6 +13909,58 @@
 "tier": "2",
 "title": "Stage - Analyste opérations et performance",
 "url": "https://jobs.indy.fr/jobs/7466838-stage-analyste-operations-et-performance"
+},
+"8442b7bb25017d27": {
+"category": "Marketplace & E-commerce",
+"company": "Veepee",
+"cycle": "Stage",
+"details": {
+"duration": "6 mois",
+"start": "2027-01",
+"team": "Sales & BizDev"
+},
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Saint-Denis",
+"id": "8442b7bb25017d27",
+"key": "b027cc23-6022-4ac7-9f8a-89ed9d6cdc17",
+"level": "A",
+"location": "Saint-Denis",
+"missing": 0,
+"posted": "2026-10-12",
+"region": "Autre / NC",
+"seed": true,
+"skey": "Veepee#lever#veepee",
+"source": "lever",
+"text_saved": true,
+"tier": "1",
+"title": "Stage - Account Manager - Secteur Beauté - H/F/X - Janvier 2027",
+"url": "https://jobs.lever.co/veepee/b027cc23-6022-4ac7-9f8a-89ed9d6cdc17"
+},
+"84621d623714d1f4": {
+"category": "Marketplace & E-commerce",
+"company": "Veepee",
+"cycle": "Stage",
+"details": {
+"pay": "800Euro/month",
+"remote": "Hybride (rythme non précisé)",
+"team": "Sales & BizDev"
+},
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Saint-Denis",
+"id": "84621d623714d1f4",
+"key": "05fec099-decc-41b7-a24a-2b6f6b1138ca",
+"level": "A",
+"location": "Milan",
+"missing": 0,
+"posted": "2026-11-27",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Veepee#lever#veepee",
+"source": "lever",
+"text_saved": true,
+"tier": "1",
+"title": "Sales Analyst & Support - KUA - Internship",
+"url": "https://jobs.lever.co/veepee/05fec099-decc-41b7-a24a-2b6f6b1138ca"
 },
 "84623904db9f3ea0": {
 "category": "Deeptech & Hardware",
@@ -14431,6 +15020,35 @@
 "title": "PCIe Design Verification Intern - Summer 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-TX-Austin/PCIe-Design-Verification-Intern---Summer-2027_JR2026708"
 },
+"8f21562110d564d5": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"details": {
+"country": "États-Unis",
+"duration": "12 sem.",
+"remote": "Hybride (rythme non précisé)",
+"start": "2027-06",
+"team": "Strategy & BizOps"
+},
+"details_tried": true,
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "8f21562110d564d5",
+"key": "coinbase-8175447",
+"level": "B",
+"location": "Hybrid - New York, NY",
+"missing": 0,
+"posted": "2026-09-08",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"text_saved": true,
+"tier": "2",
+"title": "Payment Risk Intern",
+"url": "https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447"
+},
 "9048f4781d52108e": {
 "category": "HealthTech",
 "company": "Alan",
@@ -14761,6 +15379,61 @@
 "title": "Program Manager Intern (12 months) - FY27",
 "url": "https://www.amazon.jobs/en/jobs/10557414/program-manager-intern-12-months-fy27"
 },
+"953856aa52376d0a": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "953856aa52376d0a",
+"key": "coinbase-8175471",
+"level": "B",
+"location": "Hybrid - New York, NY",
+"missing": 0,
+"posted": "2026-09-08",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "Analytics Engineer Intern",
+"url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471"
+},
+"95b5999318ff4b2f": {
+"category": "Marketplace & E-commerce",
+"company": "HelloFresh",
+"cycle": "Stage",
+"details": {
+"documents": [
+"CV",
+"Lettre de motivation"
+],
+"study": [
+"césure / gap year"
+],
+"team": "Strategy & BizOps",
+"tests": [
+"Case study"
+]
+},
+"details_tried": true,
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Berlin",
+"id": "95b5999318ff4b2f",
+"key": "hellofresh-7741137",
+"level": "A",
+"location": "Paris, Paris, France",
+"missing": 0,
+"posted": "2026-03-22",
+"region": "Paris / France",
+"seed": true,
+"skey": "HelloFresh#greenhouse#hellofresh",
+"source": "greenhouse",
+"text_saved": true,
+"tier": "2",
+"title": "Delivery Operations Business Analyst Intern France et Benelux(M/F/X)",
+"url": "https://careers.hellofresh.com/global/en/job/7741137?gh_jid=7741137"
+},
 "9693fba7d38b25a2": {
 "category": "SaaS B2B",
 "company": "Pigment",
@@ -14934,6 +15607,41 @@
 "title": "Business Intelligence Engineer Intern Germany",
 "url": "https://www.amazon.jobs/en/jobs/10567688/business-intelligence-engineer-intern-germany"
 },
+"98c69cef01fb8cf9": {
+"category": "Marketplace & E-commerce",
+"company": "HelloFresh",
+"cycle": "Stage",
+"details": {
+"documents": [
+"CV",
+"Lettre de motivation"
+],
+"study": [
+"césure / gap year"
+],
+"team": "Customer & Ops",
+"tests": [
+"Case study"
+]
+},
+"details_tried": true,
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Berlin",
+"id": "98c69cef01fb8cf9",
+"key": "hellofresh-8383114",
+"level": "A",
+"location": "Paris, Paris, France",
+"missing": 0,
+"posted": "2026-11-12",
+"region": "Paris / France",
+"seed": true,
+"skey": "HelloFresh#greenhouse#hellofresh",
+"source": "greenhouse",
+"text_saved": true,
+"tier": "2",
+"title": "Product Monetization Operations intern (M/F/X) ",
+"url": "https://careers.hellofresh.com/global/en/job/8383114?gh_jid=8383114"
+},
 "991bd023083e9a86": {
 "category": "SaaS B2B",
 "company": "lemlist",
@@ -15089,6 +15797,32 @@
 "tier": "1",
 "title": "Process Improvement Specialist Intern - 2027",
 "url": "https://www.amazon.jobs/en/jobs/10555851/process-improvement-specialist-intern-2027"
+},
+"9bde1cd20fdf03cb": {
+"category": "Marketplace & E-commerce",
+"company": "HelloFresh",
+"cycle": "Stage",
+"details": {
+"remote": "Hybride (rythme non précisé)",
+"team": "Strategy & BizOps"
+},
+"details_tried": true,
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Berlin",
+"id": "9bde1cd20fdf03cb",
+"key": "hellofresh-8420636",
+"level": "B",
+"location": "Amsterdam, North Holland, Netherlands",
+"missing": 0,
+"posted": "2026-11-27",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "HelloFresh#greenhouse#hellofresh",
+"source": "greenhouse",
+"text_saved": true,
+"tier": "2",
+"title": "Culinary Intern (f/m/x)",
+"url": "https://careers.hellofresh.com/global/en/job/8420636?gh_jid=8420636"
 },
 "9be6781e9bcf501c": {
 "category": "SaaS B2B",
@@ -15693,6 +16427,31 @@
 "title": "Operations & Logistics Internship MXP5 - Castel San Giovanni",
 "url": "https://www.amazon.jobs/en/jobs/10573079/operations-logistics-internship-mxp5-castel-san-giovanni"
 },
+"a228e6c1293108d8": {
+"category": "Marketplace & E-commerce",
+"company": "Veepee",
+"cycle": "Stage",
+"details": {
+"start": "2027-01",
+"team": "Sales & BizDev"
+},
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Saint-Denis",
+"id": "a228e6c1293108d8",
+"key": "cb2f32ea-220a-4732-900e-0b162d6e1f2c",
+"level": "A",
+"location": "Saint-Denis",
+"missing": 0,
+"posted": "2026-10-19",
+"region": "Autre / NC",
+"seed": true,
+"skey": "Veepee#lever#veepee",
+"source": "lever",
+"text_saved": true,
+"tier": "1",
+"title": "Stage - Account Manager Brandsplace - Vins & Spiritueux H/F/X - Janvier 2027",
+"url": "https://jobs.lever.co/veepee/cb2f32ea-220a-4732-900e-0b162d6e1f2c"
+},
 "a24eae064cae0a32": {
 "category": "Mobilité, Énergie & Climat",
 "closed": "2026-12-07T09:45:39+00:00",
@@ -16035,6 +16794,34 @@
 "tier": "1",
 "title": "NVIDIA 2027 Internships: Mixed Signal Design",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Mixed-Signal-Design_JR2023502"
+},
+"a496d505ccfccdc1": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"details": {
+"duration": "12 sem.",
+"remote": "Hybride (rythme non précisé)",
+"start": "2027-06",
+"team": "Marketing & Growth"
+},
+"details_tried": true,
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "a496d505ccfccdc1",
+"key": "coinbase-8175556",
+"level": "B",
+"location": "Hybrid - New York, NY",
+"missing": 0,
+"posted": "2026-09-08",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"text_saved": true,
+"tier": "2",
+"title": "Policy Intern",
+"url": "https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556"
 },
 "a5cac2bab2557aeb": {
 "category": "IA & Data",
@@ -16870,6 +17657,31 @@
 "tier": "1",
 "title": "Machine Learning Research Intern (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/scaleai/jobs/4735665005"
+},
+"adcf538bdbeb3fb6": {
+"category": "Marketplace & E-commerce",
+"company": "Veepee",
+"cycle": "Stage",
+"details": {
+"start": "2027-01",
+"team": "Marketing & Growth"
+},
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Saint-Denis",
+"id": "adcf538bdbeb3fb6",
+"key": "51a6f219-f1fa-45f8-9b10-4a443c7077fa",
+"level": "A",
+"location": "Saint-Denis",
+"missing": 0,
+"posted": "2026-10-08",
+"region": "Autre / NC",
+"seed": true,
+"skey": "Veepee#lever#veepee",
+"source": "lever",
+"text_saved": true,
+"tier": "1",
+"title": "Stage -Chargé(e) de projet Trade Marketing H/F/X - Janvier 2027",
+"url": "https://jobs.lever.co/veepee/51a6f219-f1fa-45f8-9b10-4a443c7077fa"
 },
 "add83e51e5ee7d01": {
 "category": "Marketplace & E-commerce",
@@ -18205,6 +19017,30 @@
 "title": "Image and Data Processing Libraries Intern",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026517"
 },
+"b9e71473c19adc4e": {
+"category": "Marketplace & E-commerce",
+"company": "Veepee",
+"cycle": "Stage",
+"details": {
+"start": "2027-01",
+"team": "Strategy & BizOps"
+},
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Saint-Denis",
+"id": "b9e71473c19adc4e",
+"key": "8b71e60f-7032-48b1-a325-f3d1c660c0d0",
+"level": "B",
+"location": "Saint-Denis",
+"missing": 0,
+"posted": "2026-10-15",
+"region": "Autre / NC",
+"seed": true,
+"skey": "Veepee#lever#veepee",
+"source": "lever",
+"tier": "1",
+"title": "Stage - Data Scientist - H/F/X - Janvier 2027",
+"url": "https://jobs.lever.co/veepee/8b71e60f-7032-48b1-a325-f3d1c660c0d0"
+},
 "b9eb8bcb4c28ea6d": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -18881,6 +19717,34 @@
 "title": "Forward Deployed Solution Engineer Intern (Masters Summer 2027)",
 "url": "https://jobs.smartrecruiters.com/servicenow/744000161936020"
 },
+"c0e1992b01eb221c": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"details": {
+"duration": "12 sem.",
+"remote": "Hybride (rythme non précisé)",
+"start": "2027-06",
+"team": "People & RH"
+},
+"details_tried": true,
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "c0e1992b01eb221c",
+"key": "coinbase-8175363",
+"level": "B",
+"location": "Hybrid - New York, NY",
+"missing": 0,
+"posted": "2026-09-08",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"text_saved": true,
+"tier": "2",
+"title": "Acceleration Programs Intern",
+"url": "https://www.coinbase.com/careers/positions/8175363?gh_jid=8175363"
+},
 "c127d70653cd026d": {
 "category": "SaaS B2B",
 "close_checked": true,
@@ -19042,6 +19906,26 @@
 "tier": "1",
 "title": "Software Engineer Intern - Fullstack (x/f/m) - Amsterdam",
 "url": "https://jobs.ashbyhq.com/doctolib/f3605428-4d4f-414c-88d1-787b55518e1c"
+},
+"c2895fc635b5a744": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "c2895fc635b5a744",
+"key": "coinbase-8175432",
+"level": "B",
+"location": "Hybrid - New York, NY",
+"missing": 0,
+"posted": "2026-09-08",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "Internal Audit Intern",
+"url": "https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432"
 },
 "c3587d6a3327f1ca": {
 "category": "Marketplace & E-commerce",
@@ -19364,6 +20248,26 @@
 "title": "Intern, Futureforce University Recruiting",
 "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Intern--Futureforce-University-Recruiting_JR368628"
 },
+"c959d7b341ce68b0": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "c959d7b341ce68b0",
+"key": "coinbase-8175517",
+"level": "B",
+"location": "Hybrid - New York, NY",
+"missing": 0,
+"posted": "2026-09-08",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "People Analytics Intern",
+"url": "https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517"
+},
 "c99fdf36ae6af374": {
 "category": "Gaming, Média & Conso",
 "company": "Pinterest",
@@ -19498,6 +20402,33 @@
 "tier": "1",
 "title": "Partnerships Enablement Intern",
 "url": "https://careers.airbnb.com/positions/8406333?gh_jid=8406333"
+},
+"ca81fbb2050d2ea0": {
+"category": "Marketplace & E-commerce",
+"company": "Deliveroo",
+"cycle": "Stage",
+"details": {
+"duration": "6 mois",
+"start": "2027-03",
+"team": "Marketing & Growth"
+},
+"details_tried": true,
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "London",
+"id": "ca81fbb2050d2ea0",
+"key": "deliveroo-8236293",
+"level": "A",
+"location": "Brussels, Belgium",
+"missing": 0,
+"posted": "2026-09-29",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Deliveroo#greenhouse#deliveroo",
+"source": "greenhouse",
+"text_saved": true,
+"tier": "1",
+"title": "Local Marketing Intern",
+"url": "https://job-boards.greenhouse.io/deliveroo/jobs/8236293"
 },
 "ca94806bf6d9c8e5": {
 "category": "IA & Data",
@@ -20062,6 +20993,31 @@
 "title": "System Design Intern, LDE - 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Design-Intern--LDE---2027_JR2021952"
 },
+"d1a5fa65472f6a41": {
+"category": "Marketplace & E-commerce",
+"company": "Veepee",
+"cycle": "Stage",
+"details": {
+"start": "2027-01",
+"team": "Customer & Ops"
+},
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Saint-Denis",
+"id": "d1a5fa65472f6a41",
+"key": "49ef6a68-b96c-4bd9-992a-c4a4a9f49b83",
+"level": "A",
+"location": "Saint-Denis",
+"missing": 0,
+"posted": "2026-10-09",
+"region": "Autre / NC",
+"seed": true,
+"skey": "Veepee#lever#veepee",
+"source": "lever",
+"text_saved": true,
+"tier": "1",
+"title": "Stage - Coordinateur(trice) Projet Integrated Supply Chain Planning (H/F/X) - Janvier 2027",
+"url": "https://jobs.lever.co/veepee/49ef6a68-b96c-4bd9-992a-c4a4a9f49b83"
+},
 "d22fb6a6e86a9bb6": {
 "category": "IA & Data",
 "company": "NVIDIA",
@@ -20124,6 +21080,26 @@
 "tier": "1",
 "title": "Financial Analyst Intern 2027",
 "url": "https://www.amazon.jobs/en/jobs/10554547/financial-analyst-intern-2027"
+},
+"d27208139b3692b6": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "d27208139b3692b6",
+"key": "coinbase-8175366",
+"level": "B",
+"location": "Hybrid - New York, NY",
+"missing": 0,
+"posted": "2026-09-08",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "Business Controller Intern",
+"url": "https://www.coinbase.com/careers/positions/8175366?gh_jid=8175366"
 },
 "d38230fbbc19bd98": {
 "category": "Deeptech & Hardware",
@@ -21431,6 +22407,26 @@
 "title": "System Software Engineer - Base OS (RDSS Intern)",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer---Base-OS--RDSS-Intern-_JR2025948"
 },
+"e1f8b654ac8b1dfc": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "e1f8b654ac8b1dfc",
+"key": "coinbase-8175569",
+"level": "B",
+"location": "Hybrid - New York, NY",
+"missing": 0,
+"posted": "2026-09-08",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "Institutional Operations Intern",
+"url": "https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569"
+},
 "e21775a0eaa2c078": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -21772,6 +22768,26 @@
 "tier": "1",
 "title": "Operations Human Resources Partner Intern (3 - 12 Months) - 2027",
 "url": "https://www.amazon.jobs/en/jobs/10558931/operations-human-resources-partner-intern-3-12-months-2027"
+},
+"e632af7252740334": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "e632af7252740334",
+"key": "coinbase-8415869",
+"level": "B",
+"location": "Hybrid - New York, NY",
+"missing": 0,
+"posted": "2026-11-25",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "Security Engineer Intern",
+"url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869"
 },
 "e6c56d5223697109": {
 "category": "HealthTech",
@@ -22663,6 +23679,26 @@
 "title": "Applied Deep Learning Algorithm Intern, Autonomous Driving - 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Applied-Deep-Learning-Algorithm-Intern--Autonomous-Driving---2027_JR2027181"
 },
+"ee70eaed734e5eff": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "ee70eaed734e5eff",
+"key": "coinbase-8175441",
+"level": "B",
+"location": "Hybrid - San Francisco, CA",
+"missing": 0,
+"posted": "2026-09-08",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "Machine Learning Engineer Intern",
+"url": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441"
+},
 "ee94e06a03ab2c60": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -23069,6 +24105,34 @@
 "tier": "1",
 "title": "Operations Intern",
 "url": "https://www.amazon.jobs/en/jobs/10585195/operations-intern"
+},
+"f0d9145866ef7161": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"details": {
+"duration": "12 sem.",
+"remote": "Hybride (rythme non précisé)",
+"start": "2027-06",
+"team": "Strategy & BizOps"
+},
+"details_tried": true,
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "f0d9145866ef7161",
+"key": "coinbase-8175429",
+"level": "B",
+"location": "Hybrid - New York, NY",
+"missing": 0,
+"posted": "2026-09-08",
+"region": "New York / US",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"text_saved": true,
+"tier": "2",
+"title": "Employee and Workplace Experience Intern",
+"url": "https://www.coinbase.com/careers/positions/8175429?gh_jid=8175429"
 },
 "f0ebf6da42f0188e": {
 "category": "SaaS B2B",
@@ -24386,6 +25450,29 @@
 "title": "System Software Engineer Intern - Autonomous Vehicles – 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/System-Software-Engineer-Intern---Autonomous-Vehicles---2027_JR2028135"
 },
+"fb8a5db15727751f": {
+"category": "Marketplace & E-commerce",
+"company": "Veepee",
+"cycle": "Stage",
+"details": {
+"team": "Sales & BizDev"
+},
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "Saint-Denis",
+"id": "fb8a5db15727751f",
+"key": "fc9d481f-c484-43f4-ab8e-46426cd4a933",
+"level": "B",
+"location": "Dusseldorf",
+"missing": 0,
+"posted": "2025-10-24",
+"region": "Autre / NC",
+"seed": true,
+"skey": "Veepee#lever#veepee",
+"source": "lever",
+"tier": "1",
+"title": "CAMPAIGN MANAGER (Praktikum) (W/M/X)",
+"url": "https://jobs.lever.co/veepee/fc9d481f-c484-43f4-ab8e-46426cd4a933"
+},
 "fb9ca54e93b24278": {
 "category": "Paiement",
 "company": "Satispay",
@@ -24542,6 +25629,26 @@
 "tier": "1",
 "title": "Digital Marketing Intern",
 "url": "https://jobs.smartrecruiters.com/believe/744000163632289"
+},
+"fd39908aedbae293": {
+"category": "Fintech & Assurance",
+"company": "Coinbase",
+"cycle": "Stage",
+"first_seen": "2026-12-07T17:45:39+00:00",
+"hq": "San Francisco",
+"id": "fd39908aedbae293",
+"key": "coinbase-8175873",
+"level": "B",
+"location": "Hybrid - Singapore",
+"missing": 0,
+"posted": "2026-10-21",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "Coinbase#greenhouse#coinbase",
+"source": "greenhouse",
+"tier": "2",
+"title": "Software Engineer Intern",
+"url": "https://www.coinbase.com/careers/positions/8175873?gh_jid=8175873"
 },
 "fd7952196bbc9d2d": {
 "category": "Marketplace & E-commerce",
@@ -24875,9 +25982,9 @@
 "url": "https://www.amazon.jobs/en/jobs/10575484/stagiaire-partenaire-ressources-humaines-operations-6-mois-2027"
 }
 },
-"last_deep": "2026-12-07T16:45:51+00:00",
+"last_deep": "2026-12-07T17:45:39+00:00",
 "last_digest": "2026-12-07",
-"last_full": "2026-12-07T17:30:54+00:00",
+"last_full": "2026-12-07T17:45:39+00:00",
 "schema": 1,
 "site_v": 2,
 "sources": {
@@ -24885,7 +25992,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 43,
 "raw": 40
 },
@@ -24893,7 +26000,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -24901,16 +26008,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 14,
 "raw": 12
 },
 "Adobe#workday#adobe.wd5/external_experienced": {
-"cooldown_until": "2026-12-07T17:41:35+00:00",
+"cooldown_until": "2026-12-07T18:46:40+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-06T21:30:59+00:00",
-"fails": 81,
+"fails": 82,
 "last_ok": "2026-12-06T21:15:41+00:00",
 "max_raw": 280,
 "raw": 277
@@ -24919,7 +26026,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 251,
 "raw": 246
 },
@@ -24927,7 +26034,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 22,
 "raw": 21
 },
@@ -24935,7 +26042,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 193,
 "raw": 191
 },
@@ -24943,7 +26050,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 95,
 "raw": 94
 },
@@ -24951,7 +26058,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 523,
 "raw": 520
 },
@@ -24959,7 +26066,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -24967,7 +26074,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 14,
 "raw": 14
 },
@@ -24975,7 +26082,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 145,
 "raw": 138
 },
@@ -24983,7 +26090,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -24991,7 +26098,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 27,
 "raw": 26
 },
@@ -24999,7 +26106,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 44,
 "raw": 42
 },
@@ -25007,7 +26114,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 35,
 "raw": 35
 },
@@ -25015,7 +26122,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 250,
 "raw": 249
 },
@@ -25023,7 +26130,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -25031,7 +26138,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 677,
 "raw": 677
 },
@@ -25039,7 +26146,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -25047,7 +26154,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 25,
 "raw": 25
 },
@@ -25055,7 +26162,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 30,
 "raw": 30
 },
@@ -25063,7 +26170,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 22,
 "raw": 16
 },
@@ -25071,7 +26178,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 28,
 "raw": 28
 },
@@ -25079,7 +26186,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 40,
 "raw": 25
 },
@@ -25087,7 +26194,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 9,
 "raw": 7
 },
@@ -25095,7 +26202,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 21,
 "raw": 20
 },
@@ -25103,7 +26210,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 17,
 "raw": 14
 },
@@ -25111,7 +26218,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 17,
 "raw": 14
 },
@@ -25119,15 +26226,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 3,
 "raw": 1
+},
+"Bunq#recruitee#bunq": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-07T17:45:39+00:00",
+"max_raw": 16,
+"raw": 16
 },
 "Canva#smartrecruiters#canva": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 36,
 "raw": 36
 },
@@ -25135,7 +26250,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 256,
 "raw": 235
 },
@@ -25143,7 +26258,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 166,
 "raw": 164
 },
@@ -25151,17 +26266,17 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 2,
 "raw": 2
 },
 "Cisco#workday#cisco.wd5/Cisco_Careers": {
 "alerted": "2026-12-07T09:32:05+00:00",
-"cooldown_until": "2026-12-07T17:41:35+00:00",
+"cooldown_until": "2026-12-07T18:46:40+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-06T09:30:53+00:00",
-"fails": 126,
+"fails": 127,
 "last_ok": "2026-12-06T08:45:38+00:00",
 "max_raw": 1418,
 "raw": 1402,
@@ -25171,7 +26286,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 552,
 "raw": 536
 },
@@ -25179,15 +26294,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 119,
 "raw": 112
+},
+"Coinbase#greenhouse#coinbase": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-07T17:45:39+00:00",
+"max_raw": 258,
+"raw": 258
 },
 "Contentful#greenhouse#contentful": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 48,
 "raw": 48
 },
@@ -25195,7 +26318,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 29,
 "raw": 28
 },
@@ -25203,7 +26326,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 16,
 "raw": 16
 },
@@ -25211,15 +26334,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 887,
-"raw": 837
+"raw": 838
 },
 "Datadog#greenhouse#datadog": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 392,
 "raw": 388
 },
@@ -25227,7 +26350,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 19,
 "raw": 19
 },
@@ -25235,7 +26358,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 10,
 "raw": 8
 },
@@ -25243,7 +26366,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -25251,15 +26374,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 15,
 "raw": 9
+},
+"Deliveroo#greenhouse#deliveroo": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-07T17:45:39+00:00",
+"max_raw": 190,
+"raw": 190
 },
 "Delivery Hero#smartrecruiters#deliveryhero": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 793,
 "raw": 792
 },
@@ -25267,7 +26398,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 7,
 "raw": 4
 },
@@ -25275,7 +26406,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 4,
 "raw": 2
 },
@@ -25283,15 +26414,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 146,
-"raw": 136
+"raw": 135
 },
 "Doctrine#lever#doctrine": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 46,
 "raw": 46
 },
@@ -25299,7 +26430,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 79,
 "raw": 79
 },
@@ -25307,7 +26438,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 34,
 "raw": 33
 },
@@ -25315,7 +26446,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 181,
 "raw": 179
 },
@@ -25323,7 +26454,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 30,
 "raw": 28
 },
@@ -25331,7 +26462,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 29,
 "raw": 29
 },
@@ -25339,7 +26470,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -25347,7 +26478,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 377,
 "raw": 373
 },
@@ -25355,7 +26486,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 107,
 "raw": 91
 },
@@ -25363,7 +26494,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 65,
 "raw": 62
 },
@@ -25371,7 +26502,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -25379,7 +26510,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 137,
 "raw": 132
 },
@@ -25387,7 +26518,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -25395,15 +26526,31 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 21,
 "raw": 21
+},
+"Free Now#greenhouse#freenow": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-07T17:45:39+00:00",
+"max_raw": 19,
+"raw": 19
+},
+"GetYourGuide#ashby#getyourguide": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-07T17:45:39+00:00",
+"max_raw": 74,
+"raw": 74
 },
 "Giskard#workable#giskard": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -25411,7 +26558,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 21,
 "raw": 21
 },
@@ -25419,7 +26566,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 118,
 "raw": 116
 },
@@ -25427,7 +26574,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 23,
 "raw": 23
 },
@@ -25435,7 +26582,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 89,
 "raw": 89
 },
@@ -25443,15 +26590,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 80,
-"raw": 77
+"raw": 76
 },
 "Google#watch#https://www.google.com/about/careers/applications/jobs/results/?q=intern&location=France": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -25459,7 +26606,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 15,
 "raw": 11
 },
@@ -25467,7 +26614,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 28,
 "raw": 27
 },
@@ -25475,7 +26622,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 379,
 "raw": 366
 },
@@ -25483,15 +26630,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 31,
 "raw": 30
+},
+"HelloFresh#greenhouse#hellofresh": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-07T17:45:39+00:00",
+"max_raw": 355,
+"raw": 355
 },
 "Helsing#greenhouse#helsing": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 177,
 "raw": 173
 },
@@ -25499,7 +26654,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -25507,7 +26662,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -25515,7 +26670,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 10,
 "raw": 9
 },
@@ -25523,7 +26678,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 26,
 "raw": 22
 },
@@ -25531,7 +26686,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 9,
 "raw": 9
 },
@@ -25539,7 +26694,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 10,
 "raw": 9
 },
@@ -25547,7 +26702,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 132,
 "raw": 130
 },
@@ -25555,7 +26710,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 35,
 "raw": 35
 },
@@ -25563,7 +26718,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -25571,7 +26726,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 19,
 "raw": 19
 },
@@ -25579,7 +26734,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 18,
 "raw": 17
 },
@@ -25587,7 +26742,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 336,
 "raw": 323
 },
@@ -25595,7 +26750,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 3,
 "raw": 3
 },
@@ -25603,7 +26758,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 14,
 "raw": 14
 },
@@ -25611,7 +26766,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -25619,7 +26774,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 85,
 "raw": 81
 },
@@ -25627,7 +26782,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 77,
 "raw": 73
 },
@@ -25635,7 +26790,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 4,
 "raw": 4
 },
@@ -25643,7 +26798,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 34,
 "raw": 32
 },
@@ -25651,7 +26806,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 16,
 "raw": 15
 },
@@ -25659,7 +26814,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 18,
 "raw": 18
 },
@@ -25667,15 +26822,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 9,
 "raw": 9
+},
+"Mews#greenhouse#mewssystems": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-07T17:45:39+00:00",
+"max_raw": 40,
+"raw": 40
 },
 "Mirakl#greenhouse#mirakl": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 25,
 "raw": 23
 },
@@ -25683,7 +26846,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 14,
 "raw": 11
 },
@@ -25691,7 +26854,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 21,
 "raw": 20
 },
@@ -25699,7 +26862,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 288,
 "raw": 288
 },
@@ -25707,7 +26870,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 49,
 "raw": 43
 },
@@ -25715,7 +26878,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 434,
 "raw": 427
 },
@@ -25723,7 +26886,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 66,
 "raw": 65
 },
@@ -25731,7 +26894,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -25739,7 +26902,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 8,
 "raw": 6
 },
@@ -25747,17 +26910,17 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 28,
 "raw": 26
 },
 "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite": {
 "alerted": "2026-12-07T11:46:31+00:00",
-"cooldown_until": "2026-12-07T17:41:35+00:00",
+"cooldown_until": "2026-12-07T18:46:40+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-06T11:45:40+00:00",
-"fails": 120,
+"fails": 121,
 "last_ok": "2026-12-06T11:30:55+00:00",
 "max_raw": 2000,
 "raw": 622
@@ -25766,7 +26929,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 10,
 "raw": 9
 },
@@ -25774,7 +26937,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 180,
 "raw": 174
 },
@@ -25782,15 +26945,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 369,
-"raw": 355
+"raw": 354
 },
 "OpenAI#ashby#openai": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 887,
 "raw": 884
 },
@@ -25798,7 +26961,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -25806,7 +26969,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 9,
 "raw": 8
 },
@@ -25814,7 +26977,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 34,
 "raw": 32
 },
@@ -25822,16 +26985,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 10,
 "raw": 10
 },
 "PayPal#workday#paypal.wd1/jobs": {
-"cooldown_until": "2026-12-07T17:41:35+00:00",
+"cooldown_until": "2026-12-07T18:46:40+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-07T00:45:39+00:00",
-"fails": 68,
+"fails": 69,
 "last_ok": "2026-12-07T00:30:51+00:00",
 "max_raw": 416,
 "raw": 308
@@ -25840,7 +27003,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -25848,7 +27011,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 12,
 "raw": 9
 },
@@ -25856,7 +27019,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 210,
 "raw": 200
 },
@@ -25864,7 +27027,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 148,
 "raw": 142
 },
@@ -25872,7 +27035,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 9,
 "raw": 9
 },
@@ -25880,7 +27043,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 130,
 "raw": 126
 },
@@ -25888,7 +27051,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 157,
 "raw": 146
 },
@@ -25896,15 +27059,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 8,
 "raw": 8
+},
+"Plaid#ashby#plaid": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-07T17:45:39+00:00",
+"max_raw": 140,
+"raw": 140
 },
 "Pleo#ashby#pleo": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 24,
 "raw": 22
 },
@@ -25912,7 +27083,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 4,
 "raw": 4
 },
@@ -25920,7 +27091,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -25928,7 +27099,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 22,
 "raw": 20
 },
@@ -25936,7 +27107,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 69,
 "raw": 62
 },
@@ -25944,15 +27115,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 18,
 "raw": 16
+},
+"Raisin#greenhouse#raisin": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-07T17:45:39+00:00",
+"max_raw": 34,
+"raw": 34
 },
 "Ringover#teamtailor#ringover": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 19,
 "raw": 18
 },
@@ -25960,16 +27139,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T16:45:51+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 1559,
-"raw": 1517,
-"suspect": 3
+"raw": 298
 },
 "Satispay#ashby#satispay": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 80,
 "raw": 79
 },
@@ -25977,7 +27155,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 163,
 "raw": 159
 },
@@ -25985,25 +27163,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 38,
 "raw": 38
-},
-"ServiceNow#smartrecruiters#servicenow": {
-"alerted": "2026-12-04T17:17:10+00:00",
-"error": null,
-"ever_ok": true,
-"fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
-"max_raw": 956,
-"raw": 0,
-"zero_since": "2026-12-03T17:15:40+00:00"
 },
 "Seyna#ashby#seyna": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -26011,7 +27179,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 14,
 "raw": 14
 },
@@ -26019,7 +27187,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 32,
 "raw": 29
 },
@@ -26027,7 +27195,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 6,
 "raw": 6
 },
@@ -26035,7 +27203,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 38,
 "raw": 35
 },
@@ -26043,15 +27211,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 402,
-"raw": 400
+"raw": 401
 },
 "Sorare#ashby#sorare": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -26059,7 +27227,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -26067,15 +27235,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 111,
-"raw": 107
+"raw": 105
 },
 "Stoïk#teamtailor#stoik": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 23,
 "raw": 18
 },
@@ -26083,7 +27251,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 765,
 "raw": 745
 },
@@ -26091,7 +27259,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 358,
 "raw": 355
 },
@@ -26099,7 +27267,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 10,
 "raw": 9
 },
@@ -26107,7 +27275,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 13,
 "raw": 13
 },
@@ -26115,7 +27283,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 32,
 "raw": 31
 },
@@ -26123,7 +27291,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -26131,7 +27299,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 23,
 "raw": 23
 },
@@ -26139,7 +27307,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -26147,7 +27315,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -26155,7 +27323,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 10,
 "raw": 8
 },
@@ -26163,7 +27331,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 61,
 "raw": 56
 },
@@ -26171,7 +27339,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -26179,15 +27347,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 116,
 "raw": 104
+},
+"Typeform#greenhouse#typeform": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-07T17:45:39+00:00",
+"max_raw": 6,
+"raw": 6
 },
 "Ubisoft#smartrecruiters#ubisoft2": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 240,
 "raw": 236
 },
@@ -26195,7 +27371,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 1,
 "raw": 0
 },
@@ -26203,15 +27379,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 9,
 "raw": 8
+},
+"Veepee#lever#veepee": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-07T17:45:39+00:00",
+"max_raw": 71,
+"raw": 71
 },
 "Verkor#lever#verkor": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 43,
 "raw": 42
 },
@@ -26219,7 +27403,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 12,
 "raw": 12
 },
@@ -26227,7 +27411,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 10,
 "raw": 9
 },
@@ -26235,7 +27419,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 108,
 "raw": 104
 },
@@ -26243,7 +27427,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -26251,23 +27435,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
-"max_raw": 6,
-"raw": 6
+"last_ok": "2026-12-07T17:45:39+00:00",
+"max_raw": 7,
+"raw": 7
 },
 "Wayve#ashby#wayve": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 153,
-"raw": 145
+"raw": 144
 },
 "Wise#smartrecruiters#wise": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 409,
 "raw": 385
 },
@@ -26275,16 +27459,24 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 35,
 "raw": 35
 },
+"Wolt#greenhouse#wolt": {
+"error": null,
+"ever_ok": true,
+"fails": 0,
+"last_ok": "2026-12-07T17:45:39+00:00",
+"max_raw": 200,
+"raw": 200
+},
 "Workday#workday#workday.wd5/Workday": {
-"cooldown_until": "2026-12-07T17:41:35+00:00",
+"cooldown_until": "2026-12-07T18:46:40+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-07T16:15:40+00:00",
-"fails": 6,
+"fails": 7,
 "last_ok": "2026-12-07T16:01:04+00:00",
 "max_raw": 356,
 "raw": 344
@@ -26293,7 +27485,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -26301,7 +27493,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 14,
 "raw": 14
 },
@@ -26309,7 +27501,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 21,
 "raw": 19
 },
@@ -26317,7 +27509,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 7,
 "raw": 7
 },
@@ -26325,7 +27517,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -26333,7 +27525,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -26341,7 +27533,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T17:30:54+00:00",
+"last_ok": "2026-12-07T17:45:39+00:00",
 "max_raw": 90,
 "raw": 87
 }
