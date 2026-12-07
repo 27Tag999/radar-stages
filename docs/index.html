@@ -501,6 +501,7 @@ function vStats() {
         <li><span>Dernier scan</span><span id="statscan" class="mono">—</span></li>
         <li><span>Sources qui répondent</span><span class="mono">${s.sources_ok ?? "—"} / ${s.sources_total ?? "—"}</span></li>
         <li><span>Sources en panne</span><span>${(s.down || []).length ? esc(s.down.join(", ")) : "aucune"}</span></li>
+        <li><span>Sources ralenties</span><span>${(s.slowed || []).length ? esc(s.slowed.join(", ")) + " <span class=\"sub\">(trop de requêtes : le radar réessaie dans l'heure, pas une panne)</span>" : "aucune"}</span></li>
         <li><span>Boîtes à vérifier à la main</span><span class="mono">${(DATA.firms || []).filter(x => !x.auto).length}</span></li>
       </ul></div>`;
   lastScan().then(d => { if (d && $("statscan")) $("statscan").textContent = `${hhmm(d)} · ${ago(d)}`; });

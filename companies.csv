@@ -69,7 +69,7 @@ Workday,SaaS B2B,2,Pleasanton,1,Big Tech,Big Tech,workday,workday.wd5/Workday,,h
 PayPal,Paiement,2,San Jose,1,Big Tech,Big Tech,workday,paypal.wd1/jobs,,https://careers.pypl.com
 Cisco,SaaS B2B,2,San Jose,1,Big Tech,Big Tech,workday,cisco.wd5/Cisco_Careers,,https://jobs.cisco.com
 NVIDIA,IA & Data,1,Santa Clara,1,Big Tech,Big Tech,workday,nvidia.wd5/NVIDIAExternalCareerSite,,https://www.nvidia.com/en-us/about-nvidia/careers/
-ServiceNow,SaaS B2B,1,Santa Clara,1,Big Tech,Big Tech,smartrecruiters,servicenow,,https://careers.servicenow.com
+ServiceNow,SaaS B2B,1,Santa Clara,1,Big Tech,Big Tech,manuel,,,https://careers.servicenow.com/jobs/?search=intern
 Datadog,SaaS B2B,1,New York,1,Licorne internationale,Big Tech,greenhouse,datadog,,https://careers.datadoghq.com
 Stripe,Paiement,1,San Francisco,1,Licorne internationale,Licorne,greenhouse,stripe,,https://stripe.com/jobs
 Airbnb,Marketplace & E-commerce,1,San Francisco,1,Big Tech,Big Tech,greenhouse,airbnb,,https://careers.airbnb.com
@@ -227,3 +227,15 @@ Upway,"Mobilité, Énergie & Climat",2,Paris,,Start-up prometteuse,Scale-up,manu
 Phenix,Marketplace & E-commerce,2,Paris,,French Tech,Scale-up,manuel,,,https://www.welcometothejungle.com/fr/companies/phenix-1/jobs
 Brigad,Marketplace & E-commerce,2,Paris,,French Tech,Scale-up,manuel,,,https://www.welcometothejungle.com/fr/companies/brigad/jobs
 Hosman,Marketplace & E-commerce,2,Paris,,Start-up prometteuse,Start-up,manuel,,,https://www.welcometothejungle.com/fr/companies/hosman/jobs
+Veepee,Marketplace & E-commerce,1,Saint-Denis,,French Tech,Licorne,lever,veepee,,https://jobs.lever.co/veepee
+Deliveroo,Marketplace & E-commerce,1,London,1,Big Tech,Big Tech,greenhouse,deliveroo,,https://careers.deliveroo.co.uk
+HelloFresh,Marketplace & E-commerce,2,Berlin,1,Big Tech,Big Tech,greenhouse,hellofresh,,https://careers.hellofresh.com
+Coinbase,Fintech & Assurance,2,San Francisco,1,Big Tech,Big Tech,greenhouse,coinbase,,https://www.coinbase.com/careers
+Wolt,Marketplace & E-commerce,2,Helsinki,1,Licorne internationale,Licorne,greenhouse,wolt,,https://careers.wolt.com
+Bunq,Fintech & Assurance,2,Amsterdam,1,Licorne internationale,Licorne,recruitee,bunq,,https://bunq.recruitee.com
+GetYourGuide,Marketplace & E-commerce,2,Berlin,1,Licorne internationale,Licorne,ashby,getyourguide,,https://www.getyourguide.careers
+Mews,SaaS B2B,2,Amsterdam,1,Licorne internationale,Licorne,greenhouse,mewssystems,,https://www.mews.com/en/careers
+Free Now,"Mobilité, Énergie & Climat",2,Hamburg,1,Licorne internationale,Scale-up,greenhouse,freenow,,https://www.free-now.com/careers/
+Raisin,Fintech & Assurance,2,Berlin,1,Licorne internationale,Licorne,greenhouse,raisin,,https://www.raisin.com/careers/
+Plaid,Paiement,2,San Francisco,1,Licorne internationale,Licorne,ashby,plaid,,https://plaid.com/careers/
+Typeform,SaaS B2B,2,Barcelona,1,Licorne internationale,Licorne,greenhouse,typeform,,https://www.typeform.com/careers/

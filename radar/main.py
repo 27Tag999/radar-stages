@@ -160,13 +160,15 @@ def scan(force=None):
         del state["auto_sources"][k]
     active = []
     for r in rows:
-        if deep and r["source"] in ("workday", "oracle"):
+        if deep and r["source"] == "oracle":
             r["deep"] = True
         if not full:
             r["fast"] = True
         s = state["sources"].get(skey(r), {})
         if s.get("cooldown_until", "") > now:  # backing off after an anti-robot check
             continue
+        if r["source"] == "workday" and force not in ("full", "deep") and minutes_since(s.get("last_ok")) < 55 and not s.get("fails"):
+            continue  # Workday: once an hour is enough (they rate-limit GitHub's shared servers)
         active.append(r)
     print(f"Scan {mode} : {len(active)} sources")
 
@@ -181,13 +183,13 @@ def scan(force=None):
             src["fails"] = min(src.get("fails", 0) + 1, 999)
             src["error"] = payload
             src.setdefault("fail_since", now)
-            pause = 45 if "anti-robot" in payload else 10 if "429" in payload else 0
+            pause = 45 if "anti-robot" in payload else (60 if c["source"] == "workday" else 10) if "429" in payload else 0
             if pause:
                 src["cooldown_until"] = (datetime.now(timezone.utc) + timedelta(minutes=pause)).replace(microsecond=0).isoformat()
             print(f"  ✗ {name:32s} {payload}")
             continue
         prev = src.get("raw") or 0
-        if prev >= 10 and len(payload) < prev * 0.5 and src.get("suspect", 0) < 6 and not c.get("deep"):
+        if prev >= 10 and len(payload) < prev * 0.5 and src.get("suspect", 0) < 6 and not c.get("deep") and c["source"] != "workday":
             src["suspect"] = src.get("suspect", 0) + 1
             print(f"  ? {name:32s} {len(payload)} offres au lieu de ~{prev}, scan ignoré")
             continue
@@ -251,7 +253,7 @@ def scan(force=None):
                     j["details"] = analyze(json.load(f).get("text", ""), j["title"])
         state["details_v"] = DETAILS_V
     confirm_closures(to_check, now)
-    fill_posted_dates(jobs, budget=300 if full else 60)
+    fill_posted_dates(jobs, budget=30)  # one Workday request per offer: keep it small
     fill_details(jobs, budget=150 if full else 40, folder=OFFERS_DIR)
     if full:
         state["last_full"] = now
@@ -557,7 +559,13 @@ def stats(state, companies, out):
     rows = all_sources(companies, state)
     readable = [c for c in rows if c.get("source") in FETCHERS]
     ok = [c for c in readable if state["sources"].get(skey(c), {}).get("ever_ok") and not state["sources"].get(skey(c), {}).get("fails")]
-    down = sorted({c["name"] for c in readable if state["sources"].get(skey(c), {}).get("fails")})
+    def broken(s):
+        if not s.get("fails"):
+            return False
+        recent_429 = "429" in (s.get("error") or "") and minutes_since(s.get("fail_since")) < 24 * 60
+        return not recent_429  # a rate limit that clears within the day is not a breakdown
+    down = sorted({c["name"] for c in readable if broken(state["sources"].get(skey(c), {}))})
+    slowed = sorted({c["name"] for c in readable if state["sources"].get(skey(c), {}).get("fails") and not broken(state["sources"].get(skey(c), {}))})
     week = (datetime.now(timezone.utc) - timedelta(days=7)).isoformat()
     fresh = [j for j in out if not j.get("seed") and j.get("first_seen", "") >= week]
     lat = [(date.fromisoformat(j["first_seen"][:10]) - date.fromisoformat(j["posted"][:10])).days
@@ -565,7 +573,7 @@ def stats(state, companies, out):
     spotted = {j["company"] for j in out if not j.get("closed")}
     return {"last_full": state.get("last_full"), "week_total": len(fresh),
             "week_cibles": sum(1 for j in fresh if j["section"] != "autre"),
-            "sources_ok": len({c["name"] for c in ok}), "sources_total": len({c["name"] for c in readable}), "down": down,
+            "sources_ok": len({c["name"] for c in ok}), "sources_total": len({c["name"] for c in readable}), "down": down, "slowed": slowed,
             "same_day": [sum(1 for x in lat if x <= 0), len(lat)],
             "firms_spotted": len(spotted), "firms_checked": len({c["name"] for c in ok})}
 

@@ -1,6 +1,6 @@
 # 📡 Radar Stages Tech
 
-Surveille toutes les 15 minutes les sites carrières d'environ 190 boîtes : toute la promotion French Tech Next40 / 120 2026 lisible automatiquement, d'autres start-ups / scale-ups françaises, licornes IA (Mistral, Poolside, ElevenLabs, DeepL, Perplexity…), paiement (Lyra, SumUp, Adyen, Stripe…) et Big Tech (Amazon, Salesforce, Datadog, Spotify…). Pour chaque nouveau **stage business** en Europe (sales, bizdev, bizops/stratégie, product/projet, marketing/growth, finance, ops, data analyst), tu reçois une notification Telegram.
+Surveille toutes les 15 minutes les sites carrières d'environ 240 boîtes : toute la promotion French Tech Next40 / 120 2026 lisible automatiquement, d'autres start-ups / scale-ups françaises, licornes IA (Mistral, Poolside, ElevenLabs, DeepL, Perplexity…), paiement (Lyra, SumUp, Adyen, Stripe…) et Big Tech (Amazon, Salesforce, Datadog, Spotify…). Pour chaque nouveau **stage business** en Europe (sales, bizdev, bizops/stratégie, product/projet, marketing/growth, finance, ops, data analyst), tu reçois une notification Telegram.
 
 Fork de [radar-stages](https://github.com/27Tag999/radar-stages), réorienté de la finance vers la tech pour une césure EDHEC (P1 en start-up, P2 en Big Tech).
 

@@ -29,6 +29,7 @@ def run_terms(fn, terms, per_term):
     with cf.ThreadPoolExecutor(3) as ex:
         list(ex.map(lambda t: fn(t, per_term), terms))
 WD_FULL_SCAN_MAX = 400  # below this many postings, fetch the whole board
+WD_TERMS = ["intern", "internship", "stage", "stagiaire", "praktikum", "working student", "trainee"]
 
 
 def _clean(s):
@@ -89,6 +90,7 @@ def workday(src):
         api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
 
         def page(term, offset):
+            time.sleep(0.8)  # be gentle: Workday answers 429 when hit too fast
             return post_json(api, {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term})
 
         def collect(term, max_items):
@@ -114,12 +116,11 @@ def workday(src):
                     return total
 
         first = page("", 0)
-        if src.get("deep"):
-            collect("", DEEP_MAX)
-        elif first.get("total", 0) <= WD_FULL_SCAN_MAX:
+        if first.get("total", 0) <= WD_FULL_SCAN_MAX:
             collect("", WD_FULL_SCAN_MAX)
-        else:
-            run_terms(collect, terms_for(src), 40 if src.get("fast") else 100)
+        else:  # big board: a few targeted searches, one after the other (Workday rate-limits busy IPs)
+            for term in WD_TERMS:
+                collect(term, 200 if term in ("intern", "internship") else 60)
     return list(jobs.values())
 
 
