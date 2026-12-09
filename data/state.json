@@ -2127,7 +2127,7 @@
 "key": "10531455",
 "level": "B",
 "location": "Berlin, Berlin, DEU",
-"missing": 1,
+"missing": 2,
 "posted": "2026-09-08",
 "region": "Europe (autre)",
 "seed": true,
@@ -2537,6 +2537,26 @@
 "tier": "1",
 "title": "Public Policy Manager Intern – Q2 2027, EU Public Policy team ",
 "url": "https://www.amazon.jobs/en/jobs/10592089/public-policy-manager-intern-q2-2027-eu-public-policy-team"
+},
+"13b9d9bc6922da7f": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-09T14:45:44+00:00",
+"hq": "Santa Clara",
+"id": "13b9d9bc6922da7f",
+"key": "/job/Taiwan-Taipei/System-Software-Engineer---Embedded-and-Automotive--RDSS-Intern-_JR2026965",
+"level": "B",
+"location": "Taiwan, Taipei",
+"missing": 0,
+"posted": "2026-11-09",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "System Software Engineer - Embedded and Automotive (RDSS Intern)",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer---Embedded-and-Automotive--RDSS-Intern-_JR2026965"
 },
 "143804a4f0705640": {
 "category": "Gaming, Média & Conso",
@@ -3253,7 +3273,6 @@
 "197878b35c15ab8b": {
 "category": "IA & Data",
 "close_checked": true,
-"closed": "2026-12-03T20:31:00+00:00",
 "company": "NVIDIA",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -3262,7 +3281,7 @@
 "key": "/job/China-Shanghai/Software-Engineering-Intern--AI-Agent-Test-Development---2027_JR2027478",
 "level": "B",
 "location": "China, Shanghai",
-"missing": 3,
+"missing": 0,
 "posted": "2026-11-01",
 "region": "Asie / Autre",
 "seed": true,
@@ -3394,6 +3413,27 @@
 "tier": "1",
 "title": "Praktikum im Bereich Logistik - 2027",
 "url": "https://www.amazon.jobs/en/jobs/10601157/praktikum-im-bereich-logistik-2027"
+},
+"1aa13bc072115805": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-09T14:45:44+00:00",
+"hq": "Santa Clara",
+"id": "1aa13bc072115805",
+"key": "/job/China-Shanghai/Design-Verification-Intern---2027_JR2031097",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-12-09",
+"region": "Asie / Autre",
+"seed": false,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Design Verification Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Design-Verification-Intern---2027_JR2031097"
 },
 "1ad54042506e88b2": {
 "category": "SaaS B2B",
@@ -7177,6 +7217,26 @@
 "title": "General Marketing Manager Intern (12m) - 2027",
 "url": "https://www.amazon.jobs/en/jobs/10572992/general-marketing-manager-intern-12m-2027"
 },
+"40b409eeb6c9a900": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Summer",
+"first_seen": "2026-12-09T14:45:44+00:00",
+"hq": "Santa Clara",
+"id": "40b409eeb6c9a900",
+"key": "/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436",
+"level": "B",
+"location": "US, NC, Durham",
+"missing": 0,
+"posted": "2026-12-08",
+"region": "New York / US",
+"seed": false,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Research Intern, MONAI-Physio — Summer 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436"
+},
 "40b79032231605eb": {
 "category": "SaaS B2B",
 "company": "Legalplace",
@@ -8652,7 +8712,6 @@
 "4beeb6eba784f7ba": {
 "category": "IA & Data",
 "close_checked": true,
-"closed": "2026-12-03T22:30:56+00:00",
 "company": "NVIDIA",
 "cycle": "Stage",
 "details": {
@@ -8665,7 +8724,7 @@
 "key": "/job/Switzerland-Zurich/AI-Compiler-Formal-Verification-Intern_JR2027025",
 "level": "B",
 "location": "Switzerland, Zurich",
-"missing": 3,
+"missing": 0,
 "posted": "2026-11-01",
 "region": "Europe (autre)",
 "seed": true,
@@ -9037,6 +9096,27 @@
 "tier": "1",
 "title": "Data Center Technician - 2027 Internship ",
 "url": "https://www.amazon.jobs/en/jobs/10567698/data-center-technician-2027-internship"
+},
+"4fbddcd6d076aed7": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-09T14:45:44+00:00",
+"hq": "Santa Clara",
+"id": "4fbddcd6d076aed7",
+"key": "/job/China-Shanghai/Display-Arch-Intern---2027_JR2031046",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-12-09",
+"region": "Asie / Autre",
+"seed": false,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Display Arch Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Display-Arch-Intern---2027_JR2031046"
 },
 "4fcefe40849847f6": {
 "category": "SaaS B2B",
@@ -9558,6 +9638,26 @@
 "tier": "2",
 "title": "Science Communication Intern M/F",
 "url": "https://jobs.lever.co/alice-bob/328bc692-806a-4f48-b9fd-951c0ce7149b"
+},
+"583f6203edcff98e": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-09T14:45:44+00:00",
+"hq": "Santa Clara",
+"id": "583f6203edcff98e",
+"key": "/job/Taiwan-Taipei/Software-Engineer--Data-Center-Compute-Software-Tools--RDSS-Intern-_JR2025645",
+"level": "B",
+"location": "Taiwan, Taipei",
+"missing": 0,
+"posted": "2026-11-09",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Software Engineer, Data Center Compute Software Tools (RDSS Intern)",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Software-Engineer--Data-Center-Compute-Software-Tools--RDSS-Intern-_JR2025645"
 },
 "586406087181ea49": {
 "category": "Gaming, Média & Conso",
@@ -10162,6 +10262,29 @@
 "title": "System Software Engineer Intern, Embedded - 2027",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/System-Software-Engineer-Intern--Embedded---2027_JR2028298"
 },
+"5cbd622e987afe11": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details": {},
+"details_tried": true,
+"first_seen": "2026-12-09T14:45:44+00:00",
+"hq": "Santa Clara",
+"id": "5cbd622e987afe11",
+"key": "/job/China-Shanghai/PVA-Arch-Intern---2027_JR2031080",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-12-09",
+"region": "Asie / Autre",
+"seed": false,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"text_saved": true,
+"tier": "1",
+"title": "PVA Arch Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/PVA-Arch-Intern---2027_JR2031080"
+},
 "5ce49fa9e26fe81a": {
 "category": "SaaS B2B",
 "close_checked": true,
@@ -10376,6 +10499,26 @@
 "tier": "2",
 "title": "Financial Analyst (Intern)- United States Finance/SF ETR",
 "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Financial-Analyst--Intern---United-States-Finance-SF-ETR_2033077"
+},
+"5e5f548b8ef009d0": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-09T14:45:44+00:00",
+"hq": "Santa Clara",
+"id": "5e5f548b8ef009d0",
+"key": "/job/Singapore-Pasir-Panjang/Research-Intern--Robotics---2027_JR2031197",
+"level": "B",
+"location": "Singapore, Pasir Panjang",
+"missing": 0,
+"posted": "2026-12-09",
+"region": "Asie / Autre",
+"seed": false,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Research Intern, Robotics - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Singapore-Pasir-Panjang/Research-Intern--Robotics---2027_JR2031197"
 },
 "5e6c543f03c15779": {
 "category": "Marketplace & E-commerce",
@@ -14370,6 +14513,26 @@
 "title": "Assoc Information Security Engineer Intern",
 "url": "https://jobs.smartrecruiters.com/servicenow/744000161204235"
 },
+"871607871ca4c25d": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-09T14:45:44+00:00",
+"hq": "Santa Clara",
+"id": "871607871ca4c25d",
+"key": "/job/China-Shanghai/Software-Engineering-Intern--DGX-Cloud-Test-Development---2027_JR2027479",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-09",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Software Engineering Intern, DGX Cloud Test Development - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--DGX-Cloud-Test-Development---2027_JR2027479"
+},
 "87b0ae02d670c7cc": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -15801,6 +15964,26 @@
 "tier": "1",
 "title": "LATAM Internship Program | Scale Program LATAM Intern [Colombia]",
 "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Colombia---Bogota/LATAM-Internship-Program---Scale-Program-LATAM-Intern--Colombia-_JR361231-1"
+},
+"9734cb77f4178a54": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"first_seen": "2026-12-09T14:45:44+00:00",
+"hq": "Santa Clara",
+"id": "9734cb77f4178a54",
+"key": "/job/China-Shanghai/Software-Engineering-Intern--DGX-Cloud-Test-Development---2027_JR2027480-1",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-11-09",
+"region": "Asie / Autre",
+"seed": true,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Software Engineering Intern, DGX Cloud Test Development - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--DGX-Cloud-Test-Development---2027_JR2027480-1"
 },
 "97c1ef0069292f91": {
 "category": "IA & Data",
@@ -19987,7 +20170,6 @@
 "bfc781dc39ba9327": {
 "category": "IA & Data",
 "close_checked": true,
-"closed": "2026-12-04T18:30:55+00:00",
 "company": "NVIDIA",
 "cycle": "Stage",
 "first_seen": "2026-12-01T21:30:38+00:00",
@@ -19996,7 +20178,7 @@
 "key": "/job/China-Beijing/AI-Agent-Engineer-Intern--AI-Enablement-Process---2027_JR2025834-1",
 "level": "B",
 "location": "China, Beijing",
-"missing": 3,
+"missing": 0,
 "posted": "2026-11-01",
 "region": "Asie / Autre",
 "seed": true,
@@ -21481,6 +21663,27 @@
 "title": "Digital Design Verification Engineer (RDSS Intern)",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Digital-Design-Verification-Engineer--RDSS-Intern-_JR2030817-1"
 },
+"d2463e3ec362747a": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-09T14:45:44+00:00",
+"hq": "Santa Clara",
+"id": "d2463e3ec362747a",
+"key": "/job/China-Shanghai/Arch-Intern--AI-Video-Enhancement---2027_JR2031025",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-12-09",
+"region": "Asie / Autre",
+"seed": false,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Arch Intern, AI Video Enhancement - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Arch-Intern--AI-Video-Enhancement---2027_JR2031025"
+},
 "d248445b5e4e35c2": {
 "category": "Marketplace & E-commerce",
 "company": "Amazon",
@@ -21591,6 +21794,29 @@
 "tier": "2",
 "title": "Employment Law Legal Intern",
 "url": "https://careers.wakam.com/jobs/8850555-employment-law-legal-intern"
+},
+"d555f8b64cb1aab0": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details": {},
+"details_tried": true,
+"first_seen": "2026-12-09T14:45:44+00:00",
+"hq": "Santa Clara",
+"id": "d555f8b64cb1aab0",
+"key": "/job/China-Shanghai/DLA-Arch-Intern---2027_JR2031037",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-12-09",
+"region": "Asie / Autre",
+"seed": false,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"text_saved": true,
+"tier": "1",
+"title": "DLA Arch Intern - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/DLA-Arch-Intern---2027_JR2031037"
 },
 "d55f7ae5bd773cbb": {
 "category": "SaaS B2B",
@@ -23024,6 +23250,27 @@
 "tier": "1",
 "title": "2027 Software Dev Engineer Intern - Germany",
 "url": "https://www.amazon.jobs/en/jobs/10554701/2027-software-dev-engineer-intern-germany"
+},
+"e2da4114127d7a88": {
+"category": "IA & Data",
+"company": "NVIDIA",
+"cycle": "Stage",
+"details_tried": true,
+"first_seen": "2026-12-09T14:45:44+00:00",
+"hq": "Santa Clara",
+"id": "e2da4114127d7a88",
+"key": "/job/China-Shanghai/Arch-Intern--CPU---2027_JR2031028",
+"level": "B",
+"location": "China, Shanghai",
+"missing": 0,
+"posted": "2026-12-09",
+"region": "Asie / Autre",
+"seed": false,
+"skey": "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite",
+"source": "workday",
+"tier": "1",
+"title": "Arch Intern, CPU - 2027",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Arch-Intern--CPU---2027_JR2031028"
 },
 "e2e5fb4ce818ed36": {
 "category": "Gaming, Média & Conso",
@@ -26570,7 +26817,7 @@
 },
 "last_deep": "2026-12-09T14:01:07+00:00",
 "last_digest": "2026-12-09",
-"last_full": "2026-12-09T14:30:59+00:00",
+"last_full": "2026-12-09T14:45:44+00:00",
 "schema": 1,
 "site_v": 2,
 "sources": {
@@ -26578,7 +26825,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 43,
 "raw": 38
 },
@@ -26586,7 +26833,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -26594,7 +26841,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 14,
 "raw": 12
 },
@@ -26613,7 +26860,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 251,
 "raw": 235
 },
@@ -26621,7 +26868,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 22,
 "raw": 21
 },
@@ -26629,7 +26876,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 193,
 "raw": 186
 },
@@ -26637,7 +26884,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 96,
 "raw": 95
 },
@@ -26645,7 +26892,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 523,
 "raw": 520
 },
@@ -26653,7 +26900,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 10,
 "raw": 9
 },
@@ -26661,7 +26908,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 15,
 "raw": 15
 },
@@ -26669,7 +26916,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 145,
 "raw": 137
 },
@@ -26677,7 +26924,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 8,
 "raw": 7
 },
@@ -26685,7 +26932,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 27,
 "raw": 26
 },
@@ -26693,7 +26940,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 44,
 "raw": 40
 },
@@ -26701,7 +26948,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 37,
 "raw": 36
 },
@@ -26709,7 +26956,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 250,
 "raw": 244
 },
@@ -26717,7 +26964,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -26725,7 +26972,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 682,
 "raw": 681
 },
@@ -26733,7 +26980,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -26741,7 +26988,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 26,
 "raw": 26
 },
@@ -26749,7 +26996,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 30,
 "raw": 29
 },
@@ -26757,7 +27004,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 22,
 "raw": 20
 },
@@ -26765,7 +27012,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 30,
 "raw": 30
 },
@@ -26773,7 +27020,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 40,
 "raw": 24
 },
@@ -26781,7 +27028,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 9,
 "raw": 7
 },
@@ -26789,7 +27036,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 21,
 "raw": 18
 },
@@ -26797,7 +27044,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 17,
 "raw": 15
 },
@@ -26805,7 +27052,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 17,
 "raw": 11
 },
@@ -26813,7 +27060,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 3,
 "raw": 1
 },
@@ -26821,7 +27068,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -26829,7 +27076,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 38,
 "raw": 38
 },
@@ -26837,7 +27084,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 256,
 "raw": 242
 },
@@ -26845,7 +27092,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 168,
 "raw": 166
 },
@@ -26853,7 +27100,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -26874,7 +27121,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 552,
 "raw": 544
 },
@@ -26882,7 +27129,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 119,
 "raw": 109
 },
@@ -26890,7 +27137,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 258,
 "raw": 255
 },
@@ -26898,7 +27145,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 48,
 "raw": 47
 },
@@ -26906,7 +27153,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 29,
 "raw": 26
 },
@@ -26914,7 +27161,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 16,
 "raw": 16
 },
@@ -26922,7 +27169,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 887,
 "raw": 819
 },
@@ -26930,23 +27177,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 396,
-"raw": 394
+"raw": 393
 },
 "Dataiku#greenhouse#dataiku": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 23,
-"raw": 23
+"raw": 22
 },
 "DeepL#ashby#deepl": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 10,
 "raw": 8
 },
@@ -26954,7 +27201,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -26962,7 +27209,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 15,
 "raw": 9
 },
@@ -26970,7 +27217,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 192,
 "raw": 191
 },
@@ -26978,7 +27225,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 801,
 "raw": 801
 },
@@ -26986,7 +27233,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 7,
 "raw": 4
 },
@@ -26994,7 +27241,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 4,
 "raw": 2
 },
@@ -27002,15 +27249,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 146,
-"raw": 132
+"raw": 131
 },
 "Doctrine#lever#doctrine": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 47,
 "raw": 46
 },
@@ -27018,7 +27265,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 83,
 "raw": 83
 },
@@ -27026,7 +27273,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 34,
 "raw": 33
 },
@@ -27034,15 +27281,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 181,
-"raw": 178
+"raw": 179
 },
 "EcoVadis#smartrecruiters#ecovadis": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 30,
 "raw": 28
 },
@@ -27050,7 +27297,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 31,
 "raw": 31
 },
@@ -27058,7 +27305,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -27066,15 +27313,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 377,
-"raw": 367
+"raw": 360
 },
 "ElevenLabs#ashby#elevenlabs": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 107,
 "raw": 87
 },
@@ -27082,7 +27329,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 65,
 "raw": 62
 },
@@ -27090,7 +27337,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 23,
 "raw": 23
 },
@@ -27098,7 +27345,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 144,
 "raw": 144
 },
@@ -27106,7 +27353,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -27114,7 +27361,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 22,
 "raw": 20
 },
@@ -27122,7 +27369,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 20,
 "raw": 18
 },
@@ -27130,7 +27377,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 78,
 "raw": 78
 },
@@ -27138,7 +27385,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -27146,7 +27393,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 21,
 "raw": 21
 },
@@ -27154,7 +27401,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 118,
 "raw": 113
 },
@@ -27162,7 +27409,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 23,
 "raw": 23
 },
@@ -27170,7 +27417,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 89,
 "raw": 81
 },
@@ -27178,7 +27425,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 80,
 "raw": 76
 },
@@ -27186,7 +27433,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -27194,7 +27441,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 15,
 "raw": 11
 },
@@ -27202,7 +27449,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 28,
 "raw": 27
 },
@@ -27210,7 +27457,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 379,
 "raw": 349
 },
@@ -27218,7 +27465,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 31,
 "raw": 30
 },
@@ -27226,15 +27473,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 355,
-"raw": 346
+"raw": 345
 },
 "Helsing#greenhouse#helsing": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 177,
 "raw": 166
 },
@@ -27242,7 +27489,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -27250,7 +27497,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -27258,7 +27505,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 12,
 "raw": 11
 },
@@ -27266,7 +27513,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 26,
 "raw": 21
 },
@@ -27274,7 +27521,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 9,
 "raw": 9
 },
@@ -27282,7 +27529,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 10,
 "raw": 8
 },
@@ -27290,7 +27537,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 134,
 "raw": 134
 },
@@ -27298,7 +27545,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 35,
 "raw": 35
 },
@@ -27306,7 +27553,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -27314,7 +27561,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 19,
 "raw": 18
 },
@@ -27322,7 +27569,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 18,
 "raw": 16
 },
@@ -27330,7 +27577,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 336,
 "raw": 329
 },
@@ -27338,7 +27585,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 3,
 "raw": 3
 },
@@ -27346,7 +27593,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 14,
 "raw": 14
 },
@@ -27354,7 +27601,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -27362,7 +27609,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 85,
 "raw": 80
 },
@@ -27370,7 +27617,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 80,
 "raw": 80
 },
@@ -27378,7 +27625,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 4,
 "raw": 4
 },
@@ -27386,7 +27633,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 34,
 "raw": 27
 },
@@ -27394,7 +27641,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 16,
 "raw": 14
 },
@@ -27402,7 +27649,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 19,
 "raw": 19
 },
@@ -27410,7 +27657,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 9,
 "raw": 9
 },
@@ -27418,7 +27665,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 40,
 "raw": 39
 },
@@ -27426,7 +27673,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 25,
 "raw": 25
 },
@@ -27434,7 +27681,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 14,
 "raw": 12
 },
@@ -27442,7 +27689,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 21,
 "raw": 20
 },
@@ -27450,7 +27697,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 288,
 "raw": 287
 },
@@ -27458,7 +27705,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 49,
 "raw": 44
 },
@@ -27466,23 +27713,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 437,
-"raw": 436
+"raw": 437
 },
 "Monzo#greenhouse#monzo": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
-"max_raw": 68,
-"raw": 68
+"last_ok": "2026-12-09T14:45:44+00:00",
+"max_raw": 69,
+"raw": 69
 },
 "MyUnisoft#teamtailor#myunisoft": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -27490,7 +27737,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 8,
 "raw": 7
 },
@@ -27498,27 +27745,24 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 28,
 "raw": 25
 },
 "NVIDIA#workday#nvidia.wd5/NVIDIAExternalCareerSite": {
-"alerted": "2026-12-07T11:46:31+00:00",
-"cooldown_until": "2026-12-09T14:16:48+00:00",
-"error": "HTTPError: HTTP Error 429: Too Many Requests",
+"error": null,
 "ever_ok": true,
-"fail_since": "2026-12-06T11:45:40+00:00",
-"fails": 150,
-"last_ok": "2026-12-06T11:30:55+00:00",
-"last_try": "2026-12-09T13:15:49+00:00",
+"fails": 0,
+"last_ok": "2026-12-09T14:45:44+00:00",
+"last_try": "2026-12-09T14:45:44+00:00",
 "max_raw": 2000,
-"raw": 622
+"raw": 357
 },
 "Nabla#ashby#nabla": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 10,
 "raw": 8
 },
@@ -27526,23 +27770,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 180,
-"raw": 172
+"raw": 171
 },
 "Okta#greenhouse#okta": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 369,
-"raw": 345
+"raw": 347
 },
 "OpenAI#ashby#openai": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 888,
 "raw": 882
 },
@@ -27550,7 +27794,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 20,
 "raw": 19
 },
@@ -27558,7 +27802,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 9,
 "raw": 6
 },
@@ -27566,7 +27810,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 34,
 "raw": 32
 },
@@ -27574,7 +27818,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 10,
 "raw": 10
 },
@@ -27593,7 +27837,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -27601,7 +27845,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 12,
 "raw": 8
 },
@@ -27609,7 +27853,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 210,
 "raw": 201
 },
@@ -27617,7 +27861,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 148,
 "raw": 146
 },
@@ -27625,7 +27869,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 9,
 "raw": 8
 },
@@ -27633,7 +27877,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 130,
 "raw": 129
 },
@@ -27641,7 +27885,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 157,
 "raw": 137
 },
@@ -27649,7 +27893,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 8,
 "raw": 7
 },
@@ -27657,7 +27901,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 143,
 "raw": 139
 },
@@ -27665,7 +27909,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 24,
 "raw": 21
 },
@@ -27673,7 +27917,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 4,
 "raw": 4
 },
@@ -27681,7 +27925,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -27689,7 +27933,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 22,
 "raw": 20
 },
@@ -27697,7 +27941,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 69,
 "raw": 62
 },
@@ -27705,7 +27949,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 18,
 "raw": 16
 },
@@ -27713,7 +27957,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 34,
 "raw": 32
 },
@@ -27721,7 +27965,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 19,
 "raw": 17
 },
@@ -27738,7 +27982,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 81,
 "raw": 81
 },
@@ -27746,7 +27990,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 163,
 "raw": 160
 },
@@ -27754,7 +27998,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 40,
 "raw": 40
 },
@@ -27762,7 +28006,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -27770,7 +28014,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 14,
 "raw": 14
 },
@@ -27778,7 +28022,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 32,
 "raw": 31
 },
@@ -27786,7 +28030,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 6,
 "raw": 6
 },
@@ -27794,7 +28038,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 38,
 "raw": 35
 },
@@ -27802,15 +28046,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 419,
-"raw": 416
+"raw": 417
 },
 "Sorare#ashby#sorare": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -27818,7 +28062,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -27826,7 +28070,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 111,
 "raw": 0,
 "zero_since": "2026-12-09T11:45:39+00:00"
@@ -27835,7 +28079,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 23,
 "raw": 16
 },
@@ -27843,23 +28087,23 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 765,
-"raw": 736
+"raw": 735
 },
 "SumUp#greenhouse#sumup": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 361,
-"raw": 361
+"raw": 359
 },
 "Sumeria (Lydia)#teamtailor#lydiasolutions": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 10,
 "raw": 8
 },
@@ -27867,7 +28111,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 13,
 "raw": 13
 },
@@ -27875,7 +28119,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 32,
 "raw": 31
 },
@@ -27883,7 +28127,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -27891,7 +28135,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 23,
 "raw": 23
 },
@@ -27899,7 +28143,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 22,
 "raw": 21
 },
@@ -27907,7 +28151,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 8,
 "raw": 6
 },
@@ -27915,7 +28159,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 10,
 "raw": 9
 },
@@ -27923,7 +28167,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 61,
 "raw": 54
 },
@@ -27931,7 +28175,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -27939,7 +28183,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 116,
 "raw": 101
 },
@@ -27947,7 +28191,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 6,
 "raw": 6
 },
@@ -27955,15 +28199,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 240,
-"raw": 232
+"raw": 231
 },
 "Upflow#ashby#upflow": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 1,
 "raw": 0
 },
@@ -27971,7 +28215,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 9,
 "raw": 7
 },
@@ -27979,7 +28223,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 71,
 "raw": 66
 },
@@ -27987,7 +28231,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 43,
 "raw": 40
 },
@@ -27995,7 +28239,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 13,
 "raw": 13
 },
@@ -28003,7 +28247,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 10,
 "raw": 9
 },
@@ -28011,7 +28255,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 108,
 "raw": 103
 },
@@ -28019,7 +28263,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 11,
 "raw": 10
 },
@@ -28027,7 +28271,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 7,
 "raw": 7
 },
@@ -28035,7 +28279,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 153,
 "raw": 144
 },
@@ -28043,7 +28287,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 409,
 "raw": 382
 },
@@ -28051,7 +28295,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 36,
 "raw": 36
 },
@@ -28059,7 +28303,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 206,
 "raw": 202
 },
@@ -28078,7 +28322,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -28086,7 +28330,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 14,
 "raw": 14
 },
@@ -28094,7 +28338,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 21,
 "raw": 16
 },
@@ -28102,7 +28346,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 7,
 "raw": 7
 },
@@ -28110,7 +28354,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -28118,7 +28362,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -28126,7 +28370,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-09T14:30:59+00:00",
+"last_ok": "2026-12-09T14:45:44+00:00",
 "max_raw": 90,
 "raw": 82
 }
